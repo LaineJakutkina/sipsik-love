@@ -39,7 +39,13 @@ const BOOP_Y: Keyframes = [
 ];
 
 const lookKey = (l: CharacterLook) =>
-  JSON.stringify([l.mood, l.coat, l.clicks ?? null, Object.entries(l.worn).filter(([, v]) => v)]);
+  JSON.stringify([
+    l.mood,
+    l.coat,
+    l.clicks ?? null,
+    !!l.festive,
+    Object.entries(l.worn).filter(([, v]) => v),
+  ]);
 
 /** The animated cat: idle breathing and blinking, plus a squash on tap */
 export class CharacterView extends Container {

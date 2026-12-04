@@ -5,7 +5,7 @@ import { ellipse, group, path, translate, type GroupShape } from "../art/shapes"
 import { catBodyArt, feetArt, pawPaint } from "./body";
 import { faceArt, lidsArt, noseArt, whiskersArt } from "./face";
 import { FUR, GROUND, silhouetteOf } from "./geometry";
-import { CLOTHES, HOLD, ITEM_ART, ITEM_VIEWBOX, PUFFER } from "./items";
+import { CLOTHES, GNOME_HAT, HOLD, ITEM_ART, ITEM_VIEWBOX, PUFFER } from "./items";
 import { PALETTES } from "./palettes";
 
 /** Labels of nodes the scene animates */
@@ -22,6 +22,8 @@ export interface CharacterLook {
   worn: Worn;
   /** Items above this many taps are hidden even if marked worn */
   clicks?: number;
+  /** New Year season: gnome hat instead of the head item, winter backdrop on the stage */
+  festive?: boolean;
 }
 
 /** The cat is drawn a bit smaller than its design size so the ride behind it shows */
@@ -56,7 +58,7 @@ export function kittenArt(coatId: CoatId) {
 }
 
 /** Full character art in the 300×215 design space */
-export function composeCharacter({ mood, coat, worn, clicks }: CharacterLook): GroupShape {
+export function composeCharacter({ mood, coat, worn, clicks, festive }: CharacterLook): GroupShape {
   const coatId = coatOrDefault(coat);
   const p = PALETTES[coatId];
   const shape = silhouetteOf(p.smooth);
@@ -84,7 +86,7 @@ export function composeCharacter({ mood, coat, worn, clicks }: CharacterLook): G
                 body && body !== "puffer" && clothesArt(body, shape),
                 feetArt(p),
                 body === "puffer" && PUFFER,
-                head && ITEM_ART[head]?.(),
+                festive ? GNOME_HAT : head && ITEM_ART[head]?.(),
                 faceArt(mood, p),
                 noseArt(p),
                 mood !== "tired" && mood !== "happy" && lidsArt(p),

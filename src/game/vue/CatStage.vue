@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from "vue";
+import { today } from "@/domain/dates";
+import { isNewYearSeason } from "@/domain/season";
 import type { CharacterLook } from "../character/compose";
 import { GameStage } from "../engine/GameStage";
 import { HomeScene } from "../scenes/HomeScene";
@@ -19,22 +21,23 @@ const props = defineProps<{
 const emit = defineEmits<{ pet: [] }>();
 
 const host = useTemplateRef<HTMLElement>("host");
+/** In the New Year season the cat wears a gnome hat in front of a winter backdrop */
+const look = computed<CharacterLook>(() => ({
+  ...props.look,
+  festive: props.look.festive ?? isNewYearSeason(today()),
+}));
 const scene = shallowRef<HomeScene | null>(null);
 const stage = new GameStage();
 
 onMounted(async () => {
   if (!host.value || !(await stage.mount(host.value))) return;
-  const home = await stage.scenes.show(new HomeScene(props.look));
+  const home = await stage.scenes.show(new HomeScene(look.value));
   home.say(props.say ?? null);
   scene.value = home;
 });
 onBeforeUnmount(() => stage.destroy());
 
-watch(
-  () => props.look,
-  (look) => scene.value?.setLook(look),
-  { deep: true },
-);
+watch(look, (value) => scene.value?.setLook(value), { deep: true });
 watch(
   () => props.say,
   (say) => scene.value?.say(say ?? null),

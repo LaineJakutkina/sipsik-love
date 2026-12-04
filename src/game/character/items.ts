@@ -1,4 +1,5 @@
 import type { ItemId } from "@/domain/items";
+import { WINTER } from "../theme";
 import {
   circle,
   dashedQuad,
@@ -255,6 +256,21 @@ export const ITEM_ART: Partial<Record<ItemId, () => ArtNode>> = {
 };
 
 /** Clothes are drawn over the fur and clipped by the silhouette */
+/** Gnome hat for the New Year season: replaces whatever is worn on the head */
+export const GNOME_HAT = group([
+  group(
+    [
+      path("M106 64Q112 26 142 8Q164 -4 186 10Q206 24 214 50Q200 32 184 30Q190 46 194 64Z", {
+        fill: WINTER.hat,
+      }),
+      path("M146 10Q160 22 168 30M184 30Q170 26 158 20", { stroke: WINTER.hatBand }),
+      path("M100 58Q150 46 200 58L200 72Q150 62 100 72Z", { fill: WINTER.hatBand }),
+    ],
+    { style: outlined() },
+  ),
+  circle(214, 52, 5.5, { fill: WHITE, ...outlined() }),
+]);
+
 export const CLOTHES: Partial<Record<ItemId, () => ArtNode[]>> = {
   stripes: () => [
     rect(40, 132, 220, 90, { fill: WHITE }),

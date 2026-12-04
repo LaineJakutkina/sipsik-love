@@ -1,9 +1,11 @@
 import { Container, Graphics, type Ticker } from "pixi.js";
+import { buildArt } from "../art/buildArt";
+import { winterBackdrop } from "../art/winter";
 import { CharacterView } from "../character/CharacterView";
 import type { CharacterLook } from "../character/compose";
 import { DESIGN_HEIGHT, DESIGN_WIDTH } from "../character/geometry";
 import { Scene, type Viewport } from "../engine/Scene";
-import { BRAND } from "../theme";
+import { BRAND, WINTER } from "../theme";
 import { floatText } from "../ui/floatText";
 import { SpeechBubble } from "../ui/SpeechBubble";
 
@@ -24,8 +26,29 @@ const BIG_SIZE = 26;
 const BURST = ["💜", "🧡", "✨"] as const;
 const BURST_COUNT = 12;
 
+/** Snowflakes of the New Year backdrop: [x share of width, radius, seconds to fall, start offset 0–1] */
+const FLAKES = [
+  [0.05, 2.2, 9, 0],
+  [0.14, 1.6, 11, 0.3],
+  [0.23, 2.6, 8, 0.7],
+  [0.32, 1.8, 12, 0.1],
+  [0.41, 2.4, 10, 0.6],
+  [0.5, 1.5, 9, 0.45],
+  [0.59, 2.2, 11, 0.85],
+  [0.68, 1.7, 8, 0.25],
+  [0.77, 2.6, 12, 0.4],
+  [0.86, 1.8, 10, 0.75],
+  [0.95, 2.3, 9, 0.35],
+  [0.1, 1.4, 13, 0.8],
+  [0.63, 1.4, 13, 0.9],
+  [0.37, 1.3, 14, 0.15],
+] as const;
+const FLAKE_SWAY = 6;
+
 /** The cat at home: idles, reacts to taps and can say something */
 export class HomeScene extends Scene {
+  private readonly backdrop = buildArt(winterBackdrop());
+  private readonly snow = new Graphics();
   private readonly glow = new Graphics();
   private readonly character = new CharacterView(this.tweens);
   private readonly overlay = new Container();
@@ -38,13 +61,14 @@ export class HomeScene extends Scene {
 
   constructor(look: CharacterLook) {
     super();
-    this.character.setLook(look);
     this.glow.alpha = GLOW_IDLE;
-    this.addChild(this.glow, this.character, this.overlay);
+    this.addChild(this.backdrop, this.snow, this.glow, this.character, this.overlay);
+    this.setLook(look);
   }
 
   setLook(look: CharacterLook) {
     this.character.setLook(look);
+    this.backdrop.visible = this.snow.visible = !!look.festive;
   }
 
   /** Show (or hide with `null`) a speech bubble above the cat */
@@ -100,6 +124,7 @@ export class HomeScene extends Scene {
     this.character.animate(this.time);
     if (this.heat > 0) this.heat = Math.max(0, this.heat - ticker.deltaMS / GLOW_FADE_MS);
     this.glow.alpha = GLOW_IDLE + (1 - GLOW_IDLE) * this.heat;
+    if (this.snow.visible) this.drawSnow();
   }
 
   protected override onResize({ width, height }: Viewport) {
@@ -109,8 +134,31 @@ export class HomeScene extends Scene {
       (width - DESIGN_WIDTH * scale) / 2,
       (height - DESIGN_HEIGHT * scale) / 2,
     );
+    // the backdrop covers the whole stage, cropping the edges if the ratio differs
+    const cover = Math.max(width / DESIGN_WIDTH, height / DESIGN_HEIGHT);
+    this.backdrop.scale.set(cover);
+    this.backdrop.position.set(
+      (width - DESIGN_WIDTH * cover) / 2,
+      (height - DESIGN_HEIGHT * cover) / 2,
+    );
     this.drawGlow(width, height);
     this.layoutBubble();
+  }
+
+  /** Flakes fall from above the stage to below it, swaying a little */
+  private drawSnow() {
+    const { width, height } = this.viewport;
+    const scale = Math.min(width / DESIGN_WIDTH, height / DESIGN_HEIGHT);
+    const seconds = this.time / 1000;
+    this.snow.clear();
+    for (const [share, radius, period, offset] of FLAKES) {
+      const progress = (seconds / period + offset) % 1;
+      const r = radius * scale;
+      const sway = Math.sin(progress * Math.PI * 2) * FLAKE_SWAY * scale;
+      this.snow
+        .circle(share * width + sway, -r * 4 + progress * (height + r * 8), r)
+        .fill(WINTER.snow);
+    }
   }
 
   /** Concentric translucent circles read as one soft radial gradient */
