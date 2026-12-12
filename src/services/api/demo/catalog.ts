@@ -230,6 +230,7 @@ export const COATS: Record<string, { n: string; price: number; animal?: boolean;
   beaver: { n: "Бобёр", price: 100, animal: true },
   anon: { n: "Анонимус", price: 100, animal: true },
   vampire: { n: "Вампир", price: 100, animal: true },
+  deer: { n: "Олень", price: 100, animal: true },
   // Говорящие котики (супер-бонус): на 1-м и каждом 50-м тапе говорят фразу
   joker: { n: "Кот-анекдот", price: 200, about: "рассказывает анекдоты", aboutEn: "tells jokes" },
   carer: { n: "Кот-поддержка", price: 200, about: "говорит слова поддержки", aboutEn: "says kind, supportive words" },

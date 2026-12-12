@@ -12,6 +12,7 @@ import { useSessionStore } from "@/stores/session";
 import { useSheetsStore } from "@/stores/sheets";
 import { useTapsStore } from "@/stores/taps";
 import CatPhrase from "./components/CatPhrase.vue";
+import NewYearCountdown from "./components/NewYearCountdown.vue";
 import { useCatSpeech } from "./useCatSpeech";
 import { useTalkingCat } from "./useTalkingCat";
 import { useUsUiStore, type UsSegment } from "./usUi";
@@ -101,5 +102,6 @@ function pet() {
   <p v-if="streak?.note" class="self-center text-center text-[13px] font-bold opacity-95">
     {{ streak.note }}
   </p>
+  <NewYearCountdown />
   <SegmentedPills v-model="segment" :options="SEGMENTS" track label="Раздел" />
 </template>

@@ -102,6 +102,26 @@ function earsArt(p: Palette, coat: CoatId): ArtNode[] {
         path(CAT_EAR_L + CAT_EAR_R, solid(outer)),
         path(INNER_EARS, { fill: p.ear }),
       ];
+    case "deer": {
+      // antlers grow from under the head, so only the branches show
+      const antler = path("M120 56Q112 34 98 12M108 34Q94 32 84 22M102 22Q110 14 111 4", {
+        stroke: "#d9b27c",
+        width: 6,
+        cap: "round",
+        join: "round",
+      });
+      return [
+        antler,
+        group([antler], { transform: mirrorX(150) }),
+        ...[
+          [76, -22],
+          [224, 22],
+        ].flatMap(([x = 0, deg = 0]) => [
+          tiltedEllipse(x, 72, 20, 9, deg, { fill: outer }),
+          tiltedEllipse(x, 72, 12, 5, deg, { fill: p.ear }),
+        ]),
+      ];
+    }
     case "joker":
       return [
         path("M112 66Q86 40 62 22Q92 22 128 52Z", { fill: "#7b4fc4", stroke: "#4e2f86", width: 2.5, join: "round" }),
@@ -215,6 +235,17 @@ const PATTERNS: Record<PatternId, (p: Palette) => ArtNode[]> = {
     path("M40 0H260V70Q205 44 150 80Q95 44 40 70Z", { fill: "#2a1a2e" }),
     path("M40 230V146Q96 150 124 230ZM260 230V146Q204 150 176 230Z", { fill: "#1b1424" }),
     circle(150, 150, 7, { fill: "#b3122e", stroke: "#e8c45a", width: 2 }),
+  ],
+  deer: () => [
+    ellipse(150, 116, 30, 18, { fill: "#e9c9a0" }),
+    // a big shiny red nose under the small one
+    circle(150, 108, 7.5, { fill: "#e0322b" }),
+    circle(147.5, 105.5, 2, { fill: "#ffb3a8" }),
+    ellipse(150, 178, 40, 32, { fill: "#e9c9a0" }),
+    circle(96, 140, 4, { fill: "#f4e2c6" }),
+    circle(84, 160, 3.5, { fill: "#f4e2c6" }),
+    circle(204, 140, 4, { fill: "#f4e2c6" }),
+    circle(216, 160, 3.5, { fill: "#f4e2c6" }),
   ],
   joker: () => [
     path("M82 70Q150 30 218 70L214 84Q150 48 86 84Z", { fill: "#7b4fc4" }),

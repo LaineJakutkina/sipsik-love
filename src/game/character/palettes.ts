@@ -14,6 +14,7 @@ export type PatternId =
   | "beaver"
   | "anon"
   | "vampire"
+  | "deer"
   | "tuxedo"
   | "joker"
   | "carer"
@@ -292,6 +293,23 @@ export const PALETTES: Record<CoatId, Palette> = {
     outline: "#c4bcd6",
     noBelly: true,
     paws: "#2a1a2e",
+  },
+  deer: {
+    fur: "#a9744a",
+    ear: "#e9c9a0",
+    earFill: "#a9744a",
+    strand: "#8d5e38",
+    belly: "#8d5e38",
+    eye: "#fff8ee",
+    arc: "#2a1a10",
+    pupil: "#2a1a10",
+    mouth: "#3a2416",
+    nose: "#9e1d18",
+    whisk: "",
+    lid: "#a9744a",
+    pat: "deer",
+    noBelly: true,
+    paws: "#4a2f1c",
   },
   tuxedo: {
     fur: "#15141f",
