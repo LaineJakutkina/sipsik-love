@@ -2,7 +2,7 @@ import { today } from "@/domain/dates";
 import { t } from "@/domain/i18n";
 import { config } from "@/shared/config";
 import { telegram } from "../telegram";
-import type { Action, PayloadOf, ResponseOf } from "./contract";
+import type { Action, MessageLanguage, PayloadOf, ResponseOf } from "./contract";
 
 export class ApiError extends Error {}
 
@@ -41,3 +41,14 @@ export async function call<A extends Action>(
 
 export const errorMessage = (e: unknown) =>
   e instanceof Error ? e.message : t("services.api.unknown");
+
+/** Tell the server which language the bot should write Telegram messages in */
+export async function setMessageLanguage(to: MessageLanguage): Promise<void> {
+  if (config.demo) return;
+  const res = await fetch(config.langUrl, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-init-data": telegram.initData },
+    body: JSON.stringify({ to }),
+  });
+  if (!res.ok) throw new ApiError(t("services.api.serverError"));
+}

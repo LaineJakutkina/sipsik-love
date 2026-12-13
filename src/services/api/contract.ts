@@ -2,6 +2,8 @@ import type { Gender, MoodId } from "@/domain/moods";
 import type { AppState, DateStr, Id, SpaceMode, TapResult, Who } from "@/domain/types";
 
 type IdPayload = { id: Id };
+/** Languages the server writes Telegram messages in */
+export type MessageLanguage = "ru" | "en" | "et" | "uk";
 type Empty = Record<string, never>;
 interface PhotoPayload {
   photo?: string;

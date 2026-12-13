@@ -687,8 +687,13 @@ pnpm preview      # посмотреть собранную версию
 
 ```
 VITE_API_URL=https://…/functions/v1/api
+VITE_LANG_URL=https://…/functions/v1/lang
 VITE_BOT_USERNAME=MyTestBot
 ```
+
+Язык сообщений бота в Telegram: при старте и при смене языка `stores/locale.ts` отправляет язык интерфейса
+(`ru`, `en`, `et` или `uk`; остальные — `en`) функции `lang` через `setMessageLanguage` из
+`services/api/client.ts`. Она сохраняет его в `users.lang`, и по нему пишут функции `bot` и `tick`.
 
 Секретов во фронтенде нет: сервер проверяет подпись `initData` токеном бота.
 
