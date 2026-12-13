@@ -1,18 +1,18 @@
 <script setup lang="ts">
 import { computed } from "vue";
+import { t, tn } from "@/domain/i18n";
 import { today } from "@/domain/dates";
 import { newYearCountdown } from "@/domain/season";
-import { DAY_FORMS, plural } from "@/shared/lib/plural";
 
 const text = computed(() => {
   const countdown = newYearCountdown(today());
   switch (countdown?.kind) {
     case "before":
-      return `🎄 До Нового года ${countdown.days} ${plural(countdown.days, DAY_FORMS)}`;
+      return tn("us.band.newYear.before", countdown.days);
     case "eve":
-      return "🎄 Завтра Новый год!";
+      return t("us.band.newYear.eve");
     case "after":
-      return "🎉 С Новым годом!";
+      return t("us.band.newYear.after");
     case undefined:
       return null;
   }

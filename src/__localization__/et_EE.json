@@ -1,0 +1,1352 @@
+{
+  "common": {
+    "actions": {
+      "add": "Lisa",
+      "cancel": "Tühista",
+      "back": "Tagasi",
+      "save": "Salvesta",
+      "close": "Sulge",
+      "send": "Saada",
+      "delete": "Kustuta",
+      "hide": "Peida",
+      "addMore": "+ Lisa"
+    },
+    "savingWait": "Hetk, salvestame…",
+    "units": {
+      "days": "päev | päeva",
+      "years": "aasta | aastat",
+      "taps": "pai | paid"
+    },
+    "count": {
+      "days": "{n} päev | {n} päeva",
+      "years": "{n} aasta | {n} aastat"
+    }
+  },
+  "settings": {
+    "language": {
+      "label": "Keel",
+      "auto": "Nagu Telegramis — {name}"
+    },
+    "title": {
+      "pair": "Paari seaded",
+      "other": "Seaded"
+    },
+    "myName": "Sinu nimi",
+    "gender": "Kuidas sinu poole pöörduda",
+    "petName": "Kassi nimi",
+    "mode": {
+      "label": "Kes te teineteisele olete",
+      "pair": "Paar",
+      "friends": "Sõbrad"
+    },
+    "startDate": "Suhte algus",
+    "notify": "Saada Telegrami, mida {name} märgib",
+    "saved": "Salvestatud",
+    "nowFriends": "Nüüd olete sõbrad 🤝",
+    "nowPair": "Nüüd olete paar 💜",
+    "privacy": "Privaatsus ja andmete kustutamine",
+    "leave": {
+      "confirmSolo": "Kindel? Kass, soovinimekiri ja kõik nimekirjad kustutatakse. Vajuta veel kord",
+      "confirm": "Kindlasti lahkuda? Sinu soovid kustutatakse. Vajuta veel kord",
+      "restart": "Alusta otsast",
+      "leaveSpace": "Lahku ruumist",
+      "leavePair": "Lahku paarist",
+      "cleared": "Kõik on kustutatud, võid otsast alustada",
+      "left": {
+        "m": "Sa lahkusid",
+        "f": "Sa lahkusid",
+        "n": "Sa lahkusid"
+      },
+      "leftPair": {
+        "m": "Sa lahkusid paarist",
+        "f": "Sa lahkusid paarist",
+        "n": "Sa lahkusid paarist"
+      }
+    },
+    "invite": {
+      "shareText": "Liitu minuga Sipsik Love’is: meil on ühine kass, soovinimekiri ja kalender",
+      "copy": "Kopeeri",
+      "inviteFriend": "Kutsu sõber",
+      "invitePartner": "Kutsu oma kallim",
+      "cardText": "Saada link. Kui {who} selle avab, on teil ühine kass ja kõik nimekirjad.",
+      "shareTitle": "Jaga kassi",
+      "shareInfo": {
+        "m": "Soovi korral saad kutsuda lähedase inimese. Siis muutuvad {pet}, soovinimekiri ja nimekirjad ühiseks ning kõik, mida oled juba lisanud, jääb alles.",
+        "f": "Soovi korral saad kutsuda lähedase inimese. Siis muutuvad {pet}, soovinimekiri ja nimekirjad ühiseks ning kõik, mida oled juba lisanud, jääb alles.",
+        "n": "Soovi korral saad kutsuda lähedase inimese. Siis muutuvad {pet}, soovinimekiri ja nimekirjad ühiseks ning kõik, mida oled juba lisanud, jääb alles."
+      },
+      "code": "Kutsekood:",
+      "invite": "Saada kutse",
+      "together": "Olete koos: {me} ja {partner}",
+      "inPair": "Olete paar: {me} ja {partner}"
+    }
+  },
+  "domain": {
+    "care": {
+      "sos": {
+        "hug": "Kallista mind, ära küsi midagi",
+        "listen": "Kuula mind ära",
+        "space": "Mul on vaja natuke omaette olla",
+        "spaceF": "Mul on vaja natuke omaette olla",
+        "calm": "Me tülitsesime, rahuneme maha ja lepime ära",
+        "care": "Hoolitse minu eest"
+      },
+      "feelings": {
+        "hurt": "solvumist",
+        "anxiety": "ärevust",
+        "sadness": "kurbust",
+        "tiredness": "väsimust",
+        "irritation": "ärritust",
+        "loneliness": "üksildust",
+        "confusion": "segadust",
+        "disappointment": "pettumust",
+        "jealousy": "armukadedust",
+        "helplessness": "jõuetust"
+      },
+      "needs": {
+        "attention": "tähelepanu",
+        "support": "tugi",
+        "respect": "austus",
+        "predictability": "kindlus",
+        "rest": "puhkus",
+        "closeness": "lähedus",
+        "honesty": "ausus",
+        "help": "abi",
+        "freedom": "vabadus",
+        "care": "hoolitsus"
+      },
+      "blame": "alati, mitte kunagi, jälle, kogu aeg, meelega, nagu tavaliselt, pidevalt",
+      "talk": {
+        "factFeelings": "Kui {fact}, tunnen ma {feelings}.",
+        "fact": "Kui {fact}.",
+        "feelings": "Ma tunnen {feelings}.",
+        "needs": "Minu jaoks on oluline: {needs}.",
+        "ask": "Minu palve: {ask}."
+      },
+      "thanks": {
+        "couple": {
+          "nearby": "et olid olemas",
+          "dinner": "maitsva õhtusöögi eest",
+          "chores": "et aitasid kodus",
+          "support": "toe eest",
+          "laugh": "et ajasid mind naerma"
+        },
+        "solo": {
+          "breakfast": "maitsva hommikusöögi eest",
+          "sun": "päikese eest",
+          "friend": "kohtumise eest sõbraga",
+          "rest": "puhkuse eest",
+          "win": "väikese võidu eest"
+        }
+      }
+    },
+    "catalog": {
+      "quickShopping": {
+        "bread": "Leib",
+        "eggs": "Munad",
+        "milk": "Piim",
+        "sugar": "Suhkur",
+        "coffee": "Kohv",
+        "catFood": "Sipsiku toit"
+      },
+      "choreFrequency": {
+        "daily": "Iga päev",
+        "twiceWeekly": "2 korda nädalas",
+        "weekly": "Kord nädalas",
+        "monthly": "Kord kuus"
+      }
+    },
+    "catPhrases": {
+      "title": {
+        "jokes": "Naljakass",
+        "care": "Toetuskass",
+        "facts": "Teadlaskass"
+      },
+      "about": {
+        "jokes": "Räägib lühikesi tänapäevaseid anekdoote",
+        "care": "Ütleb hoolivaid toetavaid sõnu",
+        "facts": "Jagab hämmastavaid fakte maailma kohta"
+      },
+      "jokes": {
+        "j01": "Ostsin nutikella. Nüüd tuletab see iga tund meelde, et ma istun. Aitäh, ma tean.",
+        "j02": "Parool peab sisaldama suurtähte, numbrit ja sümbolit. Sisestasin „Kiisu1!”. Vastus: „Liiga lihtne”. Solvusin kiisu pärast.",
+        "j03": "— Miks sa hiljaks jäid? — Panin äratuse kella seitsmeks. — Ja? — See helises. Ma olin ka üllatunud.",
+        "j04": "Tahtsin esmaspäevast uut elu alustada. Esmaspäev tuli jälle ette hoiatamata.",
+        "j05": "Kustutasin kõik mängud, et olla produktiivsem. Nüüd kerin produktiivselt uudisvoogu.",
+        "j06": "Kuller kirjutas: „Olen 5 minuti pärast kohal.” See oli eile. Tal on vist omad minutid.",
+        "j07": "Registreerusin jõusaali. Juba kuu aega kõnnin sellest mööda — kardioks suurepärane.",
+        "j08": "Kass magab 16 tundi ööpäevas, mina kuus. Kes meist targem on, see küsimus on lahendatud.",
+        "j09": "— Kaua sul valmistumine aega võtab? — Viis minutit. — Ausalt? — Nelikümmend. Aga viis neist ütlen „tulen juba”.",
+        "j10": "Nädalavahetuse plaan: puhata. Tegelikkus: koristasin kapi, istutasin fikuse ümber ja väsisin rohkem kui terve nädalaga.",
+        "j11": "— Halloo, kas see on klienditugi? — Jah. — Toetage mind, palun. Lihtsalt moraalselt.",
+        "j12": "Sõber kirjutab: „Magad?” Vastan: „Jah.” Tema: „Okei.” Saime räägitud.",
+        "j13": "Ütlesin endale: „Ainult üks osa.” Päike ei olnud nõus — see juba tõusis.",
+        "j14": "Lapsena arvasin, et täiskasvanud teavad, mida teevad. Nüüd olen täiskasvanu ja tean kindlalt: ei tea.",
+        "j15": "Ostsin korra loomiseks organiseerija. Nüüd otsin, kuhu organiseerija panna.",
+        "j16": "— Miks kassid kukuvad alati käppadele? — Sest võileivad võtsid teise poole juba ära.",
+        "j17": "Navigaator: „300 meetri pärast keera paremale.” Mina: „Aga elus kuhu?” Ta arvutas vaikides teekonna ümber.",
+        "j18": "Otsustasin varem magama minna. Ärkasin kell 2.40, et meenutada piinlikku hetke seitsmendast klassist.",
+        "j19": "Minu kass arvab, et ma töötan tema heaks. Söötmisgraafiku järgi on tal õigus.",
+        "j20": "— Mida kinkida inimesele, kellel on kõik olemas? — Sipsik. Sipsikut tal kindlasti pole.",
+        "j21": "Kirjutasin vestlusesse „ok”. Vastuseks tuli „ok.” punktiga. Nüüd ei maga, analüüsin.",
+        "j22": "Läksin leiba ostma. Ostsin küünla, pleedi ja kolme sorti küpsiseid. Leib ununes, aga hubane on.",
+        "j23": "Lülitasin sisse režiimi „Ära sega”. Telefon enam ei muretse. Nüüd muretsen mina.",
+        "j24": "Ütlesin nutikõlarile: „Pane midagi tuju jaoks.” See pani homseks äratuse.",
+        "j25": "Otsustasin säästa ja mitte osta kaasavõetavat kohvi. Ostsin kohvimasina. Säästan juba kolmandat aastat."
+      },
+      "care": {
+        "c01": "Sa teed piisavalt. Tõesti.",
+        "c02": "Täna ei pea olema produktiivne. Piisab lihtsalt olemisest.",
+        "c03": "Raske päeva saab läbi elada väikeste sammudega. Lonks vett on juba samm.",
+        "c04": "Sinu tunded on olulised, isegi kui need praegu on ebamugavad.",
+        "c05": "Viga pole läbikukkumine. See on lihtsalt osa õppimisest.",
+        "c06": "Kõigega ei pea üksi hakkama saama. Abi paluda on julge.",
+        "c07": "Mõtle, kui palju raskeid päevi on juba seljataga. Ka see läheb mööda.",
+        "c08": "Hinga sügavalt sisse… ja aeglaselt välja. Olen siin, nurrun 🐾",
+        "c09": "Igaühel on oma aeg. Oma elus ei saa kuhugi hiljaks jääda.",
+        "c10": "Väikesed rõõmud lähevad ka arvesse: soe tee, pleed, see kiisu.",
+        "c11": "Kui täna õnnestus ainult üles tõusta — ka see on võit.",
+        "c12": "Sa oled väärtuslik mitte tegude pärast, vaid lihtsalt sellepärast, et sa oled.",
+        "c13": "Võib olla kurb ja ikkagi korras.",
+        "c14": "Ole enda vastu sama hea kui sõprade vastu.",
+        "c15": "Kõike ei pea täna lahendama. Mõni asi võib rahulikult homseni oodata.",
+        "c16": "Võid öelda „ei” ja mitte selgitada, miks.",
+        "c17": "Puhkamine on ka tegevus. Ja väga oluline.",
+        "c18": "Ära võrdle oma teekonna keskpaika kellegi teise lõpuga.",
+        "c19": "Joo vett, söö midagi sooja, mine varem magama. Ma jälgin 🐾",
+        "c20": "Sinu kõrval on need, kellele sa oled kallis. Isegi kui praegu nii ei tundu.",
+        "c21": "Täna võib end natuke kiita. Alustan mina: sa oled imeline inimene.",
+        "c22": "Kõik, mida sa praegu tunned, muutub aja jooksul kergemaks.",
+        "c23": "Hea, et sa siin oled. Mul on sinuga soe.",
+        "c24": "Sul on õigus pausile. Maailm ootab paar minutit.",
+        "c25": "Sa oskad juba palju — isegi kui ise seda ei märka."
+      },
+      "facts": {
+        "f01": "Kassid magavad keskmiselt 12–16 tundi ööpäevas.",
+        "f02": "Kassid ei tunne magusat maitset: nende magusaretseptori geen ei tööta.",
+        "f03": "Kassi keel on kaetud pisikeste konksukestega — nendega kammib ta karva nagu harjaga.",
+        "f04": "Kaheksajalal on kolm südant ja sinine veri: selles on raua asemel vask.",
+        "f05": "Päikesevalgus jõuab Maale umbes 8 minuti ja 20 sekundiga.",
+        "f06": "Banaanid on kaalium-40 tõttu kergelt radioaktiivsed, kuid see on täiesti ohutu.",
+        "f07": "Täiskasvanul on 206 luud, vastsündinul umbes 300 — paljud kasvavad hiljem kokku.",
+        "f08": "Veenusel tõuseb Päike läänest: planeet pöörleb „tagurpidi”.",
+        "f09": "Ööpäev Veenusel on pikem kui tema aasta: 243 Maa päeva vs 225.",
+        "f10": "Vombatid jätavad kuubikukujulist sõnnikut.",
+        "f11": "Merisaarmad hoiavad mõnikord une ajal käppadest kinni, et vool neid laiali ei kannaks.",
+        "f12": "Suvel muutub Eiffeli torn umbes 15 cm kõrgemaks: metall paisub kuumusest.",
+        "f13": "Sinivaala süda kaalub umbes 180 kg.",
+        "f14": "Marsil on päikeseloojangud sinised ja päevad oranžikasroosad.",
+        "f15": "Ajaloo lühim sõda — Inglise-Sansibari sõda 1896. aastal — kestis alla tunni.",
+        "f16": "Botaaniliselt pole maasikas mari, aga banaan on.",
+        "f17": "Mesilased tantsivad, et näidata kaaslastele, kust nad nektarit leidsid.",
+        "f18": "Aju moodustab umbes 2% keha massist, kuid kulutab umbes 20% kogu energiast.",
+        "f19": "Haid ilmusid Maale varem kui puud.",
+        "f20": "Flamingod on roosad toidus olevate pigmentide tõttu — vetikatest ja vähikestest.",
+        "f21": "Kosmoses pisarad ei voola, vaid kogunevad silma juurde kerakeseks.",
+        "f22": "Elevandid tunnevad end peeglis ära — seda oskavad väga vähesed loomad.",
+        "f23": "Vees levib heli umbes 4 korda kiiremini kui õhus.",
+        "f24": "Aasta Neptuunil kestab umbes 165 Maa aastat.",
+        "f25": "Vesi võib korraga keeda ja külmuda — nn kolmikpunktis."
+      }
+    },
+    "coats": {
+      "names": {
+        "black": "Must",
+        "ginger": "Punane",
+        "grey": "Hall",
+        "calico": "Kolmevärviline",
+        "siamese": "Siiami",
+        "frog": "Kärnkonn",
+        "dog": "Koer",
+        "fox": "Rebane",
+        "panda": "Panda",
+        "cow": "Lehmake",
+        "penguin": "Pingviin",
+        "beaver": "Kobras",
+        "anon": "Anonüümus",
+        "vampire": "Vampiir",
+        "tuxedo": "Smoking",
+        "cream": "Kreemjas",
+        "choco": "Šokolaad",
+        "lavender": "Lavendel",
+        "joker": "Naljakass",
+        "carer": "Toetuskass",
+        "scholar": "Teadlaskass",
+        "deer": "Põhjapõder"
+      }
+    },
+    "items": {
+      "names": {
+        "panama": "Päevakübar abibas",
+        "seeds": "Päevalilleseemned",
+        "coffee": "Kohv kaasa",
+        "chain": "Kuldkett",
+        "bandana": "Bandaana",
+        "cap": "Nokamüts tagurpidi",
+        "lemonade": "Limonaad „Buratino”",
+        "stripes": "Meremehesärk",
+        "glasses": "Prillid „Maatriks”",
+        "cig": "Sigaret",
+        "tracksuit": "Dressid abibas",
+        "mic": "Mikrofon",
+        "bag": "Meestekott",
+        "ushanka": "Kõrvikmüts",
+        "hawaii": "Havai särk",
+        "helmet": "Ehituskiiver",
+        "tablet": "Tahvelarvuti",
+        "mouse": "Hiir",
+        "skate": "Rula",
+        "puffer": "Sulejope",
+        "bike": "Jalgratas „Ural”",
+        "truck": "Rekka",
+        "suit": "Ülikond kikilipsuga",
+        "kitten": "Kassipoeg Sipsikule"
+      }
+    },
+    "moods": {
+      "names": {
+        "tears": "Pisarad",
+        "tired": "Väsinud",
+        "angry": "Vihane",
+        "neutral": "Rahulik",
+        "happy": "Õnnelik"
+      },
+      "partner": {
+        "tears": "kurb",
+        "tired": {
+          "m": "väsinud",
+          "f": "väsinud",
+          "n": "väsinud"
+        },
+        "angry": "vihane",
+        "neutral": "rahulik",
+        "happy": {
+          "m": "õnnelik",
+          "f": "õnnelik",
+          "n": "õnnelik"
+        }
+      },
+      "gender": {
+        "she": "Naine",
+        "he": "Mees"
+      }
+    },
+    "relationship": {
+      "yearly": "{title} · {n} aasta | {title} · {n} aastat",
+      "daysTogether": "{n} päev koos | {n} päeva koos",
+      "anniversary": "{n}. aastapäev"
+    }
+  },
+  "stores": {
+    "session": {
+      "other": {
+        "friend": {
+          "nom": "sõber",
+          "gen": "sõbra",
+          "dat": "sõbrale"
+        },
+        "partner": {
+          "nom": "partner",
+          "gen": "partneri",
+          "dat": "partnerile"
+        }
+      },
+      "together": {
+        "friends": "Nüüd olete koos!",
+        "pair": "Nüüd olete paar!"
+      },
+      "defaultName": {
+        "friend": "Sõber",
+        "partner": "Partner"
+      },
+      "petName": "Sipsik",
+      "offline": "Ühendus puudub. Näitame seda, mis oli eelmisel korral"
+    },
+    "taps": {
+      "unlocked": "{name} sai: {items}!",
+      "tired": "{name} on väsinud. Homme saab jälle pai teha 😴",
+      "cheered": "{name} on jälle õnnelik 💜"
+    }
+  },
+  "services": {
+    "notify": {
+      "copied": "Kopeeritud",
+      "copyManually": "Märgista link ja kopeeri see"
+    },
+    "api": {
+      "noResponse": "Server ei vastanud. Kontrolli internetti ja proovi uuesti",
+      "serverError": "Serveri viga",
+      "unknown": "Midagi läks valesti"
+    }
+  },
+  "game": {
+    "items": {
+      "seedsLabel": "SEEMNED",
+      "lemonadeLabel": "BURATINO"
+    }
+  },
+  "app": {
+    "brand": {
+      "name": "Sipsik",
+      "accent": "Love"
+    },
+    "nav": {
+      "label": "Jaotised",
+      "us": "Meie",
+      "plans": "Plaanid",
+      "home": "Kodu",
+      "games": "Mängud",
+      "shop": "Pood"
+    },
+    "plans": {
+      "label": "Plaanide jaotis",
+      "cal": "Kalender",
+      "go": "Kohad",
+      "wish": "Soovid",
+      "myWishlist": "Minu soovinimekiri",
+      "ourWishlist": "Meie soovinimekiri"
+    },
+    "demo": {
+      "you": "🧪 Demo · sina oled {name}",
+      "become": "Ole: {name}",
+      "reset": "Lähtesta",
+      "startOver": "Alusta otsast:",
+      "ready": "Valmis paar",
+      "blank": "Nullist"
+    },
+    "photo": "Foto",
+    "sheetLoading": "Laadime…",
+    "splashSkip": "Jäta vahele"
+  },
+  "shared": {
+    "photoPicker": {
+      "openFailed": "Seda fotot ei õnnestunud avada"
+    }
+  },
+  "care": {
+    "actions": {
+      "sosSent": "Signaal saadetud: {name} 💜",
+      "sosReplied": "Vastus saadetud 💜",
+      "sosResolved": "Hea, et sul on parem 🌤",
+      "talkSent": "Sõnum saadetud hoolivalt 🕊",
+      "talkReplied": "Vastus saadetud 🕊",
+      "talkClosed": "Hea, et te rääkisite 💜"
+    },
+    "breath": {
+      "title": "Hinga koos kiisuga",
+      "secondsLeft": "{n} s",
+      "in": "Sisse",
+      "hold": "Hoia hinge kinni",
+      "out": "Välja"
+    },
+    "reply": {
+      "pickOrWrite": "Vali vastus või kirjuta enda oma",
+      "placeholder": "Või kirjuta enda oma",
+      "submit": "Vasta"
+    },
+    "sosBanner": {
+      "asks": "{name} palub toetust",
+      "youReplied": {
+        "m": "Sa vastasid:",
+        "f": "Sa vastasid:",
+        "n": "Sa vastasid:"
+      }
+    },
+    "sosSheet": {
+      "title": "Mida sul praegu vaja on?",
+      "description": "{name} saab kohe Telegrami sõnumi koos vihjega, kuidas sind toetada.",
+      "pickKind": "Vali, mida sul praegu vaja on",
+      "placeholder": "Paar sõna, kui tahad (pole kohustuslik)",
+      "send": "Saada signaal"
+    },
+    "talkBanner": {
+      "wants": "{name} tahab hoolivalt rääkida",
+      "tip": "Proovi kõigepealt kuulda tundeid, mitte süüdistust. Ära hakka kohe end õigustama."
+    },
+    "talkSheet": {
+      "title": "Ütle hoolivalt",
+      "description": "Neli sammu vägivallatut suhtlemist. Nii kuuleb {name} sind ega hakka end kaitsma.",
+      "fillOneStep": "Täida vähemalt üks samm",
+      "fillStepsFirst": "Täida kõigepealt sammud",
+      "aiDone": "Valmis ✨ Kontrolli ja paranda vajadusel",
+      "factLabel": "1. Mis juhtus? Ainult fakt, ilma hinnanguteta",
+      "factPlaceholder": "Näiteks: eile tulid tund aega hiljem ega kirjutanud",
+      "blameHint": "Proovi ilma sõnadeta „alati” ja „mitte kunagi”: kirjelda üht konkreetset juhtumit",
+      "feelingsLabel": "2. Mida ma tunnen",
+      "needsLabel": "3. Mis on mulle oluline",
+      "askLabel": "4. Mida ma palun? Konkreetselt ja tehtavalt",
+      "askPlaceholder": "Näiteks: kui jääd hiljaks, kirjuta mulle paar sõna",
+      "assemble": "Pane sõnum kokku",
+      "resultLabel": "Valmis sõnum, saad seda muuta",
+      "resultAria": "Valmis sõnum",
+      "aiBusy": "Tehisaru mõtleb…",
+      "aiSoften": "✨ Tee pehmemaks tehisaruga"
+    }
+  },
+  "coats": {
+    "actions": {
+      "readyAnimal": "Valmis! {pet} on nüüd {name} 🎉",
+      "readyCoat": "Valmis! {pet} on uut värvi 🎉",
+      "paidLater": "Makse õnnestus. Uus värv ilmub minuti pärast, värskenda ekraani",
+      "paidAnimal": "Makse õnnestus! {pet} muutub…",
+      "paidCoat": "Makse õnnestus! Värvime: {pet}…",
+      "payFailed": "Makse ei õnnestunud. Proovi uuesti"
+    },
+    "button": {
+      "chosen": "Valitud",
+      "owned": "Olemas"
+    },
+    "card": {
+      "coats": "Värvid",
+      "choice": "{n} valikus",
+      "animals": "Teised loomad",
+      "animalsNote": "emotsioonide ja asjadega"
+    },
+    "sheet": {
+      "titleAnimal": "{pet} on nüüd {name}",
+      "titleCoat": "{pet}: värv „{name}”",
+      "foreverAnimalSolo": "Loom jääb sulle igaveseks. Asjad ja emotsioonid jäävad alles, kiisu saad igal hetkel tagasi.",
+      "foreverAnimalPair": "Loom jääb teile mõlemale igaveseks. Asjad ja emotsioonid jäävad alles, kiisu saad igal hetkel tagasi.",
+      "foreverCoatSolo": "Värv jääb sulle igaveseks. Asjad ja emotsioonid jäävad alles, kiisu saad igal hetkel tagasi.",
+      "foreverCoatPair": "Värv jääb teile mõlemale igaveseks. Asjad ja emotsioonid jäävad alles, kiisu saad igal hetkel tagasi.",
+      "updateTelegram": "Uuenda Telegrami, et tähtedega osta",
+      "opening": "Avame makse…",
+      "retry": "Proovi uuesti",
+      "buy": "Osta {price} ⭐ eest",
+      "notNow": "Mitte praegu",
+      "payNote": "Makse Telegrami tähtedega. Küsimused ostu kohta: /paysupport botis",
+      "fallbackTitle": "Värv"
+    },
+    "band": {
+      "shop": "Pood",
+      "current": "Praegu: {name}",
+      "foreverSolo": "Välimused jäävad sulle igaveseks",
+      "foreverShared": "Välimused on teil ühised, igaveseks"
+    },
+    "talking": {
+      "title": "Rääkivad kassid",
+      "every": "Esimese pai ja seejärel iga {n}. pai järel ütleb kiisu midagi",
+      "soon": "Varsti",
+      "chosen": "Valitud",
+      "choose": "Vali"
+    }
+  },
+  "notes": {
+    "sheet": {
+      "titleSolo": "Kiri tulevasele endale",
+      "titlePair": "Üllatuskiri",
+      "descriptionSolo": "Jõuab sinuni Telegrami juhuslikul hetkel nädala jooksul. Täpset aega ei tea keegi, isegi mitte sina.",
+      "descriptionPair": "Saaja: {name}. Jõuab kohale juhuslikul hetkel nädala jooksul. Täpset aega ei tea keegi, isegi mitte sina.",
+      "empty": "Kirjuta kirja tekst",
+      "sent": "Kiri lendas minema. See saabub ootamatult 💌",
+      "textAria": "Kirja tekst",
+      "placeholderSolo": {
+        "m": "Näiteks: ära unusta, kuidas sa selle nädalaga hakkama said",
+        "f": "Näiteks: ära unusta, kuidas sa selle nädalaga hakkama said",
+        "n": "Näiteks: ära unusta, kuidas sa selle nädalaga hakkama said"
+      },
+      "placeholderPair": "Kirjuta midagi soojad",
+      "send": "Saada juhuslikult"
+    },
+    "sent": {
+      "cancelled": "Kiri tühistatud",
+      "delivered": "Kohale toimetatud {when}",
+      "onTheWay": "Teel · jõuab kohale hiljemalt {date}",
+      "cancel": "Tühista kiri"
+    }
+  },
+  "onboarding": {
+    "title": {
+      "start": "Tere, {name}!",
+      "create": "Uus paar",
+      "friends": "Oleme sõbrad",
+      "solo": "Sina ja Sipsik",
+      "join": "Kutsega"
+    },
+    "submit": {
+      "create": "Loo paar",
+      "friends": "Loo",
+      "solo": "Alusta"
+    },
+    "needStart": "Märgi, mis päevast olete koos",
+    "needCode": "Sisesta kood",
+    "intro": "Sipsik Love on hubane koht kiisuga, kes kogub pai eest asju. Sees on fotodega soovinimekiri, sünnipäevadega kalender, ostud, kodutööd ja üllatuskirjad. Paarile, sõpradele või ainult sulle.",
+    "choose": {
+      "pair": "Oleme paar",
+      "friends": "Oleme sõbrad",
+      "solo": "Ainult mina ja Sipsik",
+      "join": "Mul on kutse"
+    },
+    "join": {
+      "text": "Kõige lihtsam on avada link, mille sulle saatsid. Kui sul on ainult kuuemärgiline kood, sisesta see siia.",
+      "placeholder": "Näiteks K7F2QX",
+      "aria": "Kutsekood",
+      "submit": "Liitu"
+    },
+    "form": {
+      "soloText": "Sinu kiisu, soovinimekiri, ostud, kodutööd, kalender, tänulikkuse päevik ja kirjad tulevasele endale. Kõik see ainult sulle.",
+      "friendsText": "Ühine kiisu, fotodega soovinimekirjad, sünnipäevadega kalender, ostud ja üllatuskirjad kahele sõbrale. Pärast loomist kutsud sõbra lingiga.",
+      "name": "Mis su nimi on",
+      "gender": "Kuidas sinu poole pöörduda",
+      "startDate": "Suhte alguskuupäev",
+      "pickDate": "Vali kuupäev",
+      "startHint": "Sellest päevast loeb Sipsik, mitu päeva olete koos. Hiljem saab seadetes muuta",
+      "petName": "Kiisu nimi",
+      "defaultPet": "Sipsik"
+    }
+  },
+  "status": {
+    "loading": "Laadime sinu kassi…",
+    "notg": {
+      "title": "Ava mind Telegramis",
+      "text": "Sipsik Love töötab Telegrami sees. Leia bot",
+      "tap": "ja vajuta „Ava Sipsik Love”."
+    },
+    "error": {
+      "title": "Midagi läks valesti",
+      "retry": "Proovi uuesti"
+    }
+  },
+  "calendar": {
+    "today": "täna",
+    "remind": {
+      "solo": "Tuletame sulle meelde 3 päeva enne ja samal päeval",
+      "both": "Tuletame teile mõlemale meelde 3 päeva enne ja samal päeval"
+    },
+    "month": {
+      "today": "Täna",
+      "prev": "Eelmine kuu",
+      "next": "Järgmine kuu",
+      "legend": {
+        "plan": "Plaan",
+        "birthday": "Sünnipäev",
+        "ourDate": "Meie kuupäev",
+        "importantDate": "Oluline kuupäev"
+      }
+    },
+    "day": {
+      "birthday": "Sünnipäev: {name}",
+      "birthdayAge": "Sünnipäev: {name}, {age}",
+      "allDay": "päev",
+      "removePlan": "Kustuta plaan",
+      "empty": "Sellele päevale pole veel midagi",
+      "placeholder": "Mida plaanime",
+      "time": "Kellaaeg",
+      "needTitle": "Kirjuta, mida plaanite",
+      "added": "Plaan lisatud: {date}"
+    },
+    "birthdays": {
+      "title": "Sünnipäevad",
+      "name": "Nimi",
+      "date": "Sünnikuupäev",
+      "turns": "{when} · saab {age}",
+      "needFields": "Vaja on nime ja kuupäeva",
+      "added": "Lisatud: {name}"
+    },
+    "dates": {
+      "title": "Olulised kuupäevad",
+      "placeholder": "Näiteks esimene kohtamine",
+      "date": "Kuupäev",
+      "yearly": "Korda igal aastal",
+      "past": "oli",
+      "needFields": "Vaja on nimetust ja kuupäeva",
+      "added": "Kuupäev lisatud 💗"
+    }
+  },
+  "places": {
+    "band": {
+      "title": "Kuhu täna läheme?",
+      "idle": "Las loos otsustab",
+      "again": "Veel kord",
+      "spin": "Keeruta",
+      "goToday": "Läheme täna",
+      "planTitle": "Läheme: {place}",
+      "planned": "Lisatud tänasesse kalendrisse"
+    },
+    "page": {
+      "title": "Meie kohad",
+      "count": "{n} koht | {n} kohta",
+      "placeholder": "Kohvik, park, kino",
+      "picked": "loos",
+      "needTwo": "Lisa vähemalt kaks kohta ja ratas valib teie eest"
+    }
+  },
+  "wishlist": {
+    "page": {
+      "mine": "Mina soovin",
+      "partner": "{name} soovib",
+      "whose": "Kelle nimekiri",
+      "noPartner": "Kui {other} liitub, ilmuvad siia tema soovid.",
+      "secretMine": "Kes sulle kingitust valmistab, seda sa ei näe",
+      "secretPartner": "Märgi, et kingid sina. {name} seda ei näe",
+      "add": "+ Lisa soov",
+      "emptyMine": "Nimekiri on veel tühi. Lisa esimene soov.",
+      "emptyPartner": {
+        "m": "{name} pole veel midagi soovinud. Lisa esimene soov.",
+        "f": "{name} pole veel midagi soovinud. Lisa esimene soov.",
+        "n": "{name} pole veel midagi soovinud. Lisa esimene soov."
+      }
+    },
+    "form": {
+      "titleMine": "Uus soov mulle",
+      "titlePartner": "Uus soov · {name}",
+      "photosFull": "Fotod: {limit}/{limit}. Uue lisamiseks kustuta mõni fotoga soov",
+      "photoAdded": "Foto lisatud",
+      "addPhoto": "Lisa foto",
+      "replaceHint": "Vajuta, et vahetada",
+      "photoHint": "Ekraanipilt või foto asjast · {used}/{limit}",
+      "what": "Mida soovid",
+      "price": "Hind",
+      "link": "Link",
+      "note": "Suurus, värv, kust osta"
+    },
+    "card": {
+      "remove": "Kustuta soov",
+      "link": "Link",
+      "confirmRemove": "Kustutada?",
+      "unreserve": "Ei kingi",
+      "reserve": "Kingin mina",
+      "markDone": "Täitus"
+    },
+    "photo": {
+      "done": "Täitus",
+      "reserved": "Kingin mina",
+      "open": "Ava foto",
+      "replace": "Vaheta foto",
+      "add": "+ foto",
+      "none": "fotota"
+    },
+    "toast": {
+      "needTitle": "Kirjuta, mida soovid",
+      "savingWithPhoto": "Salvestame koos fotoga…",
+      "added": "Soov lisatud",
+      "unreserved": "Märge eemaldatud",
+      "reserved": "Märgitud: kingid sina 🎁",
+      "done": "Hurraa, täitus ✨",
+      "removed": "Soov kustutatud",
+      "photoUnreadable": "Seda fotot ei õnnestunud avada",
+      "photoUploading": "Laadime fotot üles…",
+      "photoAdded": "Foto lisatud"
+    }
+  },
+  "home": {
+    "band": {
+      "title": "Kodu",
+      "shop": "Ostud",
+      "chores": "Kodutööd",
+      "section": "Jaotis"
+    },
+    "shop": {
+      "title": "Ostud",
+      "left": "jäänud {n}",
+      "allBought": "kõik ostetud",
+      "bought": "Ostetud",
+      "empty": "Nimekiri on tühi. Lisa, mida on vaja osta.",
+      "clear": "Eemalda ostetud",
+      "placeholder": "Mida osta"
+    },
+    "shopSheet": {
+      "title": "Lisa ostudesse",
+      "inList": "Juba nimekirjas: {items}",
+      "empty": "Nimekiri on veel tühi",
+      "done": "Valmis"
+    },
+    "chores": {
+      "title": "Kodutööd",
+      "doneToday": "Täna tehtud",
+      "swap": "Vaheta, kes teeb",
+      "resetHint": "Linnukesed kustuvad iga päev",
+      "resetHintPair": "Linnukesed kustuvad iga päev. Vajuta nimele, et töö üle anda"
+    },
+    "choreForm": {
+      "placeholder": "Näiteks lillede kastmine",
+      "who": "Kes teeb",
+      "freq": "Kui tihti",
+      "submit": "Lisa töö"
+    },
+    "tally": {
+      "unit": "töö | tööd",
+      "doneToday": "täna tehtud {done}/{count}"
+    },
+    "toast": {
+      "alreadyInList": "Juba nimekirjas",
+      "added": "Lisatud: {title}",
+      "needChoreTitle": "Kirjuta töö nimi",
+      "choreAdded": "Töö lisatud"
+    }
+  },
+  "games": {
+    "title": "Mängud",
+    "soon": "Varsti tulevad siia minimängud teile kahele 🎮"
+  },
+  "us": {
+    "band": {
+      "segments": {
+        "today": "Täna",
+        "mem": "Mälestused",
+        "thanks": "Aitäh"
+      },
+      "segmentsLabel": "Jaotis",
+      "pet": "Tee kiisule pai",
+      "settings": "Seaded",
+      "nextItem": "Veel {n} asjani „{name}”",
+      "newYear": {
+        "before": "🎄 Uue aastani {n} päev | 🎄 Uue aastani {n} päeva",
+        "eve": "🎄 Homme on uusaasta!",
+        "after": "🎉 Head uut aastat!"
+      }
+    },
+    "speech": {
+      "tired": "Olen väsinud, homseni 😴"
+    },
+    "streak": {
+      "startSolo": "Tule iga päev ja seeria algab",
+      "startCouple": "Tulge mõlemad iga päev ja seeria algab",
+      "daysSolo": "{n} päev järjest koos kiisuga | {n} päeva järjest koos kiisuga",
+      "daysCouple": "{n} päev järjest koos | {n} päeva järjest koos",
+      "withWait": "{text} · ootame: {name}",
+      "waitToday": "Täna ootame: {name}"
+    },
+    "thanks": {
+      "empty": "Kirjuta, mille eest aitäh",
+      "savedJournal": "Päevikusse kirjutatud 💛",
+      "sent": "Aitäh saadetud 💛"
+    },
+    "care": {
+      "sosTitle": "Raske?",
+      "sosText": "{name} saab vihje, kuidas sind toetada",
+      "talkTitle": "Midagi tegi haiget?",
+      "talkText": "Aitan seda öelda hoolivalt, ilma süüdistusteta"
+    },
+    "question": {
+      "eyebrow": "Päeva küsimus",
+      "partnerAnswered": "{name} on juba vastanud. Vasta, et näha vastust",
+      "partnerLocked": "Kui olete mõlemad vastanud, näed, mida {name} vastas",
+      "empty": "Kirjuta vastus",
+      "saved": "Vastus salvestatud 💬",
+      "placeholder": "Sinu vastus",
+      "submit": "Vasta",
+      "you": "Sina",
+      "partnerWaiting": "{name} pole veel vastanud. Vastus ilmub siia"
+    },
+    "tasks": {
+      "title": "Päeva ülesanded",
+      "left": "jäänud {n}",
+      "allDone": "kõik tehtud 🎉",
+      "done": "Tehtud",
+      "doneByMe": {
+        "m": "Märkisid sina",
+        "f": "Märkisid sina",
+        "n": "Tehtud"
+      },
+      "doneByPartner": {
+        "m": "Märkis {name}",
+        "f": "Märkis {name}",
+        "n": "Märkis {name}"
+      },
+      "bonus": "+{n} pai · {name} ⭐ | +{n} paid · {name} ⭐"
+    },
+    "gender": {
+      "saved": "Valmis 💜",
+      "question": "Kuidas sinu poole pöörduda?",
+      "label": "Kuidas sinu poole pöörduda",
+      "whySolo": "Et {name} pöörduks sinu poole õigesti",
+      "whyCouple": "Et tekstid sinu kohta kõlaksid õigesti"
+    },
+    "items": {
+      "title": "Kiisu asjad",
+      "todayTaps": "{done} / {cap} täna",
+      "next": "Järgmine: {name}",
+      "all": "{name} on kõik kokku kogunud",
+      "left": "veel {n}",
+      "worn": "Seljas",
+      "off": "Ära võetud",
+      "cost": "{n} pai | {n} paid",
+      "collapse": "Peida",
+      "showAll": "Kõik {n} asja: seemnetest kassipojani"
+    },
+    "memory": {
+      "byMe": "sina",
+      "meta": "{when} · {who}",
+      "deleted": "Kustutatud",
+      "openPhoto": "Ava foto",
+      "confirmDelete": "Kindlasti kustutada?"
+    },
+    "memoryForm": {
+      "title": "Uus mälestus",
+      "empty": "Lisa foto või paar sõna",
+      "savingPhoto": "Salvestame koos fotoga…",
+      "saved": "Mälestus salvestatud 📸",
+      "photoAdded": "Foto lisatud",
+      "addPhoto": "Lisa foto",
+      "tapToReplace": "Vajuta, et vahetada",
+      "photoOptional": "Võib ka ilma fotota",
+      "placeholder": "Mis meelde jäi?",
+      "when": "Millal see oli"
+    },
+    "missed": {
+      "title": "{name} igatses sind {n} päev 🥺 | {name} igatses sind {n} päeva 🥺",
+      "text": "Tee talle pai ja ta naeratab jälle.",
+      "welcomeTitle": "Tere tulemast tagasi 💜",
+      "welcomeText": "{name} on rõõmus sind nähes. Tule, millal tahad: ta on alati siin."
+    },
+    "mood": {
+      "title": "Kuidas sul täna on?",
+      "partnerToday": "{name} täna:",
+      "partnerUnknown": "pole veel märkinud"
+    },
+    "note": {
+      "titleSolo": "Kiri tulevasele endale",
+      "titleCouple": "Üllatuskiri",
+      "textSolo": "Jõuab sinuni nädala jooksul juhuslikul hetkel",
+      "textCouple": "{name} saab selle nädala jooksul juhuslikul hetkel",
+      "onTheWay": "{text}. Teel: {n}",
+      "write": "Kirjuta"
+    },
+    "quick": {
+      "wish": "Soov",
+      "shop": "Ost",
+      "plan": "Plaan"
+    },
+    "received": {
+      "titleSolo": "Kirjad minevikust",
+      "titleCouple": "{name} kirjutas sulle"
+    },
+    "selfCare": {
+      "title": "🫂 Raske päev",
+      "text": "Nii juhtub ja see on normaalne. Võid lihtsalt kiisuga koos natuke hingata: paar minutit ja läheb pisut kergemaks.",
+      "breathe": "Hinga koos kiisuga",
+      "helpText": "Kui sul on väga raske, ära hoia seda endas: kirjuta lähedasele või helista kriisiabi liinile, seal kuulatakse sind tasuta ja anonüümselt.",
+      "findHelpline": "Leia abiliin ›"
+    },
+    "soon": {
+      "title": "Ära unusta",
+      "calendar": "Kalender ›",
+      "when": "{day}, {time}",
+      "birthday": "Sünnipäev: {name}",
+      "empty": "Veel ei midagi. Lisa plaane kalendrisse."
+    },
+    "support": {
+      "eyebrow": "Signaal saadetud",
+      "waiting": "{name} sai signaali Telegrami. Vastus ilmub siia",
+      "breathe": "Hinga koos kiisuga",
+      "better": "Mul on juba parem"
+    },
+    "talk": {
+      "eyebrow": "Sinu sõnum · {name}",
+      "waiting": "{name} sai sõnumi. Vastus ilmub siia",
+      "done": "Me rääkisime ✓"
+    },
+    "feed": {
+      "fromMe": "Sina → {name}",
+      "toMe": "{name} → sulle",
+      "like": "Meeldib",
+      "liked": "Meeldis",
+      "confirmDelete": "Kustutada?"
+    },
+    "thanksPrompt": {
+      "title": "Aitäh pisiasjade eest",
+      "textSolo": {
+        "m": "Mille eest oled tänasele päevale tänulik?",
+        "f": "Mille eest oled tänasele päevale tänulik?",
+        "n": "Mille eest oled tänasele päevale tänulik?"
+      },
+      "textCouple": {
+        "m": "Mida head tegi {name} täna?",
+        "f": "Mida head tegi {name} täna?",
+        "n": "Mida head tegi {name} täna?"
+      },
+      "write": "Kirjuta",
+      "thank": "Täna"
+    },
+    "tips": {
+      "title": "Kuidas siin kõik käib",
+      "gotIt": "Selge",
+      "solo": {
+        "tap": {
+          "title": "Tee kiisule pai:",
+          "text": "pai eest saab ta asju. Päeva ülesanded annavad boonust."
+        },
+        "wishlist": {
+          "title": "Soovinimekiri",
+          "text": "fotodega: kulub ära, kui küsitakse, mida sulle kinkida."
+        },
+        "note": {
+          "title": "Kiri tulevasele endale",
+          "text": "jõuab sinuni nädala jooksul juhuslikul hetkel."
+        },
+        "hardDay": {
+          "title": "Raske päev?",
+          "text": "Märgi oma tuju ja {name} pakub koos hingata."
+        }
+      },
+      "couple": {
+        "tap": {
+          "title": "Tehke kiisule pai",
+          "text": "kahekesi. Paid on ühised, nende eest saab kiisu asju."
+        },
+        "wishlist": {
+          "title": "Soovinimekiri:",
+          "text": "nupp „Kingin mina” {other} soovi juures. Ta ei saa teada, kes kingib."
+        },
+        "note": {
+          "title": "Kiri",
+          "text": "jõuab {other} nädala jooksul juhuslikul hetkel."
+        },
+        "settings": {
+          "before": "Kutse saatmise ja teavitused leiad",
+          "link": "seadetest",
+          "after": "üleval paremal."
+        }
+      }
+    },
+    "stats": {
+      "daysSolo": "päev koos kiisuga | päeva koos kiisuga",
+      "daysFriends": "päev koos Sipsik Love’is | päeva koos Sipsik Love’is",
+      "daysPair": "päev koos | päeva koos",
+      "since": "alates {date}",
+      "anniversaryToday": "Täna on {years}. aastapäev",
+      "toAnniversary": "päev {years}. aastapäevani | päeva {years}. aastapäevani",
+      "wishes": "soov nimekirjas | soovi nimekirjas",
+      "memories": "mälestus | mälestust"
+    },
+    "journal": {
+      "title": {
+        "m": "Täna olen tänulik…",
+        "f": "Täna olen tänulik…",
+        "n": "Täna olen tänulik…"
+      },
+      "placeholder": "Näiteks: sooja tee ja vaikse õhtu eest",
+      "submit": "Kirjuta üles 💛",
+      "week": "Nädalas",
+      "total": "Kokku",
+      "entries": "sissekanne | sissekannet",
+      "empty": "Tänulikkuse päevik: iga päev üks rida millestki heast. Kuu aja pärast on seda tore üle lugeda 💛"
+    },
+    "thanksSection": {
+      "mineWeek": "Sina nädalas",
+      "partnerWeek": "{name} nädalas",
+      "unit": "aitäh",
+      "waitPartner": "Kui {other} liitub, saate siin teineteist tänada.",
+      "title": "Aitäh, {name}…",
+      "placeholder": "Näiteks: et keetsid mulle õhtul teed",
+      "submit": "Täna 💛",
+      "empty": "Siia tulevad teie „aitähid” pisiasjade eest, mida on lihtne märkamata jätta. Kirjuta esimene 💛"
+    },
+    "memories": {
+      "yearsAgo": "{n} aasta tagasi | {n} aastat tagasi",
+      "limitReached": "Mälestusi {limit}/{limit}. Uue lisamiseks kustuta mõni vana",
+      "add": "+ Lisa mälestus · {n}/{limit}",
+      "onThisDay": "Sel päeval",
+      "empty": "Siia tulevad teie hetked: foto ja paar sõna päevast. Aasta pärast näitab Sipsik neid teile uuesti."
+    }
+  },
+  "server": {
+    "tasks": {
+      "pair": {
+        "t00": "Öelge teineteisele üks kompliment",
+        "t01": "Kallistage 20 sekundit",
+        "t02": "Tehke ühine selfie",
+        "t03": "Kirjuta, mille eest oled täna partnerile tänulik",
+        "t04": "Valmistage koos midagi süüa",
+        "t05": "Jalutage 15 minutit ilma telefonideta",
+        "t06": "Meenutage oma esimest kohtamist",
+        "t07": "Saada partnerile naljakas meem",
+        "t08": "Tantsige ühe laulu saatel",
+        "t09": "Rääkige teineteisele, mis oli päeva parim hetk",
+        "t10": "Jooge koos teed või kohvi",
+        "t11": "Pange teineteisele kokku kolmeloo playlist",
+        "t12": "Tehke teineteisele õlamassaaži",
+        "t13": "Vaadake koos üks osa või lühike video",
+        "t14": "Kirjutage koos soovinimekirja üks soov",
+        "t15": "Mõelge välja plaan järgmiseks nädalavahetuseks",
+        "t16": "Rääkige, mida sel nädalal õppisite",
+        "t17": "Tehke väike üllatus niisama",
+        "t18": "Mängige 10 minutit mõnda mängu",
+        "t19": "Öelge, mis teile teineteise välimuse juures meeldib",
+        "t20": "Meenutage kõige naljakamat ühist hetke",
+        "t21": "Korrastage koos üks riiul või sahtel",
+        "t22": "Lugege teineteisele paar lehekülge ette",
+        "t23": "Suudelge lihtsalt niisama",
+        "t24": "Pildistage midagi ilusat ja saatke teineteisele",
+        "t25": "Lisage uus koht loosi „Kuhu läheme”",
+        "t26": "Rääkige unistusest, millest pole ammu rääkinud",
+        "t27": "Istuge 5 minutit vaikuses kõrvuti",
+        "t28": "Kirjutage teineteisele paberil kiri",
+        "t29": "Toitke Sipsikut: 50 pai kahe peale"
+      },
+      "solo": {
+        "t00": "Joo rahulikult klaas vett",
+        "t01": "Jaluta 15 minutit ilma telefonita",
+        "t02": "Kirjuta üles kolm asja, mille eest oled täna tänulik",
+        "t03": "Kirjuta kiri tulevasele endale",
+        "t04": "Valmista endale midagi maitsvat",
+        "t05": "Tantsi oma lemmiklaulu saatel",
+        "t06": "Lisa soovinimekirja see, millest oled ammu unistanud",
+        "t07": "Korrasta üks riiul või sahtel",
+        "t08": "Helista või kirjuta kellelegi, keda igatsed",
+        "t09": "Tee 10-minutiline venitus",
+        "t10": "Loe 10 lehekülge raamatut",
+        "t11": "Pildista midagi ilusat",
+        "t12": "Lisa uus koht loosi „Kuhu läheme”",
+        "t13": "Tee endale üks kompliment",
+        "t14": "Mine pool tundi varem magama",
+        "t15": "Tee endale väike meeldiv üllatus",
+        "t16": "Istu 5 minutit vaikuses",
+        "t17": "Planeeri nädalavahetuseks midagi rõõmsat",
+        "t18": "Meenuta, mille üle oled sel nädalal uhke",
+        "t19": "Salvesta meeldiv hetk mälestustesse",
+        "t20": "Joo rahulikult teed või kohvi",
+        "t21": "Toida Sipsikut: 50 pai"
+      },
+      "friends": {
+        "t00": "Saatke teineteisele naljakas meem",
+        "t01": "Rääkige teineteisele, mis oli päeva parim hetk",
+        "t02": "Tehke ühine selfie või videokõne",
+        "t03": "Kirjuta, mille poolest sa sõpra hindad",
+        "t04": "Mõelge välja, kuhu nädalavahetusel koos minna",
+        "t05": "Jagage laulu, mis praegu peas keerleb",
+        "t06": "Meenutage, kuidas te tuttavaks saite",
+        "t07": "Lisage uus koht loosi „Kuhu läheme”",
+        "t08": "Soovitage teineteisele filmi või sarja",
+        "t09": "Rääkige, mida sel nädalal õppisite",
+        "t10": "Kirjutage teineteisele üllatuskiri",
+        "t11": "Meenutage kõige naljakamat ühist hetke",
+        "t12": "Vaadake teineteise soovinimekirja",
+        "t13": "Pildistage midagi ilusat ja saatke teineteisele",
+        "t14": "Mängige 10 minutit mõnda mängu",
+        "t15": "Rääkige unistusest, millest pole ammu rääkinud",
+        "t16": "Tehke väike üllatus niisama",
+        "t17": "Arutage, mida kumbki tahab sel kuul jõuda teha",
+        "t18": "Öelge teineteisele üks kompliment",
+        "t19": "Pange teineteisele kokku kolmeloo playlist",
+        "t20": "Minge koos kohvile või helistage teineteisele tee kõrvale",
+        "t21": "Toitke Sipsikut: 50 pai kahe peale"
+      }
+    },
+    "questions": {
+      "pair": {
+        "q00": "Millist hetke meie suhtest meenutad kõige sagedamini?",
+        "q01": "Kuhu tahaksid järgmisel aastal koos reisida?",
+        "q02": "Mida ma teen, mis teeb sul soojaks?",
+        "q03": "Mis on meie ühine laul?",
+        "q04": "Mis sind täna naerma ajas?",
+        "q05": "Millist rooga tahaksid, et me koos valmistaksime?",
+        "q06": "Mida ootad sellelt nädalalt?",
+        "q07": "Milline minu kingitus on sulle kõige rohkem meelde jäänud?",
+        "q08": "Millest sa lapsena unistasid?",
+        "q09": "Milline on sinu ideaalne puhkepäev?",
+        "q10": "Mida ütleksid endale meie tutvumise päeval?",
+        "q11": "Millist filmi peaksime koos vaatama?",
+        "q12": "Mida uut tahaksid koos proovida?",
+        "q13": "Mille eest oled täna tänulik?",
+        "q14": "Milline minu harjumus sind liigutab?",
+        "q15": "Milline koht on sinu jaoks kõige hubasem?",
+        "q16": "Kui meil oleks terve vaba päev, kuidas me selle veedaksime?",
+        "q17": "Milline on su tuju praegu ühe sõnaga?",
+        "q18": "Mis sind aitab, kui oled väsinud?",
+        "q19": "Millise traditsiooni tahaksid koos alustada?",
+        "q20": "Millisena näed meie kodu viie aasta pärast?",
+        "q21": "Mis sind inspireerib?",
+        "q22": "Milline raamat või sari on sind hiljuti köitnud?",
+        "q23": "Millist komplimenti on sulle kõige meeldivam kuulda?",
+        "q24": "Mida lisaksid meie soovinimekirja kohe praegu?",
+        "q25": "Milline aastaaeg on sulle kõige lähedasem ja miks?",
+        "q26": "Mida hindad meie suhtes kõige rohkem?",
+        "q27": "Milline toit meenutab sulle lapsepõlve?",
+        "q28": "Mida tahaksid sel aastal õppida?",
+        "q29": "Kuidas kirjeldaksid meid kolme sõnaga?",
+        "q30": "Mis sind täna rõõmustas?",
+        "q31": "Mille pärast oled viimasel ajal muretsenud?",
+        "q32": "Milline meie kohtamine oli kõige parem?",
+        "q33": "Millist supervõimet tahaksid omada?",
+        "q34": "Mida tähendab sinu jaoks hoolimine?",
+        "q35": "Milline heli või lõhn seostub sulle minuga?",
+        "q36": "Mida tahad enne aasta lõppu jõuda teha?",
+        "q37": "Milline on sinu lemmikviis koos puhata?",
+        "q38": "Kui Sipsik oskaks rääkida, mida ta ütleks?",
+        "q39": "Mis sind minu juures üllatas?",
+        "q40": "Milline ilm on kohtamiseks ideaalne?",
+        "q41": "Mida muudaksid oma päevas, kui saaksid?",
+        "q42": "Millise oma teo üle oled uhke?",
+        "q43": "Millist seiklust tahaksid koos kogeda?",
+        "q44": "Mis on sinu jaoks parim kingitus niisama?",
+        "q45": "Milline on sinu soojem talvemälestus meist?",
+        "q46": "Milline sa koolis olid?",
+        "q47": "Mis sind kõige paremini rahustab?",
+        "q48": "Milline väike rituaal sulle meie juures meeldib?",
+        "q49": "Mida tahaksid, et ma sagedamini ütleksin?"
+      },
+      "solo": {
+        "q00": "Mis sind täna rõõmustas?",
+        "q01": "Milline on su tuju praegu ühe sõnaga?",
+        "q02": "Mille eest oled täna tänulik?",
+        "q03": "Millest sa lapsena unistasid?",
+        "q04": "Milline on sinu ideaalne puhkepäev?",
+        "q05": "Mida tahad sel aastal õppida?",
+        "q06": "Mis sind aitab, kui oled väsinud?",
+        "q07": "Milline koht on sinu jaoks kõige hubasem?",
+        "q08": "Milline raamat või sari on sind hiljuti köitnud?",
+        "q09": "Millist laulu oled viimasel ajal kuulanud?",
+        "q10": "Millise oma teo üle oled uhke?",
+        "q11": "Mida tahad enne aasta lõppu jõuda?",
+        "q12": "Milline toit meenutab sulle lapsepõlve?",
+        "q13": "Mis sind inspireerib?",
+        "q14": "Millise supervõime sa valiksid?",
+        "q15": "Kui Sipsik oskaks rääkida, mida ta sulle ütleks?",
+        "q16": "Millist seiklust tahaksid kogeda?",
+        "q17": "Mis läks täna paremini, kui ootasid?",
+        "q18": "Millist komplimenti on sulle kõige meeldivam kuulda?",
+        "q19": "Milline väike hetk oli täna meeldiv?",
+        "q20": "Millise uue traditsiooni tahaksid alustada?",
+        "q21": "Millisena näed oma kodu viie aasta pärast?"
+      },
+      "friends": {
+        "q00": "Millist hetke meie sõprusest meenutad kõige sagedamini?",
+        "q01": "Kuhu tahaksid koos sõita?",
+        "q02": "Mis sind täna naerma ajas?",
+        "q03": "Millist filmi peame kindlasti koos vaatama?",
+        "q04": "Milline on sinu ideaalne puhkepäev?",
+        "q05": "Millest sa lapsena unistasid?",
+        "q06": "Mis sind viimasel ajal inspireerib?",
+        "q07": "Milline raamat või sari on sind hiljuti köitnud?",
+        "q08": "Millist laulu kuulad korduvalt?",
+        "q09": "Mida uut tahad sel aastal proovida?",
+        "q10": "Milline toit meenutab sulle lapsepõlve?",
+        "q11": "Millist supervõimet tahaksid omada?",
+        "q12": "Mis sind aitab, kui oled väsinud?",
+        "q13": "Milline koht on sinu jaoks kõige hubasem?",
+        "q14": "Mida lisaksid oma soovinimekirja kohe praegu?",
+        "q15": "Kuidas kirjeldaksid meie sõprust kolme sõnaga?",
+        "q16": "Milline aastaaeg on sulle kõige lähedasem ja miks?",
+        "q17": "Kui Sipsik oskaks rääkida, mida ta ütleks?",
+        "q18": "Milline väike hetk oli täna meeldiv?",
+        "q19": "Millise traditsiooni peaksime alustama?",
+        "q20": "Mida tahaksid õppida?",
+        "q21": "Mida tahad enne aasta lõppu jõuda?"
+      }
+    },
+    "sosTips": {
+      "hug": "Ära küsi „mis juhtus”. Lihtsalt kallista ja ole paar minutit lähedal.",
+      "listen": "Kuula, ära sega vahele ega anna nõu, kui seda ei paluta. Võid lihtsalt öelda: „Ma kuulen sind.”",
+      "space": "Anna natuke aega ja ära võta seda isiklikult. Kirjuta, et oled olemas ja võib tulla igal hetkel.",
+      "calm": "Tehke umbes 20-minutiline paus. Siis alusta „mina”-sõnumiga: „mul oli haiget, kui…”, mitte „sa alati…”. Eesmärk on teineteist mõista, mitte vaidlust võita.",
+      "care": "Tee, pleed, midagi maitsvat või paar sooja sõna. Väike hoolitsus tähendab praegu väga palju."
+    },
+    "sosReplies": {
+      "r00": "Olen siin 💜",
+      "r01": "Tulen kallistama 🫂",
+      "r02": "Kuulan sind 👂",
+      "r03": "Annan sulle aega 🌙",
+      "r04": "Lepime ära 🕊"
+    },
+    "talkReplies": {
+      "r00": "Ma kuulen sind 💜",
+      "r01": "Anna mulle andeks",
+      "r02": "Arutame õhtul",
+      "r03": "Mul on vaja natuke mõelda"
+    },
+    "newYear": {
+      "tasks": {
+        "pair": {
+          "t00": "Ehtige koos kuusk või vähemalt üks oks",
+          "t01": "Riputage üles tulede vanik ja pange see õhtul põlema",
+          "t02": "Jooge koos kakaod või hõõgveini",
+          "t03": "Vaadake koos üht uusaastafilmi",
+          "t04": "Kirjutage teineteisele käsitsi kaart",
+          "t05": "Tehke lumememm või lumeingel",
+          "t06": "Soovige kumbki valjusti üks soov uueks aastaks",
+          "t07": "Rääkige, mille eest olete teineteisele sel aastal tänulikud",
+          "t08": "Lõigake koos paberist lumehelves",
+          "t09": "Lisage soovinimekirja oma unistuste uusaastakingitus",
+          "t10": "Pange kokku kolmelooline pühade playlist",
+          "t11": "Küpsetage või ostke piparkooke",
+          "t12": "Meenutage selle aasta kõige soojemat hetke",
+          "t13": "Mõelge välja plaan vana-aasta õhtuks",
+          "t14": "Toitke Sipsikut: 50 uusaasta pai kahe peale"
+        },
+        "friends": {
+          "t00": "Saatke teineteisele üks uusaasta meem",
+          "t01": "Leppige kokku pühadekohtumine",
+          "t02": "Soovitage teineteisele üht uusaastafilmi",
+          "t03": "Kirjuta sõbrale soe tervitus",
+          "t04": "Jooge koos kakaod või helistage teineteisele tee kõrvalt",
+          "t05": "Tehke lumememm või saatke pilt lumest",
+          "t06": "Soovige kumbki valjusti üks soov uueks aastaks",
+          "t07": "Rääkige, mida te sel aastal teineteise juures hindate",
+          "t08": "Lõigake paberist lumehelves ja saatke pilt",
+          "t09": "Piiluge enne pühi teineteise soovinimekirja",
+          "t10": "Pange kokku kolmelooline pühade playlist",
+          "t11": "Meenutage selle aasta kõige naljakamat hetke",
+          "t12": "Rääkige oma plaanidest vana-aasta õhtuks",
+          "t13": "Toitke Sipsikut: 50 uusaasta pai kahe peale"
+        },
+        "solo": {
+          "t00": "Kaunista üks kodunurk millegi pidulikuga",
+          "t01": "Pane õhtul tuled põlema või süüta küünal",
+          "t02": "Joo rahulikult tass kakaod",
+          "t03": "Vaata oma lemmikut uusaastafilmi",
+          "t04": "Kirjuta kaart kellelegi, kes on sulle kallis",
+          "t05": "Mine jalutama ja ime tulesid",
+          "t06": "Soovi üks soov uueks aastaks ja kirjuta see üles",
+          "t07": "Kirjuta üles kolm asja, mille eest oled sellele aastale tänulik",
+          "t08": "Lõika paberist lumehelves",
+          "t09": "Lisa soovinimekirja kingitus, mida endale tahad",
+          "t10": "Pane kokku pühade playlist",
+          "t11": "Rõõmusta ennast millegi maitsva ja pidulikuga",
+          "t12": "Meenuta selle aasta kõige soojemat hetke",
+          "t13": "Toida Sipsikut: 50 uusaasta pai"
+        }
+      },
+      "questions": {
+        "pair": {
+          "t00": "Millist selle aasta hetke tahad igaveseks meelde jätta?",
+          "t01": "Mida sa vana-aasta õhtul soovid?",
+          "t02": "Millisest kingitusest sa lapsena unistasid?",
+          "t03": "Milline uusaasta traditsioon meeldib sulle kõige rohkem?",
+          "t04": "Kuidas sa tahaksid, et me koos uut aastat vastu võtaksime?",
+          "t05": "Mida sa sel aastal õppisid?",
+          "t06": "Mida sa tahaksid, et me uuel aastal koos teeksime?",
+          "t07": "Milline roog peab uusaasta laual kindlasti olema?",
+          "t08": "Milline film seostub sinu jaoks uue aastaga?",
+          "t09": "Mille eest oled sa mulle sel aastal tänulik?",
+          "t10": "Mis on sinu kõige soojem talvemälestus?",
+          "t11": "Mida tahad lahkuvasse aastasse maha jätta?",
+          "t12": "Mis sõnaga sa seda aastat kirjeldaksid?",
+          "t13": "Millist niisama-kingitust tahaksid talvel saada?",
+          "t14": "Kuhu sa tahaksid uuel aastal koos sõita?"
+        },
+        "friends": {
+          "t00": "Millise meie sõpruse hetke sellest aastast jätad meelde?",
+          "t01": "Mida sa vana-aasta õhtul soovid?",
+          "t02": "Millisest kingitusest sa lapsena unistasid?",
+          "t03": "Milline uusaasta traditsioon meeldib sulle kõige rohkem?",
+          "t04": "Kuidas sa seekord uut aastat vastu võtad?",
+          "t05": "Mida sa sel aastal õppisid?",
+          "t06": "Mida peaksime uuel aastal koos tegema?",
+          "t07": "Milline roog peab uusaasta laual kindlasti olema?",
+          "t08": "Milline film seostub sinu jaoks uue aastaga?",
+          "t09": "Mis on sinu kõige soojem talvemälestus?",
+          "t10": "Mida tahad lahkuvasse aastasse maha jätta?",
+          "t11": "Mis sõnaga sa seda aastat kirjeldaksid?",
+          "t12": "Kuhu sa tahaksid uuel aastal sõita?"
+        },
+        "solo": {
+          "t00": "Millist selle aasta hetke tahad igaveseks meelde jätta?",
+          "t01": "Mida sa vana-aasta õhtul soovid?",
+          "t02": "Millisest kingitusest sa lapsena unistasid?",
+          "t03": "Milline uusaasta traditsioon meeldib sulle kõige rohkem?",
+          "t04": "Kuidas sa tahad uut aastat vastu võtta?",
+          "t05": "Mida sa sel aastal õppisid?",
+          "t06": "Mida tahad uuel aastal proovida?",
+          "t07": "Milline roog peab uusaasta laual kindlasti olema?",
+          "t08": "Milline film seostub sinu jaoks uue aastaga?",
+          "t09": "Mis on sinu kõige soojem talvemälestus?",
+          "t10": "Mida tahad lahkuvasse aastasse maha jätta?",
+          "t11": "Mis sõnaga sa seda aastat kirjeldaksid?",
+          "t12": "Mille üle oled sel aastal uhke?"
+        }
+      }
+    }
+  }
+}

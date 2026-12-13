@@ -1,0 +1,1352 @@
+{
+  "common": {
+    "actions": {
+      "add": "Add",
+      "cancel": "Cancel",
+      "back": "Back",
+      "save": "Save",
+      "close": "Close",
+      "send": "Send",
+      "delete": "Delete",
+      "hide": "Hide",
+      "addMore": "+ Add"
+    },
+    "savingWait": "One moment, saving…",
+    "units": {
+      "days": "day | days",
+      "years": "year | years",
+      "taps": "tap | taps"
+    },
+    "count": {
+      "days": "{n} day | {n} days",
+      "years": "{n} year | {n} years"
+    }
+  },
+  "settings": {
+    "language": {
+      "label": "Language",
+      "auto": "Same as Telegram — {name}"
+    },
+    "title": {
+      "pair": "Couple settings",
+      "other": "Settings"
+    },
+    "myName": "Your name",
+    "gender": "How to address you",
+    "petName": "Cat’s name",
+    "mode": {
+      "label": "What you are to each other",
+      "pair": "Couple",
+      "friends": "Friends"
+    },
+    "startDate": "Together since",
+    "notify": "Tell me in Telegram what {name} marks",
+    "saved": "Saved",
+    "nowFriends": "You’re friends now 🤝",
+    "nowPair": "You’re a couple now 💜",
+    "privacy": "Privacy and deleting your data",
+    "leave": {
+      "confirmSolo": "Sure? The cat, the wishlist and all lists will be deleted. Tap again",
+      "confirm": "Leave for sure? Your wishes will be deleted. Tap again",
+      "restart": "Start over",
+      "leaveSpace": "Leave the space",
+      "leavePair": "Leave the couple",
+      "cleared": "Everything is deleted, you can start over",
+      "left": {
+        "m": "You’ve left",
+        "f": "You’ve left",
+        "n": "You’ve left"
+      },
+      "leftPair": {
+        "m": "You’ve left the couple",
+        "f": "You’ve left the couple",
+        "n": "You’ve left the couple"
+      }
+    },
+    "invite": {
+      "shareText": "Join me in Sipsik Love: we’ll share a cat, a wishlist and a calendar",
+      "copy": "Copy",
+      "inviteFriend": "Invite a friend",
+      "invitePartner": "Invite your other half",
+      "cardText": "Send the link. As soon as {who} opens it, you’ll share the cat and all the lists.",
+      "shareTitle": "Share the cat",
+      "shareInfo": {
+        "m": "If you like, you can invite someone close. Then {pet}, the wishlist and the lists become shared, and everything you’ve added stays.",
+        "f": "If you like, you can invite someone close. Then {pet}, the wishlist and the lists become shared, and everything you’ve added stays.",
+        "n": "If you like, you can invite someone close. Then {pet}, the wishlist and the lists become shared, and everything you’ve added stays."
+      },
+      "code": "Invite code:",
+      "invite": "Send an invite",
+      "together": "You’re together: {me} and {partner}",
+      "inPair": "You’re a couple: {me} and {partner}"
+    }
+  },
+  "domain": {
+    "care": {
+      "sos": {
+        "hug": "Hug me, no questions asked",
+        "listen": "Just listen to me",
+        "space": "I need a little time alone",
+        "spaceF": "I need a little time alone",
+        "calm": "We fought — let’s cool down and make up",
+        "care": "Take care of me"
+      },
+      "feelings": {
+        "hurt": "hurt",
+        "anxiety": "anxious",
+        "sadness": "sad",
+        "tiredness": "tired",
+        "irritation": "irritated",
+        "loneliness": "lonely",
+        "confusion": "lost",
+        "disappointment": "disappointed",
+        "jealousy": "jealous",
+        "helplessness": "helpless"
+      },
+      "needs": {
+        "attention": "attention",
+        "support": "support",
+        "respect": "respect",
+        "predictability": "predictability",
+        "rest": "rest",
+        "closeness": "closeness",
+        "honesty": "honesty",
+        "help": "help",
+        "freedom": "freedom",
+        "care": "care"
+      },
+      "blame": "always, never, again, forever, on purpose, as usual, constantly",
+      "talk": {
+        "factFeelings": "When {fact}, I feel {feelings}.",
+        "fact": "When {fact}.",
+        "feelings": "I feel {feelings}.",
+        "needs": "What matters to me: {needs}.",
+        "ask": "My request: {ask}."
+      },
+      "thanks": {
+        "couple": {
+          "nearby": "being there",
+          "dinner": "a tasty dinner",
+          "chores": "helping around the house",
+          "support": "your support",
+          "laugh": "making me laugh"
+        },
+        "solo": {
+          "breakfast": "a tasty breakfast",
+          "sun": "the sunshine",
+          "friend": "seeing a friend",
+          "rest": "some rest",
+          "win": "a small win"
+        }
+      }
+    },
+    "catalog": {
+      "quickShopping": {
+        "bread": "Bread",
+        "eggs": "Eggs",
+        "milk": "Milk",
+        "sugar": "Sugar",
+        "coffee": "Coffee",
+        "catFood": "Food for Sipsik"
+      },
+      "choreFrequency": {
+        "daily": "Every day",
+        "twiceWeekly": "Twice a week",
+        "weekly": "Once a week",
+        "monthly": "Once a month"
+      }
+    },
+    "catPhrases": {
+      "title": {
+        "jokes": "Joker cat",
+        "care": "Comfort cat",
+        "facts": "Scholar cat"
+      },
+      "about": {
+        "jokes": "Tells short modern jokes",
+        "care": "Says gentle, supportive words",
+        "facts": "Shares amazing facts about the world"
+      },
+      "jokes": {
+        "j01": "Bought a smartwatch. Now it reminds me every hour that I’m sitting. Thanks, I know.",
+        "j02": "Password must contain a capital letter, a number and a symbol. I typed “Kitty1!”. It says: “Too weak.” I’m offended on the cat’s behalf.",
+        "j03": "“Why are you late?” “I set the alarm for seven.” “And?” “It rang. I was surprised too.”",
+        "j04": "I wanted to start a new life on Monday. Monday showed up without warning again.",
+        "j05": "Deleted all my games to be more productive. Now I scroll the feed very productively.",
+        "j06": "The courier texted: “Be there in 5 minutes.” That was yesterday. He must have his own minutes.",
+        "j07": "Signed up for the gym. I’ve been walking past it for a month now — great cardio.",
+        "j08": "A cat sleeps 16 hours a day, I sleep six. Who’s smarter is no longer a question.",
+        "j09": "“How long to get ready?” “Five minutes.” “Honestly?” “Forty. But for five of them I’ll be saying ‘on my way’.”",
+        "j10": "Weekend plan: rest. Reality: sorted the wardrobe, repotted the ficus and got more tired than all week.",
+        "j11": "“Hello, is this customer support?” “Yes.” “Please support me. Just emotionally.”",
+        "j12": "A friend texts: “You asleep?” I reply: “Yes.” Him: “Okay then.” Nice chat.",
+        "j13": "Told myself: “Just one episode.” The sun disagreed — it was already rising.",
+        "j14": "As a kid I thought adults knew what they were doing. Now I’m an adult and I know for sure: nope.",
+        "j15": "Bought an organiser to tidy up. Now I’m looking for somewhere to put the organiser.",
+        "j16": "“Why do cats always land on their feet?” “Because buttered toast took the other side.”",
+        "j17": "Sat nav: “In 300 metres, turn right.” Me: “And in life?” It silently recalculated the route.",
+        "j18": "Decided to go to bed early. Woke up at 2:40 to remember an awkward moment from seventh grade.",
+        "j19": "My cat thinks I work for him. Judging by the feeding schedule, he’s right.",
+        "j20": "“What do you give someone who has everything?” “A Sipsik. They definitely don’t have one.”",
+        "j21": "Texted “ok”. Got “ok.” back, with a full stop. Now I can’t sleep, I’m analysing.",
+        "j22": "Went out for bread. Bought a candle, a blanket and three kinds of biscuits. Forgot the bread, but it’s cosy.",
+        "j23": "Turned on Do Not Disturb. My phone isn’t disturbed any more. Now I am.",
+        "j24": "Told the smart speaker: “Play something for my mood.” It set an alarm for tomorrow.",
+        "j25": "Decided to save money by not buying takeaway coffee. Bought a coffee machine. Been saving for three years now."
+      },
+      "care": {
+        "c01": "You’re doing enough. Really.",
+        "c02": "You don’t have to be productive today. Just being is enough.",
+        "c03": "A hard day can be lived in small steps. A sip of water is already a step.",
+        "c04": "Your feelings matter, even if they’re uncomfortable right now.",
+        "c05": "A mistake isn’t a failure. It’s just part of how we learn.",
+        "c06": "You don’t have to handle everything alone. Asking for help is brave.",
+        "c07": "Think of how many hard days are already behind you. This one will pass too.",
+        "c08": "Take a deep breath in… and a slow breath out. I’m right here, purring 🐾",
+        "c09": "Everyone has their own timing. You can’t be late in your own life.",
+        "c10": "Small joys count too: warm tea, a blanket, this cat.",
+        "c11": "If all you managed today was getting up — that’s a win too.",
+        "c12": "You matter not for what you do, but simply because you are.",
+        "c13": "You can be sad and still be okay.",
+        "c14": "Be as kind to yourself as you are to your friends.",
+        "c15": "Not everything needs solving today. Some things can wait until tomorrow.",
+        "c16": "You can say “no” without explaining why.",
+        "c17": "Rest is a task too. A very important one.",
+        "c18": "Don’t compare your middle to someone else’s ending.",
+        "c19": "Drink some water, eat something warm, go to bed early. I’ll keep an eye on you 🐾",
+        "c20": "There are people who care about you. Even if it doesn’t feel that way right now.",
+        "c21": "Today you can praise yourself a little. I’ll start: you’re a wonderful person.",
+        "c22": "Whatever you’re feeling now will get lighter with time.",
+        "c23": "I’m glad you’re here. It’s warm with you.",
+        "c24": "You’re allowed a pause. The world can wait a couple of minutes.",
+        "c25": "You can already do so much — even if you don’t notice it yourself."
+      },
+      "facts": {
+        "f01": "Cats sleep 12–16 hours a day on average.",
+        "f02": "Cats can’t taste sweetness: their sweet-receptor gene doesn’t work.",
+        "f03": "A cat’s tongue is covered in tiny hooks — it combs its fur with them like a brush.",
+        "f04": "An octopus has three hearts and blue blood: it uses copper instead of iron.",
+        "f05": "Sunlight takes about 8 minutes 20 seconds to reach Earth.",
+        "f06": "Bananas are slightly radioactive because of potassium-40, but it’s completely safe.",
+        "f07": "An adult has 206 bones, a newborn about 300 — many fuse together later.",
+        "f08": "On Venus the Sun rises in the west: the planet spins “backwards”.",
+        "f09": "A day on Venus is longer than its year: 243 Earth days versus 225.",
+        "f10": "Wombats leave cube-shaped poop.",
+        "f11": "Sea otters sometimes hold paws while sleeping so the current doesn’t drift them apart.",
+        "f12": "In summer the Eiffel Tower grows about 15 cm taller: the metal expands in the heat.",
+        "f13": "A blue whale’s heart weighs about 180 kg.",
+        "f14": "On Mars sunsets are blue and days are orange-pink.",
+        "f15": "The shortest war in history — the Anglo-Zanzibar War of 1896 — lasted under an hour.",
+        "f16": "Botanically, a strawberry isn’t a berry, but a banana is.",
+        "f17": "Bees dance to show the others where they found nectar.",
+        "f18": "The brain is about 2% of body weight but uses about 20% of its energy.",
+        "f19": "Sharks existed before trees.",
+        "f20": "Flamingos are pink because of pigments in their food — algae and tiny shrimp.",
+        "f21": "In space tears don’t run down — they gather in a ball by the eye.",
+        "f22": "Elephants recognise themselves in a mirror — very few animals can.",
+        "f23": "Sound travels about 4 times faster in water than in air.",
+        "f24": "A year on Neptune lasts about 165 Earth years.",
+        "f25": "Water can boil and freeze at the same time — at the so-called triple point."
+      }
+    },
+    "coats": {
+      "names": {
+        "black": "Black",
+        "ginger": "Ginger",
+        "grey": "Grey",
+        "calico": "Calico",
+        "siamese": "Siamese",
+        "frog": "Toad",
+        "dog": "Dog",
+        "fox": "Fox",
+        "panda": "Panda",
+        "cow": "Moo-cow",
+        "penguin": "Penguin",
+        "beaver": "Beaver",
+        "anon": "Anonymous",
+        "vampire": "Vampire",
+        "tuxedo": "Tuxedo",
+        "cream": "Cream",
+        "choco": "Chocolate",
+        "lavender": "Lavender",
+        "joker": "Joker cat",
+        "carer": "Comfort cat",
+        "scholar": "Scholar cat",
+        "deer": "Reindeer"
+      }
+    },
+    "items": {
+      "names": {
+        "panama": "abibas bucket hat",
+        "seeds": "Sunflower seeds",
+        "coffee": "Coffee to go",
+        "chain": "Gold chain",
+        "bandana": "Bandana",
+        "cap": "Backwards cap",
+        "lemonade": "Buratino lemonade",
+        "stripes": "Sailor stripes",
+        "glasses": "Matrix shades",
+        "cig": "Cigarette",
+        "tracksuit": "abibas tracksuit",
+        "mic": "Microphone",
+        "bag": "Man bag",
+        "ushanka": "Ushanka hat",
+        "hawaii": "Hawaiian shirt",
+        "helmet": "Hard hat",
+        "tablet": "Tablet",
+        "mouse": "Mouse",
+        "skate": "Skateboard",
+        "puffer": "Puffer jacket",
+        "bike": "Ural bike",
+        "truck": "Big rig",
+        "suit": "Suit and bow tie",
+        "kitten": "Kitten for Sipsik"
+      }
+    },
+    "moods": {
+      "names": {
+        "tears": "Tears",
+        "tired": "Tired",
+        "angry": "Angry",
+        "neutral": "Calm",
+        "happy": "Happy"
+      },
+      "partner": {
+        "tears": "sad",
+        "tired": {
+          "m": "tired",
+          "f": "tired",
+          "n": "tired"
+        },
+        "angry": "angry",
+        "neutral": "calm",
+        "happy": {
+          "m": "happy",
+          "f": "happy",
+          "n": "happy"
+        }
+      },
+      "gender": {
+        "she": "She",
+        "he": "He"
+      }
+    },
+    "relationship": {
+      "yearly": "{title} · {n} year | {title} · {n} years",
+      "daysTogether": "{n} day together | {n} days together",
+      "anniversary": "{n}-year anniversary"
+    }
+  },
+  "stores": {
+    "session": {
+      "other": {
+        "friend": {
+          "nom": "your friend",
+          "gen": "your friend’s",
+          "dat": "your friend"
+        },
+        "partner": {
+          "nom": "your partner",
+          "gen": "your partner’s",
+          "dat": "your partner"
+        }
+      },
+      "together": {
+        "friends": "You’re together now!",
+        "pair": "You’re a couple now!"
+      },
+      "defaultName": {
+        "friend": "Friend",
+        "partner": "Partner"
+      },
+      "petName": "Sipsik",
+      "offline": "No connection. Showing what was here last time"
+    },
+    "taps": {
+      "unlocked": "{name} got: {items}!",
+      "tired": "{name} is tired. More taps tomorrow 😴",
+      "cheered": "{name} is happy again 💜"
+    }
+  },
+  "services": {
+    "notify": {
+      "copied": "Copied",
+      "copyManually": "Select the link and copy it"
+    },
+    "api": {
+      "noResponse": "The server didn’t respond. Check your connection and try again",
+      "serverError": "Server error",
+      "unknown": "Something went wrong"
+    }
+  },
+  "game": {
+    "items": {
+      "seedsLabel": "SEEDS",
+      "lemonadeLabel": "BURATINO"
+    }
+  },
+  "app": {
+    "brand": {
+      "name": "Sipsik",
+      "accent": "Love"
+    },
+    "nav": {
+      "label": "Sections",
+      "us": "Us",
+      "plans": "Plans",
+      "home": "Home",
+      "games": "Games",
+      "shop": "Shop"
+    },
+    "plans": {
+      "label": "Plans section",
+      "cal": "Calendar",
+      "go": "Places",
+      "wish": "Wishes",
+      "myWishlist": "My wishlist",
+      "ourWishlist": "Our wishlist"
+    },
+    "demo": {
+      "you": "🧪 Demo · you are {name}",
+      "become": "Switch to {name}",
+      "reset": "Reset",
+      "startOver": "Start over:",
+      "ready": "Ready couple",
+      "blank": "From scratch"
+    },
+    "photo": "Photo",
+    "sheetLoading": "Loading…",
+    "splashSkip": "Skip intro"
+  },
+  "shared": {
+    "photoPicker": {
+      "openFailed": "Couldn’t open this photo"
+    }
+  },
+  "care": {
+    "actions": {
+      "sosSent": "Signal sent to {name} 💜",
+      "sosReplied": "Reply sent 💜",
+      "sosResolved": "Glad you’re feeling better 🌤",
+      "talkSent": "Message sent with care 🕊",
+      "talkReplied": "Reply sent 🕊",
+      "talkClosed": "Glad you talked 💜"
+    },
+    "breath": {
+      "title": "Breathe with the cat",
+      "secondsLeft": "{n} s",
+      "in": "Breathe in",
+      "hold": "Hold",
+      "out": "Breathe out"
+    },
+    "reply": {
+      "pickOrWrite": "Pick a reply or write your own",
+      "placeholder": "Or write your own",
+      "submit": "Reply"
+    },
+    "sosBanner": {
+      "asks": "{name} is asking for support",
+      "youReplied": {
+        "m": "You replied:",
+        "f": "You replied:",
+        "n": "You replied:"
+      }
+    },
+    "sosSheet": {
+      "title": "What do you need right now?",
+      "description": "{name} will get a Telegram message right away with a hint on how to support you.",
+      "pickKind": "Pick what you need right now",
+      "placeholder": "A few words if you like (optional)",
+      "send": "Send the signal"
+    },
+    "talkBanner": {
+      "wants": "{name} wants to talk gently",
+      "tip": "First, just try to hear the feelings, not blame. Don’t rush to defend yourself."
+    },
+    "talkSheet": {
+      "title": "Say it gently",
+      "description": "Four steps of nonviolent communication. This way {name} hears you instead of getting defensive.",
+      "fillOneStep": "Fill in at least one step",
+      "fillStepsFirst": "Fill in the steps first",
+      "aiDone": "Done ✨ Check it and tweak if needed",
+      "factLabel": "1. What happened? Just the fact, no judgement",
+      "factPlaceholder": "For example: yesterday you came home an hour late and didn’t text",
+      "blameHint": "Try without “always” and “never”: describe one specific time",
+      "feelingsLabel": "2. How I feel",
+      "needsLabel": "3. What matters to me",
+      "askLabel": "4. What am I asking for? Specific and doable",
+      "askPlaceholder": "For example: if you’re running late, send me a quick text",
+      "assemble": "Put the message together",
+      "resultLabel": "Your message, you can edit it",
+      "resultAria": "Your message",
+      "aiBusy": "AI is thinking…",
+      "aiSoften": "✨ Make it softer with AI"
+    }
+  },
+  "coats": {
+    "actions": {
+      "readyAnimal": "Done! {pet} is now: {name} 🎉",
+      "readyCoat": "Done! {pet} has a new coat 🎉",
+      "paidLater": "Payment went through. The coat will appear in a minute, refresh the screen",
+      "paidAnimal": "Payment went through! {pet} is transforming…",
+      "paidCoat": "Payment went through! Painting {pet}…",
+      "payFailed": "Payment didn’t go through. Try again"
+    },
+    "button": {
+      "chosen": "Chosen",
+      "owned": "Owned"
+    },
+    "card": {
+      "coats": "Coats",
+      "choice": "{n} to choose from",
+      "animals": "Other animals",
+      "animalsNote": "with moods and items"
+    },
+    "sheet": {
+      "titleAnimal": "{pet} becomes: {name}",
+      "titleCoat": "{pet}: {name} coat",
+      "foreverAnimalSolo": "The animal stays with you forever. Items and moods are kept, and you can switch back to the cat any time.",
+      "foreverAnimalPair": "The animal is yours, both of you, forever. Items and moods are kept, and you can switch back to the cat any time.",
+      "foreverCoatSolo": "The coat stays with you forever. Items and moods are kept, and you can switch back any time.",
+      "foreverCoatPair": "The coat is yours, both of you, forever. Items and moods are kept, and you can switch back any time.",
+      "updateTelegram": "Update Telegram to buy with Stars",
+      "opening": "Opening payment…",
+      "retry": "Try again",
+      "buy": "Buy for {price} ⭐",
+      "notNow": "Not now",
+      "payNote": "Paid with Telegram Stars. Questions about a purchase: /paysupport in the bot",
+      "fallbackTitle": "Coat"
+    },
+    "band": {
+      "shop": "Shop",
+      "current": "Now: {name}",
+      "foreverSolo": "Looks stay with you forever",
+      "foreverShared": "Looks are shared by you both, forever"
+    },
+    "talking": {
+      "title": "Talking cats",
+      "every": "On the first tap and then every {n}th, the cat says something",
+      "soon": "Soon",
+      "chosen": "Chosen",
+      "choose": "Choose"
+    }
+  },
+  "notes": {
+    "sheet": {
+      "titleSolo": "A note to your future self",
+      "titlePair": "Surprise note",
+      "descriptionSolo": "It arrives in Telegram at a random moment within a week. Nobody knows exactly when, not even you.",
+      "descriptionPair": "{name} gets it at a random moment within a week. Nobody knows exactly when, not even you.",
+      "empty": "Write the note",
+      "sent": "The note is on its way. It’ll arrive out of the blue 💌",
+      "textAria": "Note text",
+      "placeholderSolo": {
+        "m": "For example: remember how you got through this week",
+        "f": "For example: remember how you got through this week",
+        "n": "For example: remember how you got through this week"
+      },
+      "placeholderPair": "Write something warm",
+      "send": "Send at random"
+    },
+    "sent": {
+      "cancelled": "Note cancelled",
+      "delivered": "Delivered {when}",
+      "onTheWay": "On the way · arrives by {date}",
+      "cancel": "Cancel the note"
+    }
+  },
+  "onboarding": {
+    "title": {
+      "start": "Hi, {name}!",
+      "create": "New couple",
+      "friends": "We’re friends",
+      "solo": "You and Sipsik",
+      "join": "With an invite"
+    },
+    "submit": {
+      "create": "Create a couple",
+      "friends": "Create",
+      "solo": "Start"
+    },
+    "needStart": "Pick the day you got together",
+    "needCode": "Enter the code",
+    "intro": "Sipsik Love is a cosy space with a cat who earns items for taps. Inside: a wishlist with photos, a calendar with birthdays, shopping, chores and surprise notes. For a couple, for friends or just for you.",
+    "choose": {
+      "pair": "We’re a couple",
+      "friends": "We’re friends",
+      "solo": "Just me and Sipsik",
+      "join": "I have an invite"
+    },
+    "join": {
+      "text": "The easiest way is to open the link you were sent. If you only have a six-character code, enter it here.",
+      "placeholder": "For example, K7F2QX",
+      "aria": "Invite code",
+      "submit": "Join"
+    },
+    "form": {
+      "soloText": "Your cat, wishlist, shopping, chores, calendar, gratitude journal and notes to your future self. All just for you.",
+      "friendsText": "A shared cat, wishlists with photos, a calendar with birthdays, shopping and surprise notes for two friends. Once it’s created, invite your friend with a link.",
+      "name": "Your name",
+      "gender": "How to address you",
+      "startDate": "When you got together",
+      "pickDate": "Pick a date",
+      "startHint": "Sipsik counts your days together from this date. You can change it later in settings",
+      "petName": "Cat’s name",
+      "defaultPet": "Sipsik"
+    }
+  },
+  "status": {
+    "loading": "Loading your cat…",
+    "notg": {
+      "title": "Open me in Telegram",
+      "text": "Sipsik Love works inside Telegram. Find the bot",
+      "tap": "and tap “Open Sipsik Love”."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "retry": "Try again"
+    }
+  },
+  "calendar": {
+    "today": "today",
+    "remind": {
+      "solo": "We’ll remind you 3 days before and on the day",
+      "both": "We’ll remind you both 3 days before and on the day"
+    },
+    "month": {
+      "today": "Today",
+      "prev": "Previous month",
+      "next": "Next month",
+      "legend": {
+        "plan": "Plan",
+        "birthday": "Birthday",
+        "ourDate": "Our date",
+        "importantDate": "Important date"
+      }
+    },
+    "day": {
+      "birthday": "Birthday: {name}",
+      "birthdayAge": "Birthday: {name}, {age}",
+      "allDay": "all day",
+      "removePlan": "Delete plan",
+      "empty": "Nothing on this day yet",
+      "placeholder": "What’s the plan",
+      "time": "Time",
+      "needTitle": "Write what you’re planning",
+      "added": "Plan added for {date}"
+    },
+    "birthdays": {
+      "title": "Birthdays",
+      "name": "Name",
+      "date": "Date of birth",
+      "turns": "{when} · turns {age}",
+      "needFields": "A name and a date are needed",
+      "added": "Added: {name}"
+    },
+    "dates": {
+      "title": "Important dates",
+      "placeholder": "For example, our first date",
+      "date": "Date",
+      "yearly": "Repeat every year",
+      "past": "past",
+      "needFields": "A title and a date are needed",
+      "added": "Date added 💗"
+    }
+  },
+  "places": {
+    "band": {
+      "title": "Where are we going today?",
+      "idle": "Let fate decide",
+      "again": "Again",
+      "spin": "Spin",
+      "goToday": "Going today",
+      "planTitle": "Going to: {place}",
+      "planned": "Added to today in the calendar"
+    },
+    "page": {
+      "title": "Our places",
+      "count": "{n} place | {n} places",
+      "placeholder": "Café, park, cinema",
+      "picked": "picked",
+      "needTwo": "Add at least two places and the wheel will pick for you"
+    }
+  },
+  "wishlist": {
+    "page": {
+      "mine": "I want",
+      "partner": "{name} wants",
+      "whose": "Whose list",
+      "noPartner": "When {other} joins, their wishes will show up here.",
+      "secretMine": "You won’t see who’s getting you a gift",
+      "secretPartner": "Mark that you’re giving it. {name} won’t see that",
+      "add": "+ Add a wish",
+      "emptyMine": "The list is empty for now. Add the first wish.",
+      "emptyPartner": {
+        "m": "{name} hasn’t wished for anything yet. Add the first wish.",
+        "f": "{name} hasn’t wished for anything yet. Add the first wish.",
+        "n": "{name} hasn’t wished for anything yet. Add the first wish."
+      }
+    },
+    "form": {
+      "titleMine": "New wish for me",
+      "titlePartner": "New wish for {name}",
+      "photosFull": "Photos: {limit} of {limit}. To add a new one, delete a wish with a photo",
+      "photoAdded": "Photo added",
+      "addPhoto": "Add a photo",
+      "replaceHint": "Tap to replace",
+      "photoHint": "A screenshot or photo of it · {used} of {limit}",
+      "what": "What do you want",
+      "price": "Price",
+      "link": "Link",
+      "note": "Size, colour, where to buy"
+    },
+    "card": {
+      "remove": "Delete wish",
+      "link": "Link",
+      "confirmRemove": "Delete?",
+      "unreserve": "Not giving",
+      "reserve": "I’ll gift it",
+      "markDone": "Came true"
+    },
+    "photo": {
+      "done": "Came true",
+      "reserved": "I’m giving it",
+      "open": "Open photo",
+      "replace": "Replace photo",
+      "add": "+ photo",
+      "none": "no photo"
+    },
+    "toast": {
+      "needTitle": "Write what you want",
+      "savingWithPhoto": "Saving with the photo…",
+      "added": "Wish added",
+      "unreserved": "Unmarked",
+      "reserved": "Marked: you’re giving it 🎁",
+      "done": "Yay, it came true ✨",
+      "removed": "Wish deleted",
+      "photoUnreadable": "Couldn’t open this photo",
+      "photoUploading": "Uploading the photo…",
+      "photoAdded": "Photo added"
+    }
+  },
+  "home": {
+    "band": {
+      "title": "Home",
+      "shop": "Shopping",
+      "chores": "Chores",
+      "section": "Section"
+    },
+    "shop": {
+      "title": "Shopping",
+      "left": "{n} left",
+      "allBought": "all bought",
+      "bought": "Bought",
+      "empty": "The list is empty. Add what you need to buy.",
+      "clear": "Clear bought items",
+      "placeholder": "What to buy"
+    },
+    "shopSheet": {
+      "title": "Add to shopping",
+      "inList": "Already on the list: {items}",
+      "empty": "The list is empty for now",
+      "done": "Done"
+    },
+    "chores": {
+      "title": "Chores",
+      "doneToday": "Done today",
+      "swap": "Swap who does it",
+      "resetHint": "Checkmarks reset every day",
+      "resetHintPair": "Checkmarks reset every day. Tap a name to hand the chore over"
+    },
+    "choreForm": {
+      "placeholder": "For example, water the plants",
+      "who": "Who does it",
+      "freq": "How often",
+      "submit": "Add chore"
+    },
+    "tally": {
+      "unit": "chore | chores",
+      "doneToday": "{done} of {count} done today"
+    },
+    "toast": {
+      "alreadyInList": "Already on the list",
+      "added": "Added: {title}",
+      "needChoreTitle": "Write the chore’s name",
+      "choreAdded": "Chore added"
+    }
+  },
+  "games": {
+    "title": "Games",
+    "soon": "Mini-games for the two of you are coming soon 🎮"
+  },
+  "us": {
+    "band": {
+      "segments": {
+        "today": "Today",
+        "mem": "Memories",
+        "thanks": "Thanks"
+      },
+      "segmentsLabel": "Section",
+      "pet": "Pet the cat",
+      "settings": "Settings",
+      "nextItem": "{n} more to “{name}”",
+      "newYear": {
+        "before": "🎄 {n} day until New Year | 🎄 {n} days until New Year",
+        "eve": "🎄 New Year is tomorrow!",
+        "after": "🎉 Happy New Year!"
+      }
+    },
+    "speech": {
+      "tired": "I’m tired, see you tomorrow 😴"
+    },
+    "streak": {
+      "startSolo": "Drop by every day to start a streak",
+      "startCouple": "Drop by every day, both of you, to start a streak",
+      "daysSolo": "{n} day in a row with your cat | {n} days in a row with your cat",
+      "daysCouple": "{n} day in a row together | {n} days in a row together",
+      "withWait": "{text} · waiting for {name}",
+      "waitToday": "Waiting for {name} today"
+    },
+    "thanks": {
+      "empty": "Write what you’re thankful for",
+      "savedJournal": "Saved to your journal 💛",
+      "sent": "Thanks sent 💛"
+    },
+    "care": {
+      "sosTitle": "Having a hard time?",
+      "sosText": "{name} will get a hint on how to support you",
+      "talkTitle": "Something hurt?",
+      "talkText": "I’ll help you say it gently, without blame"
+    },
+    "question": {
+      "eyebrow": "Question of the day",
+      "partnerAnswered": "{name} has answered. Answer to see it",
+      "partnerLocked": "You’ll see {name}’s answer once you’ve both answered",
+      "empty": "Write an answer",
+      "saved": "Answer saved 💬",
+      "placeholder": "Your answer",
+      "submit": "Answer",
+      "you": "You",
+      "partnerWaiting": "{name} hasn’t answered yet. The answer will show up here"
+    },
+    "tasks": {
+      "title": "Today’s tasks",
+      "left": "{n} left",
+      "allDone": "all done 🎉",
+      "done": "Done",
+      "doneByMe": {
+        "m": "Marked by you",
+        "f": "Marked by you",
+        "n": "Done"
+      },
+      "doneByPartner": {
+        "m": "Marked by {name}",
+        "f": "Marked by {name}",
+        "n": "Marked by {name}"
+      },
+      "bonus": "+{n} tap for {name} ⭐ | +{n} taps for {name} ⭐"
+    },
+    "gender": {
+      "saved": "Done 💜",
+      "question": "How should we address you?",
+      "label": "How to address you",
+      "whySolo": "So {name} speaks to you the right way",
+      "whyCouple": "So the texts about you sound right"
+    },
+    "items": {
+      "title": "The cat’s things",
+      "todayTaps": "{done} / {cap} today",
+      "next": "Next: {name}",
+      "all": "{name} has collected everything",
+      "left": "{n} to go",
+      "worn": "On",
+      "off": "Off",
+      "cost": "{n} tap | {n} taps",
+      "collapse": "Show less",
+      "showAll": "All {n} items: from seeds to a kitten"
+    },
+    "memory": {
+      "byMe": "you",
+      "meta": "{when} · {who}",
+      "deleted": "Deleted",
+      "openPhoto": "Open photo",
+      "confirmDelete": "Delete for sure?"
+    },
+    "memoryForm": {
+      "title": "New memory",
+      "empty": "Add a photo or a few words",
+      "savingPhoto": "Saving with the photo…",
+      "saved": "Memory saved 📸",
+      "photoAdded": "Photo added",
+      "addPhoto": "Add a photo",
+      "tapToReplace": "Tap to replace",
+      "photoOptional": "A photo is optional",
+      "placeholder": "What do you want to remember?",
+      "when": "When was it"
+    },
+    "missed": {
+      "title": "{name} missed you for {n} day 🥺 | {name} missed you for {n} days 🥺",
+      "text": "Give him a few taps and he’ll smile again.",
+      "welcomeTitle": "Welcome back 💜",
+      "welcomeText": "{name} is glad to see you. Come back whenever you like: he’s always here."
+    },
+    "mood": {
+      "title": "How are you today?",
+      "partnerToday": "{name} today:",
+      "partnerUnknown": "not marked yet"
+    },
+    "note": {
+      "titleSolo": "A note to your future self",
+      "titleCouple": "Surprise note",
+      "textSolo": "Arrives at a random moment this week",
+      "textCouple": "{name} gets it at a random moment this week",
+      "onTheWay": "{text}. On the way: {n}",
+      "write": "Write"
+    },
+    "quick": {
+      "wish": "Wish",
+      "shop": "To buy",
+      "plan": "Plan"
+    },
+    "received": {
+      "titleSolo": "Notes from the past",
+      "titleCouple": "Notes from {name}"
+    },
+    "selfCare": {
+      "title": "🫂 A hard day",
+      "text": "It happens, and it’s okay. You can just breathe with the cat for a bit: a couple of minutes and it gets a little easier.",
+      "breathe": "Breathe with the cat",
+      "helpText": "If you feel really bad, don’t keep it to yourself: message someone close or reach out to a support line, they’ll listen for free and anonymously.",
+      "findHelpline": "Find a helpline ›"
+    },
+    "soon": {
+      "title": "Coming up",
+      "calendar": "Calendar ›",
+      "when": "{day}, {time}",
+      "birthday": "Birthday: {name}",
+      "empty": "Nothing yet. Add plans in the calendar."
+    },
+    "support": {
+      "eyebrow": "Signal sent",
+      "waiting": "{name} got the signal in Telegram. The reply will show up here",
+      "breathe": "Breathe with the cat",
+      "better": "I’m feeling better"
+    },
+    "talk": {
+      "eyebrow": "Your message to {name}",
+      "waiting": "{name} got your message. The reply will show up here",
+      "done": "We talked ✓"
+    },
+    "feed": {
+      "fromMe": "You → {name}",
+      "toMe": "{name} → you",
+      "like": "Like",
+      "liked": "Liked",
+      "confirmDelete": "Delete?"
+    },
+    "thanksPrompt": {
+      "title": "Thanks for the little things",
+      "textSolo": {
+        "m": "What are you grateful for today?",
+        "f": "What are you grateful for today?",
+        "n": "What are you grateful for today?"
+      },
+      "textCouple": {
+        "m": "What are you grateful to {name} for today?",
+        "f": "What are you grateful to {name} for today?",
+        "n": "What are you grateful to {name} for today?"
+      },
+      "write": "Write",
+      "thank": "Say thanks"
+    },
+    "tips": {
+      "title": "How it all works",
+      "gotIt": "Got it",
+      "solo": {
+        "tap": {
+          "title": "Tap the cat:",
+          "text": "taps earn him items. Daily tasks give a bonus."
+        },
+        "wishlist": {
+          "title": "A wishlist",
+          "text": "with photos: handy when someone asks what to get you."
+        },
+        "note": {
+          "title": "A note to your future self",
+          "text": "arrives at a random moment this week."
+        },
+        "hardDay": {
+          "title": "A hard day?",
+          "text": "Mark your mood and {name} will offer to breathe together."
+        }
+      },
+      "couple": {
+        "tap": {
+          "title": "Tap the cat",
+          "text": "together. Taps are shared and earn the cat items."
+        },
+        "wishlist": {
+          "title": "Wishlist:",
+          "text": "the “I’ll gift it” button on {other} wishes. They won’t know who’s giving."
+        },
+        "note": {
+          "title": "A note",
+          "text": "reaches {other} at a random moment this week."
+        },
+        "settings": {
+          "before": "Invites and notifications are in the",
+          "link": "settings",
+          "after": "at the top right."
+        }
+      }
+    },
+    "stats": {
+      "daysSolo": "day with your cat | days with your cat",
+      "daysFriends": "day together in Sipsik Love | days together in Sipsik Love",
+      "daysPair": "day together | days together",
+      "since": "since {date}",
+      "anniversaryToday": "{years}-year anniversary today",
+      "toAnniversary": "day to your {years}-year anniversary | days to your {years}-year anniversary",
+      "wishes": "wish in the wishlist | wishes in the wishlist",
+      "memories": "memory | memories"
+    },
+    "journal": {
+      "title": {
+        "m": "Today I’m grateful for…",
+        "f": "Today I’m grateful for…",
+        "n": "Today I’m grateful for…"
+      },
+      "placeholder": "For example: warm tea and a quiet evening",
+      "submit": "Write it down 💛",
+      "week": "This week",
+      "total": "Total",
+      "entries": "entry | entries",
+      "empty": "A gratitude journal: one line a day about something good. In a month it’ll be lovely to read back 💛"
+    },
+    "thanksSection": {
+      "mineWeek": "You this week",
+      "partnerWeek": "{name} this week",
+      "unit": "thanks",
+      "waitPartner": "When {other} joins, you can thank each other here.",
+      "title": "Thank you, {name}, for…",
+      "placeholder": "For example: making me tea in the evening",
+      "submit": "Say thanks 💛",
+      "empty": "Your thank-yous for the little things that are easy to miss will live here. Write the first one 💛"
+    },
+    "memories": {
+      "yearsAgo": "{n} year ago | {n} years ago",
+      "limitReached": "{limit} of {limit} memories. To add a new one, delete an old one",
+      "add": "+ Add a memory · {n} of {limit}",
+      "onThisDay": "On this day",
+      "empty": "Your moments will live here: a photo and a few words about the day. In a year, Sipsik will show them to you again."
+    }
+  },
+  "server": {
+    "tasks": {
+      "pair": {
+        "t00": "Pay each other a compliment",
+        "t01": "Hug for 20 seconds",
+        "t02": "Take a selfie together",
+        "t03": "Write what you’re grateful to your partner for today",
+        "t04": "Cook something together",
+        "t05": "Take a 15-minute walk without phones",
+        "t06": "Remember your first date",
+        "t07": "Send your partner a funny meme",
+        "t08": "Dance to one song",
+        "t09": "Tell each other the best part of your day",
+        "t10": "Have tea or coffee together",
+        "t11": "Make each other a three-song playlist",
+        "t12": "Give each other a shoulder rub",
+        "t13": "Watch one episode or a short video together",
+        "t14": "Add one wish to the wishlist together",
+        "t15": "Make a plan for the coming weekend",
+        "t16": "Share what you learned this week",
+        "t17": "Make a little surprise for no reason",
+        "t18": "Play any game for 10 minutes",
+        "t19": "Say what you love about each other’s looks",
+        "t20": "Remember your funniest moment together",
+        "t21": "Tidy one shelf or drawer together",
+        "t22": "Read a couple of pages aloud to each other",
+        "t23": "Kiss just because",
+        "t24": "Photograph something beautiful and send it to each other",
+        "t25": "Add a new place to “Where are we going”",
+        "t26": "Talk about a dream you haven’t mentioned in a while",
+        "t27": "Sit together in silence for 5 minutes",
+        "t28": "Write each other a note on paper",
+        "t29": "Feed Sipsik: 50 taps between you"
+      },
+      "solo": {
+        "t00": "Slowly drink a glass of water",
+        "t01": "Take a 15-minute walk without your phone",
+        "t02": "Write down three things you’re grateful for today",
+        "t03": "Write a note to your future self",
+        "t04": "Cook yourself something tasty",
+        "t05": "Dance to your favourite song",
+        "t06": "Add something you’ve long dreamed of to the wishlist",
+        "t07": "Tidy one shelf or drawer",
+        "t08": "Call or text someone you miss",
+        "t09": "Do a 10-minute stretch",
+        "t10": "Read 10 pages of a book",
+        "t11": "Photograph something beautiful",
+        "t12": "Add a new place to “Where are we going”",
+        "t13": "Pay yourself a compliment",
+        "t14": "Go to bed half an hour earlier",
+        "t15": "Give yourself a small treat",
+        "t16": "Sit in silence for 5 minutes",
+        "t17": "Plan something joyful for the weekend",
+        "t18": "Remember what you’re proud of this week",
+        "t19": "Save a nice moment in Memories",
+        "t20": "Have tea or coffee without rushing",
+        "t21": "Feed Sipsik: 50 taps"
+      },
+      "friends": {
+        "t00": "Send each other a funny meme",
+        "t01": "Tell each other the best part of your day",
+        "t02": "Take a selfie together or have a video call",
+        "t03": "Write what you value about your friend",
+        "t04": "Decide where to go together this weekend",
+        "t05": "Share the song stuck in your head",
+        "t06": "Remember how you met",
+        "t07": "Add a new place to “Where are we going”",
+        "t08": "Recommend each other a film or series",
+        "t09": "Share what you learned this week",
+        "t10": "Write each other a surprise note",
+        "t11": "Remember your funniest moment together",
+        "t12": "Peek at each other’s wishlists",
+        "t13": "Photograph something beautiful and send it to each other",
+        "t14": "Play any game for 10 minutes",
+        "t15": "Talk about a dream you haven’t mentioned in a while",
+        "t16": "Make a little surprise for no reason",
+        "t17": "Talk about what you each want to get done this month",
+        "t18": "Pay each other a compliment",
+        "t19": "Make each other a three-song playlist",
+        "t20": "Grab a coffee together or call over tea",
+        "t21": "Feed Sipsik: 50 taps between you"
+      }
+    },
+    "questions": {
+      "pair": {
+        "q00": "Which moment of our relationship do you think about most?",
+        "q01": "Where would you like us to travel next year?",
+        "q02": "What do I do that makes you feel warm inside?",
+        "q03": "What’s our song?",
+        "q04": "What made you laugh today?",
+        "q05": "What dish would you like us to cook together?",
+        "q06": "What are you looking forward to this week?",
+        "q07": "Which gift from me do you remember most?",
+        "q08": "What did you dream about as a kid?",
+        "q09": "What’s your perfect day off?",
+        "q10": "What would you tell yourself on the day we met?",
+        "q11": "Which film should we watch together?",
+        "q12": "What new thing would you like to try together?",
+        "q13": "What are you grateful for today?",
+        "q14": "Which of my habits do you find adorable?",
+        "q15": "Which place feels cosiest to you?",
+        "q16": "If we had a whole free day, how would we spend it?",
+        "q17": "Your mood right now in one word?",
+        "q18": "What helps you when you’re tired?",
+        "q19": "What tradition would you like us to start?",
+        "q20": "How do you picture our home in five years?",
+        "q21": "What inspires you?",
+        "q22": "What book or series has hooked you lately?",
+        "q23": "Which compliment do you love hearing most?",
+        "q24": "What would you add to our wishlist right now?",
+        "q25": "Which season feels most like you, and why?",
+        "q26": "What do you value most in our relationship?",
+        "q27": "What food reminds you of childhood?",
+        "q28": "What would you like to learn this year?",
+        "q29": "How would you describe us in three words?",
+        "q30": "What made you happy today?",
+        "q31": "What’s been worrying you lately?",
+        "q32": "Which of our dates was the best?",
+        "q33": "What superpower would you like to have?",
+        "q34": "What does care mean to you?",
+        "q35": "What sound or smell reminds you of me?",
+        "q36": "What do you want to get done before the year ends?",
+        "q37": "What’s your favourite way for us to relax together?",
+        "q38": "If Sipsik could talk, what would he say?",
+        "q39": "What surprised you about me?",
+        "q40": "What weather is perfect for a date?",
+        "q41": "What would you change about your day if you could?",
+        "q42": "Which of your actions are you proud of?",
+        "q43": "What adventure would you like us to have?",
+        "q44": "What’s the best gift for no reason, to you?",
+        "q45": "What’s your warmest winter memory of us?",
+        "q46": "What were you like at school?",
+        "q47": "What calms you down best?",
+        "q48": "Which little ritual of ours do you like?",
+        "q49": "What would you like me to say more often?"
+      },
+      "solo": {
+        "q00": "What made you happy today?",
+        "q01": "Your mood right now in one word?",
+        "q02": "What are you grateful for today?",
+        "q03": "What did you dream about as a kid?",
+        "q04": "What’s your perfect day off?",
+        "q05": "What do you want to learn this year?",
+        "q06": "What helps you when you’re tired?",
+        "q07": "Which place feels cosiest to you?",
+        "q08": "What book or series has hooked you lately?",
+        "q09": "What song have you been listening to lately?",
+        "q10": "Which of your actions are you proud of?",
+        "q11": "What do you want to do before the year ends?",
+        "q12": "What food reminds you of childhood?",
+        "q13": "What inspires you?",
+        "q14": "Which superpower would you pick?",
+        "q15": "If Sipsik could talk, what would he tell you?",
+        "q16": "What adventure would you like to have?",
+        "q17": "What went better than expected today?",
+        "q18": "Which compliment do you love hearing most?",
+        "q19": "What small moment was lovely today?",
+        "q20": "What new tradition would you like to start?",
+        "q21": "How do you picture your home in five years?"
+      },
+      "friends": {
+        "q00": "Which moment of our friendship do you think about most?",
+        "q01": "Where would you like us to go together?",
+        "q02": "What made you laugh today?",
+        "q03": "Which film do we absolutely have to watch together?",
+        "q04": "What’s your perfect day off?",
+        "q05": "What did you dream about as a kid?",
+        "q06": "What’s been inspiring you lately?",
+        "q07": "What book or series has hooked you lately?",
+        "q08": "What song do you have on repeat?",
+        "q09": "What new thing do you want to try this year?",
+        "q10": "What food reminds you of childhood?",
+        "q11": "What superpower would you like to have?",
+        "q12": "What helps you when you’re tired?",
+        "q13": "Which place feels cosiest to you?",
+        "q14": "What would you add to your wishlist right now?",
+        "q15": "How would you describe our friendship in three words?",
+        "q16": "Which season feels most like you, and why?",
+        "q17": "If Sipsik could talk, what would he say?",
+        "q18": "What small moment was lovely today?",
+        "q19": "What tradition should we start?",
+        "q20": "What would you like to learn?",
+        "q21": "What do you want to do before the year ends?"
+      }
+    },
+    "sosTips": {
+      "hug": "Don’t ask “what happened”. Just hug and stay close for a couple of minutes.",
+      "listen": "Listen, don’t interrupt and don’t give advice unless asked. You can simply say: “I hear you.”",
+      "space": "Give some time and don’t take it personally. Say you’re there and they can come to you any time.",
+      "calm": "Take a pause of about 20 minutes. Then start with “I”: “I felt hurt when…”, not “you always…”. The goal is to understand each other, not to win.",
+      "care": "Tea, a blanket, something tasty or a few warm words. A little care means a lot right now."
+    },
+    "sosReplies": {
+      "r00": "I’m here 💜",
+      "r01": "Coming to hug you 🫂",
+      "r02": "I’m listening 👂",
+      "r03": "I’ll give you time 🌙",
+      "r04": "Let’s make up 🕊"
+    },
+    "talkReplies": {
+      "r00": "I hear you 💜",
+      "r01": "I’m sorry",
+      "r02": "Let’s talk tonight",
+      "r03": "I need a little time to think"
+    },
+    "newYear": {
+      "tasks": {
+        "pair": {
+          "t00": "Decorate a tree together, or at least a branch",
+          "t01": "Hang up fairy lights and switch them on tonight",
+          "t02": "Have a cocoa or mulled wine together",
+          "t03": "Watch a New Year film together",
+          "t04": "Write each other a handwritten card",
+          "t05": "Build a snowman or make a snow angel",
+          "t06": "Each make one wish for the new year out loud",
+          "t07": "Tell each other what you’re grateful for this year",
+          "t08": "Cut out a paper snowflake together",
+          "t09": "Add a dream New Year gift to the wishlist",
+          "t10": "Make a three-song holiday playlist",
+          "t11": "Bake or buy some gingerbread cookies",
+          "t12": "Remember the warmest moment of this year",
+          "t13": "Make a plan for New Year’s Eve",
+          "t14": "Feed Sipsik: 50 New Year taps together"
+        },
+        "friends": {
+          "t00": "Send each other a New Year meme",
+          "t01": "Plan a holiday meet-up",
+          "t02": "Recommend each other a New Year film",
+          "t03": "Write your friend a warm greeting",
+          "t04": "Have a cocoa together or a tea call",
+          "t05": "Build a snowman or send a photo of snow",
+          "t06": "Each make one wish for the new year out loud",
+          "t07": "Tell each other what you valued in your friendship this year",
+          "t08": "Cut out a paper snowflake and send a photo",
+          "t09": "Peek into each other’s wishlists before the holidays",
+          "t10": "Make a three-song holiday playlist",
+          "t11": "Remember the funniest moment of this year",
+          "t12": "Share your plans for New Year’s Eve",
+          "t13": "Feed Sipsik: 50 New Year taps together"
+        },
+        "solo": {
+          "t00": "Decorate a corner of your home with something festive",
+          "t01": "Switch on fairy lights or light a candle tonight",
+          "t02": "Have a cocoa without rushing",
+          "t03": "Watch your favourite New Year film",
+          "t04": "Write a card to someone dear to you",
+          "t05": "Go for a walk and enjoy the lights",
+          "t06": "Make one wish for the new year and write it down",
+          "t07": "Write down three things you’re grateful to this year for",
+          "t08": "Cut out a paper snowflake",
+          "t09": "Add a gift you want for yourself to your wishlist",
+          "t10": "Make a holiday playlist",
+          "t11": "Treat yourself to something tasty and festive",
+          "t12": "Remember the warmest moment of this year",
+          "t13": "Feed Sipsik: 50 New Year taps"
+        }
+      },
+      "questions": {
+        "pair": {
+          "t00": "Which moment of this year do you want to remember forever?",
+          "t01": "What will you wish for on New Year’s Eve?",
+          "t02": "What gift did you dream of as a child?",
+          "t03": "Which New Year tradition do you love most?",
+          "t04": "How would you like us to welcome the New Year?",
+          "t05": "What did you learn this year?",
+          "t06": "What would you like us to do together next year?",
+          "t07": "Which dish must be on the New Year table?",
+          "t08": "Which film do you associate with New Year?",
+          "t09": "What are you grateful to me for this year?",
+          "t10": "What’s your warmest winter memory?",
+          "t11": "What do you want to leave behind in this year?",
+          "t12": "Which word would you use to describe this year?",
+          "t13": "What surprise gift would you love to get this winter?",
+          "t14": "Where would you like us to travel next year?"
+        },
+        "friends": {
+          "t00": "Which moment of our friendship this year will you remember?",
+          "t01": "What will you wish for on New Year’s Eve?",
+          "t02": "What gift did you dream of as a child?",
+          "t03": "Which New Year tradition do you love most?",
+          "t04": "How are you welcoming the New Year this time?",
+          "t05": "What did you learn this year?",
+          "t06": "What should we do together next year?",
+          "t07": "Which dish must be on the New Year table?",
+          "t08": "Which film do you associate with New Year?",
+          "t09": "What’s your warmest winter memory?",
+          "t10": "What do you want to leave behind in this year?",
+          "t11": "Which word would you use to describe this year?",
+          "t12": "Where would you like to travel next year?"
+        },
+        "solo": {
+          "t00": "Which moment of this year do you want to remember forever?",
+          "t01": "What will you wish for on New Year’s Eve?",
+          "t02": "What gift did you dream of as a child?",
+          "t03": "Which New Year tradition do you love most?",
+          "t04": "How do you want to welcome the New Year?",
+          "t05": "What did you learn this year?",
+          "t06": "What do you want to try next year?",
+          "t07": "Which dish must be on the New Year table?",
+          "t08": "Which film do you associate with New Year?",
+          "t09": "What’s your warmest winter memory?",
+          "t10": "What do you want to leave behind in this year?",
+          "t11": "Which word would you use to describe this year?",
+          "t12": "What are you proud of this year?"
+        }
+      }
+    }
+  }
+}
