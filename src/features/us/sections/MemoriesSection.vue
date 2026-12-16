@@ -58,7 +58,7 @@ const feed = computed(() => {
   </AnimatedList>
   <EmptyState v-else-if="!onThis.length">
       <template #art>
-        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       
     {{ t("us.memories.empty") }}

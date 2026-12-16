@@ -60,7 +60,7 @@ onBeforeUnmount(() => wishUi.closeForm());
     <InviteCard />
     <EmptyState>
       <template #art>
-        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       
       {{ t("wishlist.page.noPartner", { other: session.other.nom }) }}
@@ -97,7 +97,7 @@ onBeforeUnmount(() => wishUi.closeForm());
     </AnimatedList>
     <EmptyState v-else>
       <template #art>
-        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       {{ empty }}</EmptyState>
   </template>

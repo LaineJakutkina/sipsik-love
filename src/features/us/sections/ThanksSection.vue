@@ -37,7 +37,7 @@ const split = computed(() => {
     <InviteCard />
     <EmptyState>
       <template #art>
-        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       
       {{ t("us.thanksSection.waitPartner", { other: session.other.nom }) }}
@@ -54,7 +54,7 @@ const split = computed(() => {
     <ThanksFeed v-if="list.length" />
     <EmptyState v-else>
       <template #art>
-        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       
       {{ t("us.thanksSection.empty") }}
