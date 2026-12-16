@@ -1,5 +1,6 @@
 import { defineStore } from "pinia";
 import { shallowRef } from "vue";
+import type { UsTileId } from "@/domain/usTiles";
 
 /** Bottom sheets / overlays and the props each one needs */
 export interface SheetProps {
@@ -13,6 +14,7 @@ export interface SheetProps {
   petAchievements: undefined;
   petRoom: undefined;
   recap: undefined;
+  usTile: { tile: UsTileId };
   photo: { url: string };
 }
 export type SheetKind = keyof SheetProps;

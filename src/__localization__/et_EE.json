@@ -1184,6 +1184,31 @@
       "add": "+ Lisa mälestus · {n}/{limit}",
       "onThisDay": "Sel päeval",
       "empty": "Siia tulevad teie hetked: foto ja paar sõna päevast. Aasta pärast näitab Sipsik neid teile uuesti."
+    },
+    "tiles": {
+      "mood": "Tuju",
+      "moodPick": "Kuidas sul läheb?",
+      "tasks": "Päeva ülesanded",
+      "tasksDone": "{done} / {total}",
+      "question": "Päeva küsimus",
+      "questionWaits": "Ootab sinu vastust",
+      "questionMine": "Sa vastasid",
+      "questionBoth": "Vastused on avatud",
+      "note": "Kiri",
+      "noteSolo": "Kiri endale",
+      "noteWrite": "Üllatus juhuslikul hetkel",
+      "noteOnTheWay": "{n} teel | {n} teel",
+      "thanks": "Aitäh",
+      "thanksSay": "Ütle tänase eest aitäh",
+      "thanksSaid": "Täna juba öeldud",
+      "care": "Tugi",
+      "careAsk": "Palu või ütle hoolivalt",
+      "careSent": "Signaal saadetud",
+      "soon": "Ära unusta",
+      "items": "Kiisu asjad",
+      "itemsLeft": "Veel {n} järgmiseni",
+      "stats": "Koos",
+      "statsSolo": "Kiisuga"
     }
   },
   "server": {
