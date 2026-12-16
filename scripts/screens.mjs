@@ -54,6 +54,9 @@ for (const seg of ["Воспоминания", "Спасибо"]) {
 
 await page.goto(BASE + "#/games");
 await wait(2500);
+await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+await shot("04-games-bottom", false);
+await page.evaluate(() => window.scrollTo(0, 0));
 if (await tap("Покормить")) await shot("04-games-feed", false);
 if (await tap("Поиграть")) await shot("04-games-play", false);
 if (await tap("Помыть")) await shot("04-games-wash", false);
