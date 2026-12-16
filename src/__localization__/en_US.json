@@ -777,7 +777,53 @@
   },
   "games": {
     "title": "Games",
-    "soon": "Mini-games for the two of you are coming soon 🎮"
+    "pet": {
+      "tap": "Pet the cat",
+      "needs": {
+        "food": "Fullness",
+        "fun": "Mood",
+        "energy": "Energy",
+        "clean": "Cleanliness"
+      },
+      "actions": {
+        "food": "🐟 Feed",
+        "fun": "🧶 Play",
+        "energy": "🌙 Bedtime",
+        "clean": "🫧 Bath"
+      },
+      "full": {
+        "food": "Full",
+        "fun": "Happy",
+        "energy": "Rested",
+        "clean": "Clean"
+      },
+      "wants": {
+        "food": "I’m hungry… 🐟",
+        "fun": "Play with me! 🧶",
+        "energy": "I’m so tired… 😴",
+        "clean": "Give me a bath, please 🫧"
+      },
+      "thanks": {
+        "food": "Yum! Thank you 💜",
+        "fun": "Yay, let’s play! 🧶",
+        "energy": "Sweet dreams… 💤",
+        "clean": "It feels so good to be clean! ✨"
+      },
+      "done": {
+        "food": "fed",
+        "fun": "played",
+        "energy": "put to bed",
+        "clean": "bathed"
+      },
+      "you": "you",
+      "last": "Last {what}: {who}, {ago}",
+      "greatPair": "I’m so happy with you two! 💜",
+      "greatSolo": "I’m so happy with you! 💜",
+      "hintPair": "The bars slowly go down by themselves. Take care of the cat together, and if {pet} gets sad, he’ll call you in Telegram.",
+      "hintSolo": "The bars slowly go down by themselves. If {pet} gets sad, he’ll call you in Telegram.",
+      "error": "Couldn’t find out how the cat is doing.",
+      "retry": "Try again"
+    }
   },
   "us": {
     "band": {

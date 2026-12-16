@@ -162,3 +162,21 @@ export function monthGrid(
   }
   return cells;
 }
+
+const AGO_STEPS: readonly [Intl.RelativeTimeFormatUnit, number][] = [
+  ["minute", 60],
+  ["hour", 24],
+  ["day", 7],
+];
+
+/** ISO timestamp → «5 минут назад» / «5 minutes ago»; under a minute — «сейчас» / «now» */
+export function formatAgo(iso: string, now = Date.now()): string {
+  const rtf = new Intl.RelativeTimeFormat(formatLocale(), { numeric: "auto" });
+  let value = Math.max(0, Math.round((now - Date.parse(iso)) / 60_000));
+  if (value < 1) return rtf.format(0, "second");
+  for (const [unit, next] of AGO_STEPS) {
+    if (value < next) return rtf.format(-value, unit);
+    value = Math.floor(value / next);
+  }
+  return rtf.format(-value, "week");
+}

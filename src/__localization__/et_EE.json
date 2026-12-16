@@ -777,7 +777,53 @@
   },
   "games": {
     "title": "Mängud",
-    "soon": "Varsti tulevad siia minimängud teile kahele 🎮"
+    "pet": {
+      "tap": "Tee kiisule pai",
+      "needs": {
+        "food": "Kõht",
+        "fun": "Tuju",
+        "energy": "Energia",
+        "clean": "Puhtus"
+      },
+      "actions": {
+        "food": "🐟 Toida",
+        "fun": "🧶 Mängi",
+        "energy": "🌙 Magama",
+        "clean": "🫧 Pese"
+      },
+      "full": {
+        "food": "Kõht täis",
+        "fun": "Rõõmus",
+        "energy": "Välja puhanud",
+        "clean": "Puhas"
+      },
+      "wants": {
+        "food": "Mul on kõht tühi… 🐟",
+        "fun": "Mängi minuga! 🧶",
+        "energy": "Ma olen nii väsinud… 😴",
+        "clean": "Pese mind, palun 🫧"
+      },
+      "thanks": {
+        "food": "Nämm-nämm! Aitäh 💜",
+        "fun": "Hurraa, mängime! 🧶",
+        "energy": "Head und… 💤",
+        "clean": "Kui mõnus on puhas olla! ✨"
+      },
+      "done": {
+        "food": "toitis",
+        "fun": "mängis",
+        "energy": "pani magama",
+        "clean": "pesi"
+      },
+      "you": "sina",
+      "last": "Viimati {what}: {who}, {ago}",
+      "greatPair": "Mul on teiega nii hea! 💜",
+      "greatSolo": "Mul on sinuga nii hea! 💜",
+      "hintPair": "Näidikud tühjenevad tasapisi ise. Hoolitsege kiisu eest koos, ja kui {pet} kurvaks muutub, kutsub ta teid Telegramis.",
+      "hintSolo": "Näidikud tühjenevad tasapisi ise. Kui {pet} kurvaks muutub, kutsub ta sind Telegramis.",
+      "error": "Ei õnnestunud teada saada, kuidas kiisul läheb.",
+      "retry": "Proovi uuesti"
+    }
   },
   "us": {
     "band": {
