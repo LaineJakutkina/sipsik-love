@@ -832,17 +832,93 @@
         "fish": "Fish",
         "milk": "Milk",
         "cookie": "Cookie",
-        "tangerine": "Tangerine"
+        "tangerine": "Tangerine",
+        "shrimp": "Shrimp",
+        "cheese": "Cheese"
       },
       "toys": {
         "yarn": "Yarn",
         "mouse": "Mouse",
         "laser": "Laser",
-        "feather": "Feather"
+        "feather": "Feather",
+        "butterfly": "Butterfly"
       },
       "stop": "Stop",
       "refuse": "Eww, citrus! 🙀",
       "napping": "Zzz… 💤"
+    },
+    "growth": {
+      "level": "Level {n}",
+      "levelShort": "lv. {n}",
+      "xp": "{have}/{need} XP",
+      "next": "Level {level} opens: {things}",
+      "achievementsButton": "Achievements {n}/{total}",
+      "roomButton": "Room",
+      "achievementsTitle": "Sipsik’s achievements",
+      "roomTitle": "Sipsik’s room",
+      "roomAbout": "Furniture opens with levels and achievements. Choose what to put in.",
+      "unlockLevel": "Opens at level {n}",
+      "unlockAchievement": "Opens with the “{name}” achievement",
+      "levelUp": "{pet} grew to level {n}! ⭐",
+      "opened": "New: {things}.",
+      "gotAchievement": "Achievement “{name}”!",
+      "newFurniture": "New in the room: {things}.",
+      "furniture": {
+        "rug": "Rug",
+        "cushion": "Cat bed",
+        "scratcher": "Scratching post",
+        "picture": "Heart picture",
+        "plant": "Potted plant",
+        "garland": "Fairy lights",
+        "lamp": "Warm lamp",
+        "fishbowl": "Fishbowl"
+      },
+      "achievements": {
+        "first": {
+          "name": "First care",
+          "about": "Take care of Sipsik"
+        },
+        "gourmet": {
+          "name": "Gourmet",
+          "about": "Feed 10 times"
+        },
+        "clean": {
+          "name": "Squeaky clean",
+          "about": "Give 10 baths"
+        },
+        "sleepy": {
+          "name": "Sleepyhead",
+          "about": "Put to bed 10 times"
+        },
+        "hunter": {
+          "name": "Hunter",
+          "about": "Play 25 rounds"
+        },
+        "pawsome": {
+          "name": "Quick paws",
+          "about": "Catch the toy 100 times"
+        },
+        "team": {
+          "name": "Teamwork",
+          "about": "Both of you care on the same day"
+        },
+        "streak7": {
+          "name": "A week of care",
+          "about": "Care 7 days in a row"
+        },
+        "streak30": {
+          "name": "A month of care",
+          "about": "Care 30 days in a row"
+        },
+        "level5": {
+          "name": "Growing up",
+          "about": "Reach level 5"
+        },
+        "level10": {
+          "name": "Grown-up cat",
+          "about": "Reach level 10"
+        }
+      }
     }
   },
   "us": {

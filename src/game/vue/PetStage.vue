@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, shallowRef, useTemplateRef, watch } from "vue";
 import { today } from "@/domain/dates";
 import type { PetCare, PetFood, PetLevels, PetMode } from "@/domain/petCare";
+import type { Furniture } from "@/domain/petGrowth";
 import { isNewYearSeason } from "@/domain/season";
 import type { CharacterLook } from "../character/compose";
 import { GameStage } from "../engine/GameStage";
@@ -14,6 +15,7 @@ import { PetScene } from "../scenes/PetScene";
 const props = defineProps<{
   look: CharacterLook;
   needs: PetLevels | null;
+  room: readonly Furniture[];
   mode: PetMode;
   /** Treat for `feed`, toy for `play` */
   item: string | null;
@@ -46,6 +48,7 @@ onMounted(async () => {
   );
   pet.setLook(look.value);
   pet.setNeeds(props.needs);
+  pet.setRoom(props.room);
   pet.setMode(props.mode, props.item);
   pet.say(props.say ?? null);
   scene.value = pet;
@@ -56,6 +59,10 @@ watch(look, (value) => scene.value?.setLook(value), { deep: true });
 watch(
   () => props.needs,
   (needs) => scene.value?.setNeeds(needs),
+);
+watch(
+  () => props.room,
+  (room) => scene.value?.setRoom(room),
 );
 watch(
   () => [props.mode, props.item] as const,

@@ -10,6 +10,8 @@ export interface SheetProps {
   breath: undefined;
   talk: undefined;
   coat: { id: string };
+  petAchievements: undefined;
+  petRoom: undefined;
   photo: { url: string };
 }
 export type SheetKind = keyof SheetProps;

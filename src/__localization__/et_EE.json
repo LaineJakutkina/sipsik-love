@@ -832,17 +832,93 @@
         "fish": "Kala",
         "milk": "Piim",
         "cookie": "Küpsis",
-        "tangerine": "Mandariin"
+        "tangerine": "Mandariin",
+        "shrimp": "Krevett",
+        "cheese": "Juust"
       },
       "toys": {
         "yarn": "Lõngakera",
         "mouse": "Hiir",
         "laser": "Laser",
-        "feather": "Sulg"
+        "feather": "Sulg",
+        "butterfly": "Liblikas"
       },
       "stop": "Aitab",
       "refuse": "Iuu, tsitrus! 🙀",
       "napping": "Norr… 💤"
+    },
+    "growth": {
+      "level": "Tase {n}",
+      "levelShort": "tase {n}",
+      "xp": "{have}/{need} kogemust",
+      "next": "Tasemel {level} avaneb: {things}",
+      "achievementsButton": "Saavutused {n}/{total}",
+      "roomButton": "Tuba",
+      "achievementsTitle": "Sipsiku saavutused",
+      "roomTitle": "Sipsiku tuba",
+      "roomAbout": "Mööbel avaneb tasemete ja saavutustega. Vali, mida tuppa panna.",
+      "unlockLevel": "Avaneb tasemel {n}",
+      "unlockAchievement": "Avaneb saavutusega „{name}”",
+      "levelUp": "{pet} kasvas tasemele {n}! ⭐",
+      "opened": "Uus: {things}.",
+      "gotAchievement": "Saavutus „{name}”!",
+      "newFurniture": "Toas on uus: {things}.",
+      "furniture": {
+        "rug": "Vaip",
+        "cushion": "Kassiase",
+        "scratcher": "Kraapimispost",
+        "picture": "Pilt südamega",
+        "plant": "Potilill",
+        "garland": "Tulede vanik",
+        "lamp": "Soe lamp",
+        "fishbowl": "Akvaarium"
+      },
+      "achievements": {
+        "first": {
+          "name": "Esimene hoolitsus",
+          "about": "Hoolitse Sipsiku eest"
+        },
+        "gourmet": {
+          "name": "Gurmaan",
+          "about": "Toida 10 korda"
+        },
+        "clean": {
+          "name": "Puhtusefänn",
+          "about": "Pese 10 korda"
+        },
+        "sleepy": {
+          "name": "Unekott",
+          "about": "Pane 10 korda magama"
+        },
+        "hunter": {
+          "name": "Kütt",
+          "about": "Mängi 25 vooru"
+        },
+        "pawsome": {
+          "name": "Osavad käpad",
+          "about": "Püüa mänguasi 100 korda kinni"
+        },
+        "team": {
+          "name": "Meeskonnatöö",
+          "about": "Hoolitsege samal päeval mõlemad"
+        },
+        "streak7": {
+          "name": "Hoolitsuse nädal",
+          "about": "Hoolitse 7 päeva järjest"
+        },
+        "streak30": {
+          "name": "Hoolitsuse kuu",
+          "about": "Hoolitse 30 päeva järjest"
+        },
+        "level5": {
+          "name": "Kasvab suureks",
+          "about": "Jõua tasemele 5"
+        },
+        "level10": {
+          "name": "Täiskasvanud kass",
+          "about": "Jõua tasemele 10"
+        }
+      }
     }
   },
   "us": {

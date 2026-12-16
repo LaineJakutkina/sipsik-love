@@ -1,12 +1,17 @@
 import type { Gender, MoodId } from "@/domain/moods";
 import type { PetCare } from "@/domain/petCare";
+import type { Furniture } from "@/domain/petGrowth";
 import type { AppState, DateStr, Id, SpaceMode, TapResult, Who } from "@/domain/types";
 
 type IdPayload = { id: Id };
 /** Languages the server writes Telegram messages in */
 export type MessageLanguage = "ru" | "en" | "et" | "uk";
 /** Requests to the tamagotchi function `pet`; each answers with a `PetSnapshot` */
-export type PetRequest = { action: "get" } | ({ action: "care" } & PetCare);
+export type PetRequest =
+  | { action: "get" }
+  | ({ action: "care" } & PetCare)
+  /** Put a piece of furniture into the room or take it out */
+  | { action: "room"; item: Furniture; on: boolean };
 type Empty = Record<string, never>;
 interface PhotoPayload {
   photo?: string;

@@ -29,6 +29,8 @@ const SHEETS: Record<ContentKind, ReturnType<typeof lazy>> = {
   breath: lazy(() => import("@/features/care/BreathSheet.vue")),
   talk: lazy(() => import("@/features/care/TalkSheet.vue")),
   coat: lazy(() => import("@/features/coats/CoatSheet.vue")),
+  petAchievements: lazy(() => import("@/features/games/AchievementsSheet.vue")),
+  petRoom: lazy(() => import("@/features/games/RoomSheet.vue")),
 };
 
 /**

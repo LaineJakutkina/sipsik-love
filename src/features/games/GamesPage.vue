@@ -9,6 +9,7 @@ import { Skeleton } from "@/shared/ui/skeleton";
 import { usePetStore } from "@/stores/pet";
 import { useSessionStore } from "@/stores/session";
 import CareTools from "./components/CareTools.vue";
+import GrowthCard from "./components/GrowthCard.vue";
 import LastCare from "./components/LastCare.vue";
 import ModePanel from "./components/ModePanel.vue";
 import NeedTile from "./components/NeedTile.vue";
@@ -50,6 +51,9 @@ const hint = computed(() =>
         </div>
         <Skeleton class="h-[62px] rounded-2xl" />
       </template>
+    </Card>
+    <Card v-if="pet.growth" class="mt-3">
+      <GrowthCard :growth="pet.growth" />
     </Card>
     <p class="text-muted-foreground mt-3 px-2 text-center text-xs font-semibold">{{ hint }}</p>
   </div>

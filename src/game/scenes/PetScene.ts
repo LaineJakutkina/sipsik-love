@@ -22,7 +22,9 @@ import {
   type PetMode,
   type PetToy,
 } from "@/domain/petCare";
+import type { Furniture } from "@/domain/petGrowth";
 import { buildArt } from "../art/buildArt";
+import { roomArt } from "../art/room";
 import { winterBackdrop } from "../art/winter";
 import { CharacterView } from "../character/CharacterView";
 import { CAT_SCALE, type CharacterLook } from "../character/compose";
@@ -109,6 +111,7 @@ const TOY = {
   mouse: { follow: 0.32, catch: 34, size: 28 },
   laser: { follow: 1, catch: 24, size: 16 },
   feather: { follow: 0.08, catch: 30, size: 30 },
+  butterfly: { follow: 0.12, catch: 28, size: 28 },
 } as const satisfies Record<PetToy, { follow: number; catch: number; size: number }>;
 
 type PlayPhase = "wait" | "windup" | "jump" | "back";
@@ -135,6 +138,8 @@ export class PetScene extends Scene {
   /** Design-space layers: behind the night (`rig`) and above it (`front`) */
   private readonly rig = new Container();
   private readonly front = new Container();
+  private readonly room = new Container();
+  private roomKey = "";
   private readonly bowl = new Graphics();
   /** Everything that moves with the cat when it jumps */
   private readonly catBox = new Container();
@@ -188,7 +193,7 @@ export class PetScene extends Scene {
     this.events = events;
     this.character = new CharacterView(this.tweens);
     this.catBox.addChild(this.character, this.dirt, this.mouth);
-    this.rig.addChild(this.bowl, this.catBox);
+    this.rig.addChild(this.room, this.bowl, this.catBox);
     this.addChild(this.backdrop, this.glow, this.rig, this.night, this.front, this.overlay);
     this.glow.alpha = 0.3;
 
@@ -212,6 +217,15 @@ export class PetScene extends Scene {
     this.levels = levels;
     this.drawBowl();
     this.drawDirt();
+  }
+
+  /** Furniture placed in the room, drawn behind the cat */
+  setRoom(items: readonly Furniture[]) {
+    const key = [...items].sort().join();
+    if (key === this.roomKey) return;
+    this.roomKey = key;
+    this.room.removeChildren().forEach((c) => c.destroy({ children: true }));
+    if (items.length) this.room.addChild(buildArt(roomArt(items)));
   }
 
   setMode(mode: PetMode, item: string | null) {
@@ -472,6 +486,7 @@ export class PetScene extends Scene {
     toy.x += (this.toyTarget.x - toy.x) * k;
     toy.y += (this.toyTarget.y - toy.y) * k;
     if (id === "feather") toy.rotation = Math.sin(this.time / 300) * 0.4;
+    if (id === "butterfly") toy.y += Math.sin(this.time / 120) * 0.8;
     if (id === "yarn") toy.rotation += (toy.x - before.x) / 15;
     this.teased += dist(before, toy);
 
@@ -548,7 +563,7 @@ export class PetScene extends Scene {
     this.setFace("happy", 1500);
     this.events.hit("success");
     await this.wait(300);
-    if (this.mode === "play") this.events.done({ need: "fun", score });
+    if (this.mode === "play") this.events.done({ need: "fun", score, catches: this.catches });
   }
 
   /* ---------- life of its own ---------- */

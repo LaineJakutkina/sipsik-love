@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, useTemplateRef, watch } from "vue";
-import { t } from "@/domain/i18n";
-import { petFace, type PetCare, type PetNeed } from "@/domain/petCare";
+import { FOOD_EMOJI, petFace, TOY_EMOJI, type PetCare, type PetNeed } from "@/domain/petCare";
+import { ACHIEVEMENT_EMOJI, FURNITURE_EMOJI, unlockedBetween } from "@/domain/petGrowth";
+import { formatList, t } from "@/domain/i18n";
+import { notify } from "@/services/notify";
 import PetStage from "@/game/vue/PetStage.vue";
 import { telegram } from "@/services/telegram";
 import { usePetStore } from "@/stores/pet";
@@ -24,12 +26,40 @@ const look = computed(() => ({
   worn: couple.value.worn,
   clicks: couple.value.clicks,
 }));
+const room = computed(() => pet.growth?.room ?? []);
 const item = computed(() => (ui.mode === "feed" ? ui.food : ui.mode === "play" ? ui.toy : null));
 
 watch(
   () => pet.cheer,
   (cheer) => {
     if (cheer) stage.value?.celebrate(CARE_EMOJI[cheer.need]);
+  },
+);
+
+/** Level-ups, achievements and new furniture: a burst on the stage and a toast */
+watch(
+  () => pet.news,
+  (news) => {
+    if (!news) return;
+    const lines: string[] = [];
+    if (news.to > news.from) {
+      stage.value?.celebrate(`⭐ ${news.to}`);
+      const opened = unlockedBetween(news.from, news.to);
+      const things = [
+        ...opened.foods.map((f) => `${FOOD_EMOJI[f]} ${t(`games.pet.foods.${f}`)}`),
+        ...opened.toys.map((x) => `${TOY_EMOJI[x]} ${t(`games.pet.toys.${x}`)}`),
+      ];
+      lines.push(t("games.growth.levelUp", { pet: session.petName, n: news.to }));
+      if (things.length) lines.push(t("games.growth.opened", { things: formatList(things) }));
+    }
+    for (const a of news.achievements) {
+      lines.push(`${ACHIEVEMENT_EMOJI[a]} ${t("games.growth.gotAchievement", { name: t(`games.growth.achievements.${a}.name`) })}`);
+    }
+    if (news.furniture.length) {
+      const names = news.furniture.map((f) => `${FURNITURE_EMOJI[f]} ${t(`games.growth.furniture.${f}`)}`);
+      lines.push(t("games.growth.newFurniture", { things: formatList(names) }));
+    }
+    if (lines.length) notify(lines.join(" "), "success");
   },
 );
 
@@ -45,10 +75,12 @@ onBeforeUnmount(() => ui.finish());
 <template>
   <div>
     <h1>{{ t("games.title") }}</h1>
-    <PetStage
+    <div class="relative">
+      <PetStage
       ref="stage"
       :look="look"
       :needs="pet.levels"
+      :room="room"
       :mode="ui.mode"
       :item="item"
       :say="say"
@@ -56,6 +88,13 @@ onBeforeUnmount(() => ui.finish());
       @refuse="ui.refused++"
       @progress="(k) => (ui.progress = k)"
       @hit="(kind) => telegram.haptic(kind)"
-    />
+      />
+      <span
+        v-if="pet.growth"
+        class="bg-primary text-primary-foreground pointer-events-none absolute top-2.5 left-2.5 rounded-full px-2.5 py-1 text-xs font-extrabold"
+      >
+        ⭐ {{ t("games.growth.levelShort", { n: pet.level }) }}
+      </span>
+    </div>
   </div>
 </template>

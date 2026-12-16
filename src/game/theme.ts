@@ -37,4 +37,28 @@ export const PET = {
   crumb: "#c98a4b",
 } as const;
 
+/** Furniture in Sipsik's room */
+export const ROOM = {
+  rug: "#fde3d0",
+  rugStripe: "#f8a878",
+  cushion: "#c9b8ef",
+  cushionEdge: "#9b86d6",
+  wood: "#c08a5a",
+  woodDark: "#8a5a34",
+  rope: "#e6cfa4",
+  frame: "#8a5a34",
+  canvas: "#fff6ec",
+  heart: "#f26b7a",
+  pot: "#d9774a",
+  leaf: "#4f9e6b",
+  leafLight: "#6fbf86",
+  cord: "#1f1d38",
+  shade: "#f2c94c",
+  light: "#ffe9a8",
+  glass: "#bfe3f7",
+  water: "#8fc9ef",
+  fish: "#f59a3c",
+  bulbs: ["#f26b7a", "#f2c94c", "#6fbf86", "#8fc9ef"],
+} as const;
+
 export const FONT_FAMILY = "Montserrat, system-ui, sans-serif";

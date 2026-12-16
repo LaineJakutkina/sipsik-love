@@ -1,4 +1,5 @@
 import type { MoodId } from "./moods";
+import type { PetGrowth } from "./petGrowth";
 import type { Who } from "./types";
 
 /**
@@ -34,6 +35,7 @@ export interface PetSnapshot {
   needs: PetLevels;
   at: string;
   last: PetLastCare | null;
+  growth: PetGrowth;
 }
 
 const clamp = (v: number) => Math.max(0, Math.min(100, v));
@@ -51,7 +53,7 @@ export function afterCare(snapshot: PetSnapshot, care: PetCare, now: number): Pe
   const needs = levelsAt(snapshot, now);
   needs[care.need] = clamp(needs[care.need] + careGain(care));
   const at = new Date(now).toISOString();
-  return { needs, at, last: { who: "me", need: care.need, at } };
+  return { ...snapshot, needs, at, last: { who: "me", need: care.need, at } };
 }
 
 /** A need below «full» can still be cared for */
@@ -94,26 +96,36 @@ export const barTone = (level: number): PetBarTone =>
 /* ---------- care details ---------- */
 
 /** Treats: how much each fills the tummy. The cat refuses citrus (0). */
-export const PET_FOODS = ["fish", "milk", "cookie", "tangerine"] as const;
+export const PET_FOODS = ["fish", "milk", "cookie", "tangerine", "shrimp", "cheese"] as const;
 export type PetFood = (typeof PET_FOODS)[number];
-export const FOOD_GAIN: Record<PetFood, number> = { fish: 35, milk: 25, cookie: 20, tangerine: 0 };
+export const FOOD_GAIN: Record<PetFood, number> = {
+  fish: 35,
+  milk: 25,
+  cookie: 20,
+  tangerine: 0,
+  shrimp: 45,
+  cheese: 30,
+};
 export const FOOD_EMOJI: Record<PetFood, string> = {
   fish: "🐟",
   milk: "🥛",
   cookie: "🍪",
   tangerine: "🍊",
+  shrimp: "🍤",
+  cheese: "🧀",
 };
 export const isPetFood = (v: string): v is PetFood => PET_FOODS.some((f) => f === v);
 export const refuses = (food: PetFood) => FOOD_GAIN[food] === 0;
 
 /** Toys for the play mini-game */
-export const PET_TOYS = ["yarn", "mouse", "laser", "feather"] as const;
+export const PET_TOYS = ["yarn", "mouse", "feather", "laser", "butterfly"] as const;
 export type PetToy = (typeof PET_TOYS)[number];
 export const TOY_EMOJI: Record<PetToy, string> = {
   yarn: "🧶",
   mouse: "🐭",
-  laser: "🔴",
   feather: "🪶",
+  laser: "🔴",
+  butterfly: "🦋",
 };
 
 export const isPetToy = (v: string): v is PetToy => PET_TOYS.some((t) => t === v);
@@ -125,7 +137,7 @@ export const PLAY_MAX_GAIN = 40;
 /** One care action with what it needs: the treat, the play score */
 export type PetCare =
   | { need: "food"; food: PetFood }
-  | { need: "fun"; score: number }
+  | { need: "fun"; score: number; catches: number }
   | { need: "energy" }
   | { need: "clean" };
 
