@@ -32,7 +32,7 @@ function progress(a: Achievement): string {
         v-for="a in ACHIEVEMENTS"
         :key="a"
         :done="pet.growth?.achievements.includes(a)"
-        :class="a === closest ? 'bg-accent -mx-3 rounded-2xl border-t-0 px-3' : ''"
+        :class="a === closest ? 'bg-accent -mx-2 rounded-2xl border-t-0 px-2' : ''"
       >
         <template #lead>
           <span
