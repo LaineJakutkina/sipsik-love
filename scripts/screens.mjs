@@ -88,4 +88,12 @@ await page.goto(BASE + "#/plans");
 await wait(2000);
 for (const seg of ["Места", "Желания"]) if (await tap(seg)) await shot(`02-plans-${seg}`);
 
+await page.goto(BASE + "#/");
+await wait(2000);
+await tap("Сброс");
+await wait(800);
+if (await tap("С нуля")) {
+  await wait(2500);
+  await shot("07-blank-start", false);
+}
 await browser.close();
