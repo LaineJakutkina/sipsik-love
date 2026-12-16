@@ -1,4 +1,4 @@
-import { useNow } from "@vueuse/core";
+import { useIntervalFn } from "@vueuse/core";
 import { defineStore } from "pinia";
 import { computed, ref, shallowRef } from "vue";
 import {
@@ -21,13 +21,15 @@ const CLOCK_MS = 20_000;
 export const usePetStore = defineStore("pet", () => {
   const snapshot = shallowRef<PetSnapshot | null>(null);
   const failed = ref(false);
-  const now = useNow({ interval: CLOCK_MS });
+  /** Clock for the countdown of the bars, ms */
+  const now = ref(Date.now());
+  useIntervalFn(() => (now.value = Date.now()), CLOCK_MS);
   /** The latest care done on this device, for the cat's thank-you */
   const cheer = shallowRef<{ need: PetNeed; id: number } | null>(null);
   let pending = 0;
 
   const levels = computed(() =>
-    snapshot.value ? levelsAt(snapshot.value, now.value.getTime()) : null,
+    snapshot.value ? levelsAt(snapshot.value, now.value) : null,
   );
   const feeling = computed(() => (levels.value ? feelingOf(levels.value) : null));
   const wants = computed(() => (levels.value ? lowestNeed(levels.value) : null));
@@ -63,5 +65,5 @@ export const usePetStore = defineStore("pet", () => {
     }
   }
 
-  return { snapshot, failed, cheer, levels, feeling, wants, last, load, care };
+  return { snapshot, failed, cheer, now, levels, feeling, wants, last, load, care };
 });

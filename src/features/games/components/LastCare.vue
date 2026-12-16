@@ -1,14 +1,14 @@
 <script setup lang="ts">
-import { useNow } from "@vueuse/core";
 import { computed } from "vue";
 import { formatAgo } from "@/domain/dates";
 import { t } from "@/domain/i18n";
 import type { PetLastCare } from "@/domain/petCare";
+import { usePetStore } from "@/stores/pet";
 import { useSessionStore } from "@/stores/session";
 
 const props = defineProps<{ last: PetLastCare }>();
 const session = useSessionStore();
-const now = useNow({ interval: 30_000 });
+const pet = usePetStore();
 
 const who = computed(() => (props.last.who === "me" ? t("games.pet.you") : session.partnerName));
 </script>
@@ -19,7 +19,7 @@ const who = computed(() => (props.last.who === "me" ? t("games.pet.you") : sessi
       t("games.pet.last", {
         what: t(`games.pet.done.${last.need}`),
         who,
-        ago: formatAgo(last.at, now.getTime()),
+        ago: formatAgo(last.at, pet.now),
       })
     }}
   </p>
