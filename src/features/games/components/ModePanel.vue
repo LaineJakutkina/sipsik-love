@@ -9,20 +9,7 @@ import { useGamesUiStore } from "../gamesUi";
 /** What to do on the stage in the current care mode, with treat/toy pickers */
 const ui = useGamesUiStore();
 
-const hint = computed(() => {
-  switch (ui.mode) {
-    case "feed":
-      return t("games.pet.how.feed");
-    case "play":
-      return t("games.pet.how.play");
-    case "sleep":
-      return t("games.pet.how.sleep");
-    case "wash":
-      return t("games.pet.how.wash");
-    case "idle":
-      return "";
-  }
-});
+const hint = computed(() => (ui.mode === "idle" ? "" : t(`games.pet.how.${ui.mode}`)));
 const showProgress = computed(() => ui.mode === "play" || ui.mode === "sleep" || ui.mode === "wash");
 </script>
 

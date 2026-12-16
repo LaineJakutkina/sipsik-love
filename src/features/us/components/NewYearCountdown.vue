@@ -4,8 +4,7 @@ import { t, tn } from "@/domain/i18n";
 import { today } from "@/domain/dates";
 import { newYearCountdown } from "@/domain/season";
 
-const text = computed(() => {
-  const countdown = newYearCountdown(today());
+function label(countdown: ReturnType<typeof newYearCountdown>): string | null {
   switch (countdown?.kind) {
     case "before":
       return tn("us.band.newYear.before", countdown.days);
@@ -16,7 +15,9 @@ const text = computed(() => {
     case undefined:
       return null;
   }
-});
+}
+
+const text = computed(() => label(newYearCountdown(today())));
 </script>
 
 <template>
