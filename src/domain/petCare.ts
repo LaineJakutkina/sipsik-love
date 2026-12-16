@@ -12,7 +12,7 @@ export type PetLevels = Record<PetNeed, number>;
 
 /** Points lost per hour */
 export const PET_DECAY: PetLevels = { food: 5, fun: 4, energy: 3, clean: 2.5 };
-/** Points one care action adds */
+/** Points washing or putting to bed adds */
 export const PET_GAIN = 35;
 /** At or above this the need is satisfied and its action rests */
 export const PET_FULL = 95;
@@ -47,11 +47,11 @@ export function levelsAt(snapshot: PetSnapshot, now: number): PetLevels {
 }
 
 /** The snapshot right after one care action, as the server will compute it */
-export function afterCare(snapshot: PetSnapshot, need: PetNeed, now: number): PetSnapshot {
+export function afterCare(snapshot: PetSnapshot, care: PetCare, now: number): PetSnapshot {
   const needs = levelsAt(snapshot, now);
-  needs[need] = clamp(needs[need] + PET_GAIN);
+  needs[care.need] = clamp(needs[care.need] + careGain(care));
   const at = new Date(now).toISOString();
-  return { needs, at, last: { who: "me", need, at } };
+  return { needs, at, last: { who: "me", need: care.need, at } };
 }
 
 /** A need below «full» can still be cared for */
@@ -90,3 +90,75 @@ export type PetBarTone = "good" | "mid" | "low";
 
 export const barTone = (level: number): PetBarTone =>
   level < PET_LOW ? "low" : level < PET_OK ? "mid" : "good";
+
+/* ---------- care details ---------- */
+
+/** Treats: how much each fills the tummy. The cat refuses citrus (0). */
+export const PET_FOODS = ["fish", "milk", "cookie", "tangerine"] as const;
+export type PetFood = (typeof PET_FOODS)[number];
+export const FOOD_GAIN: Record<PetFood, number> = { fish: 35, milk: 25, cookie: 20, tangerine: 0 };
+export const FOOD_EMOJI: Record<PetFood, string> = {
+  fish: "🐟",
+  milk: "🥛",
+  cookie: "🍪",
+  tangerine: "🍊",
+};
+export const isPetFood = (v: string): v is PetFood => PET_FOODS.some((f) => f === v);
+export const refuses = (food: PetFood) => FOOD_GAIN[food] === 0;
+
+/** Toys for the play mini-game */
+export const PET_TOYS = ["yarn", "mouse", "laser", "feather"] as const;
+export type PetToy = (typeof PET_TOYS)[number];
+export const TOY_EMOJI: Record<PetToy, string> = {
+  yarn: "🧶",
+  mouse: "🐭",
+  laser: "🔴",
+  feather: "🪶",
+};
+
+export const isPetToy = (v: string): v is PetToy => PET_TOYS.some((t) => t === v);
+
+/** A play round gives between these, by its score 0–1 */
+export const PLAY_MIN_GAIN = 15;
+export const PLAY_MAX_GAIN = 40;
+
+/** One care action with what it needs: the treat, the play score */
+export type PetCare =
+  | { need: "food"; food: PetFood }
+  | { need: "fun"; score: number }
+  | { need: "energy" }
+  | { need: "clean" };
+
+export function careGain(care: PetCare): number {
+  switch (care.need) {
+    case "food":
+      return FOOD_GAIN[care.food];
+    case "fun":
+      return Math.round(PLAY_MIN_GAIN + (PLAY_MAX_GAIN - PLAY_MIN_GAIN) * Math.max(0, Math.min(1, care.score)));
+    case "energy":
+    case "clean":
+      return PET_GAIN;
+  }
+}
+
+/* ---------- what the stage shows ---------- */
+
+/** Ways to care on the stage; `idle` lets the cat live its life */
+export const PET_MODES = ["idle", "feed", "play", "sleep", "wash"] as const;
+export type PetMode = (typeof PET_MODES)[number];
+
+/** The stage mode for caring about a need */
+export const MODE_FOR: Record<PetNeed, Exclude<PetMode, "idle">> = {
+  food: "feed",
+  fun: "play",
+  energy: "sleep",
+  clean: "wash",
+};
+
+const NAP_FROM = 23;
+const NAP_TO = 7;
+/** At night the cat naps on its own */
+export const isNapTime = (d: Date) => d.getHours() >= NAP_FROM || d.getHours() < NAP_TO;
+
+/** How many dirt spots show on the fur for a cleanliness level */
+export const dirtSpots = (clean: number) => (clean >= 70 ? 0 : clean >= 45 ? 2 : clean >= PET_LOW ? 4 : 6);

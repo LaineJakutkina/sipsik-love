@@ -7,6 +7,7 @@ import {
   feelingOf,
   levelsAt,
   lowestNeed,
+  type PetCare,
   type PetNeed,
   type PetSnapshot,
 } from "@/domain/petCare";
@@ -47,14 +48,15 @@ export const usePetStore = defineStore("pet", () => {
   }
 
   /** Optimistic care: the bar fills at once, the server answer replaces it */
-  async function care(need: PetNeed): Promise<boolean> {
+  async function care(detail: PetCare): Promise<boolean> {
     const before = snapshot.value;
+    const { need } = detail;
     if (!before || !levels.value || !canCare(levels.value, need)) return false;
-    snapshot.value = afterCare(before, need, Date.now());
+    snapshot.value = afterCare(before, detail, Date.now());
     cheer.value = { need, id: (cheer.value?.id ?? 0) + 1 };
     pending++;
     try {
-      snapshot.value = await petCall({ action: "care", need });
+      snapshot.value = await petCall({ action: "care", ...detail });
       return true;
     } catch (e) {
       snapshot.value = before;

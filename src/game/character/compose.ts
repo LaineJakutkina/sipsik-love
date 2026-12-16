@@ -3,7 +3,7 @@ import { ITEM_BY_ID, wornIn, type ItemId, type Worn } from "@/domain/items";
 import type { MoodId } from "@/domain/moods";
 import { ellipse, group, path, translate, type GroupShape } from "../art/shapes";
 import { catBodyArt, feetArt, pawPaint } from "./body";
-import { faceArt, lidsArt, noseArt, whiskersArt } from "./face";
+import { faceArt, lidsArt, noseArt, sleepFaceArt, whiskersArt } from "./face";
 import { FUR, GROUND, silhouetteOf } from "./geometry";
 import { CLOTHES, GNOME_HAT, HOLD, ITEM_ART, ITEM_VIEWBOX, PUFFER } from "./items";
 import { PALETTES } from "./palettes";
@@ -24,10 +24,12 @@ export interface CharacterLook {
   clicks?: number;
   /** New Year season: gnome hat instead of the head item, winter backdrop on the stage */
   festive?: boolean;
+  /** Eyes shut in sleep, whatever the mood */
+  sleeping?: boolean;
 }
 
 /** The cat is drawn a bit smaller than its design size so the ride behind it shows */
-const CAT_SCALE = 0.84;
+export const CAT_SCALE = 0.84;
 
 /** Transform that lets a group scale around the ground point */
 const aroundGround = () => ({
@@ -58,7 +60,14 @@ export function kittenArt(coatId: CoatId) {
 }
 
 /** Full character art in the 300×215 design space */
-export function composeCharacter({ mood, coat, worn, clicks, festive }: CharacterLook): GroupShape {
+export function composeCharacter({
+  mood,
+  coat,
+  worn,
+  clicks,
+  festive,
+  sleeping,
+}: CharacterLook): GroupShape {
   const coatId = coatOrDefault(coat);
   const p = PALETTES[coatId];
   const shape = silhouetteOf(p.smooth);
@@ -87,9 +96,9 @@ export function composeCharacter({ mood, coat, worn, clicks, festive }: Characte
                 feetArt(p),
                 body === "puffer" && PUFFER,
                 festive ? GNOME_HAT : head && ITEM_ART[head]?.(),
-                faceArt(mood, p),
+                sleeping ? sleepFaceArt(p) : faceArt(mood, p),
                 noseArt(p),
-                mood !== "tired" && mood !== "happy" && lidsArt(p),
+                !sleeping && mood !== "tired" && mood !== "happy" && lidsArt(p),
                 whiskersArt(p),
                 has("glasses") && ITEM_ART.glasses?.(),
                 has("chain") && ITEM_ART.chain?.(),

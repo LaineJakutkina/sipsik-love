@@ -57,6 +57,18 @@ const FACES: Record<MoodId, (p: Palette) => ArtNode[]> = {
 
 export const faceArt = (mood: MoodId, p: Palette) => group(FACES[mood](p), { label: "face" });
 
+/** Asleep: eyes shut in soft downward arcs, a small calm mouth */
+export const sleepFaceArt = (p: Palette) =>
+  group(
+    [
+      ellipse(110, 108, 9, 5, { fill: "#f8a878", alpha: 0.5 }),
+      ellipse(190, 108, 9, 5, { fill: "#f8a878", alpha: 0.5 }),
+      path("M112 90q14 11 28 0M160 90q14 11 28 0", line(p.arc, 4.5)),
+      path("M145 117q5 3 10 0", line(p.mouth, 2)),
+    ],
+    { label: "face" },
+  );
+
 export function noseArt(p: Palette): ArtNode {
   switch (p.nose) {
     case "none":

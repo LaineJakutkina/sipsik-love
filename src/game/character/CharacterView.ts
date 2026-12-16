@@ -44,6 +44,7 @@ const lookKey = (l: CharacterLook) =>
     l.coat,
     l.clicks ?? null,
     !!l.festive,
+    !!l.sleeping,
     Object.entries(l.worn).filter(([, v]) => v),
   ]);
 

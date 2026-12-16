@@ -778,7 +778,6 @@
   "games": {
     "title": "Mängud",
     "pet": {
-      "tap": "Tee kiisule pai",
       "needs": {
         "food": "Kõht",
         "fun": "Tuju",
@@ -786,10 +785,10 @@
         "clean": "Puhtus"
       },
       "actions": {
-        "food": "🐟 Toida",
-        "fun": "🧶 Mängi",
-        "energy": "🌙 Magama",
-        "clean": "🫧 Pese"
+        "food": "Toida",
+        "fun": "Mängi",
+        "energy": "Magama",
+        "clean": "Pese"
       },
       "full": {
         "food": "Kõht täis",
@@ -822,7 +821,28 @@
       "hintPair": "Näidikud tühjenevad tasapisi ise. Hoolitsege kiisu eest koos, ja kui {pet} kurvaks muutub, kutsub ta teid Telegramis.",
       "hintSolo": "Näidikud tühjenevad tasapisi ise. Kui {pet} kurvaks muutub, kutsub ta sind Telegramis.",
       "error": "Ei õnnestunud teada saada, kuidas kiisul läheb.",
-      "retry": "Proovi uuesti"
+      "retry": "Proovi uuesti",
+      "how": {
+        "feed": "Lohista maius kiisule otse suhu.",
+        "play": "Liiguta mänguasja — kiisu hakkab seda püüdma. Ära jää paigale: seisev mänguasi teda ei huvita. Voor kestab 15 sekundit.",
+        "sleep": "Tuled on kustus. Tee kiisule paar korda pai ja ta jääb magama.",
+        "wash": "Hõõru kiisut sõrmega, kuni kogu mustus on maha pestud."
+      },
+      "foods": {
+        "fish": "Kala",
+        "milk": "Piim",
+        "cookie": "Küpsis",
+        "tangerine": "Mandariin"
+      },
+      "toys": {
+        "yarn": "Lõngakera",
+        "mouse": "Hiir",
+        "laser": "Laser",
+        "feather": "Sulg"
+      },
+      "stop": "Aitab",
+      "refuse": "Iuu, tsitrus! 🙀",
+      "napping": "Norr… 💤"
     }
   },
   "us": {

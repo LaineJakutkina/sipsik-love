@@ -21,4 +21,20 @@ export const WINTER = {
   hatBand: "#a8282c",
 } as const;
 
+/** Tamagotchi stage: the bowl, dirt, soap bubbles, night and the open mouth */
+export const PET = {
+  bowl: "#f8a878",
+  bowlRim: "#1f1d38",
+  kibble: "#a0643a",
+  milk: "#fffaf0",
+  dirt: "#7a5a3c",
+  dust: "#b8a990",
+  bubble: "#ffffff",
+  bubbleEdge: "#8fc9ef",
+  night: "#1f1d38",
+  mouth: "#3a1f2e",
+  tongue: "#f28da0",
+  crumb: "#c98a4b",
+} as const;
+
 export const FONT_FAMILY = "Montserrat, system-ui, sans-serif";

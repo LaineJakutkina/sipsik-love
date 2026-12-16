@@ -778,7 +778,6 @@
   "games": {
     "title": "Games",
     "pet": {
-      "tap": "Pet the cat",
       "needs": {
         "food": "Fullness",
         "fun": "Mood",
@@ -786,10 +785,10 @@
         "clean": "Cleanliness"
       },
       "actions": {
-        "food": "🐟 Feed",
-        "fun": "🧶 Play",
-        "energy": "🌙 Bedtime",
-        "clean": "🫧 Bath"
+        "food": "Feed",
+        "fun": "Play",
+        "energy": "Bedtime",
+        "clean": "Bath"
       },
       "full": {
         "food": "Full",
@@ -822,7 +821,28 @@
       "hintPair": "The bars slowly go down by themselves. Take care of the cat together, and if {pet} gets sad, he’ll call you in Telegram.",
       "hintSolo": "The bars slowly go down by themselves. If {pet} gets sad, he’ll call you in Telegram.",
       "error": "Couldn’t find out how the cat is doing.",
-      "retry": "Try again"
+      "retry": "Try again",
+      "how": {
+        "feed": "Drag a treat right into the cat’s mouth.",
+        "play": "Move the toy around — the cat will hunt it. Keep it moving: he ignores a toy that stands still. A round lasts 15 seconds.",
+        "sleep": "Lights off. Pet the cat a few times and he’ll fall asleep.",
+        "wash": "Rub the cat with your finger until all the dirt is gone."
+      },
+      "foods": {
+        "fish": "Fish",
+        "milk": "Milk",
+        "cookie": "Cookie",
+        "tangerine": "Tangerine"
+      },
+      "toys": {
+        "yarn": "Yarn",
+        "mouse": "Mouse",
+        "laser": "Laser",
+        "feather": "Feather"
+      },
+      "stop": "Stop",
+      "refuse": "Eww, citrus! 🙀",
+      "napping": "Zzz… 💤"
     }
   },
   "us": {

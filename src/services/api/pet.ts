@@ -18,7 +18,7 @@ function demoPet(req: PetRequest): PetSnapshot {
     snap = fresh(now);
   }
   if (req.action === "care" && canCare(levelsAt(snap, now), req.need)) {
-    snap = afterCare(snap, req.need, now);
+    snap = afterCare(snap, req, now);
     storage.set(DEMO_KEY, JSON.stringify(snap));
   }
   return { ...snap, needs: levelsAt(snap, now), at: new Date(now).toISOString() };
