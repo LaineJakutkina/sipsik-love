@@ -48,6 +48,13 @@ for (const [name, route] of [
 
 await page.goto(BASE + "#/");
 await wait(2000);
+if (await tap("Понятно")) await shot("01-us-after-tips");
+if (await tap("Задания дня")) await shot("01-us-tile-tasks", false);
+await page.keyboard.press("Escape");
+await wait(500);
+if (await tap("Настроение")) await shot("01-us-tile-mood", false);
+await page.keyboard.press("Escape");
+await wait(500);
 for (const seg of ["Воспоминания", "Спасибо"]) {
   if (await tap(seg)) await shot(`01-us-${seg === "Спасибо" ? "thanks" : "mem"}`);
 }
