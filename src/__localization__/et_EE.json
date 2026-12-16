@@ -921,7 +921,8 @@
       },
       "moreFoods": "Veel {n} maius avaneb tasemetega | Veel {n} maiust avaneb tasemetega",
       "moreToys": "Veel {n} mänguasi avaneb tasemetega | Veel {n} mänguasja avaneb tasemetega",
-      "almost": "Kõige lähemal"
+      "almost": "Kõige lähemal",
+      "shopButton": "Sipsiku välimused"
     }
   },
   "us": {

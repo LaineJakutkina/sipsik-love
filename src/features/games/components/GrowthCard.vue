@@ -5,11 +5,13 @@ import { FOOD_EMOJI, TOY_EMOJI } from "@/domain/petCare";
 import { ACHIEVEMENTS, FURNITURE_EMOJI, levelProgress, nextUnlock, type PetGrowth } from "@/domain/petGrowth";
 import { Button } from "@/shared/ui/button";
 import { Progress } from "@/shared/ui/progress";
+import { useRouter } from "vue-router";
 import { useSheetsStore } from "@/stores/sheets";
 
 /** Level, experience to the next one, what it opens; doors to achievements and the room */
 const props = defineProps<{ growth: PetGrowth }>();
 const sheets = useSheetsStore();
+const router = useRouter();
 
 const progress = computed(() => levelProgress(props.growth.xp));
 const next = computed(() => {
@@ -42,5 +44,8 @@ const next = computed(() => {
         🛋️ {{ t("games.growth.roomButton") }}
       </Button>
     </div>
+    <Button variant="secondary" size="sm" class="py-2" @click="router.push({ name: 'shop' })">
+      🛍️ {{ t("games.growth.shopButton") }}
+    </Button>
   </div>
 </template>

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CharacterThumb from "@/game/vue/CharacterThumb.vue";
 import { computed } from "vue";
 import { THANKS_CHIPS_SOLO } from "@/domain/care";
 import { isWithinLastWeek } from "@/domain/dates";
@@ -34,6 +35,10 @@ const split = computed(() => {
   <WeekSplit :stats="split" />
   <ThanksFeed v-if="list.length" journal />
   <EmptyState v-else>
+      <template #art>
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      
     {{ t("us.journal.empty") }}
   </EmptyState>
 </template>

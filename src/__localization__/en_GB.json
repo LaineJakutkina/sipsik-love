@@ -921,7 +921,8 @@
       },
       "moreFoods": "{n} more treat opens with levels | {n} more treats open with levels",
       "moreToys": "{n} more toy opens with levels | {n} more toys open with levels",
-      "almost": "Closest"
+      "almost": "Closest",
+      "shopButton": "Sipsik’s looks"
     }
   },
   "us": {
