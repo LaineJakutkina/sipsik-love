@@ -233,28 +233,38 @@ export const ITEM_ART: Partial<Record<ItemId, () => ArtNode>> = {
     ),
   mouse: () => MOUSE,
   truck: () => TRUCK,
+  // id «skate» kept for the server: the cardboard box the cat peeks out of (drawn in front)
   skate: () =>
-    group(
-      [
-        path("M78 204h144q10 0 10 6t-10 6H78q-10 0-10-6t10-6z", { fill: "#f8a878" }),
-        circle(100, 216, 5, { fill: WHITE }),
-        circle(200, 216, 5, { fill: WHITE }),
-      ],
-      { style: outlined() },
-    ),
+    group([
+      path("M70 168l-18-26 70 6 6 26z", { fill: "#b9864f", stroke: "#7a5230", width: 2.5, join: "round" }),
+      path("M230 168l18-26-70 6-6 26z", { fill: "#b9864f", stroke: "#7a5230", width: 2.5, join: "round" }),
+      rect(66, 166, 168, 48, { fill: "#d2a06a", stroke: "#7a5230", width: 2.5, r: 3 }),
+      rect(138, 166, 24, 48, { fill: "#e8c99a", alpha: 0.8 }),
+      path("M86 186l10 -8 10 8M96 178v18", { stroke: "#7a5230", width: 2.5, cap: "round", join: "round" }),
+      path("M200 182c-4-3-6-5-6-7.5a3 3 0 0 1 6-1a3 3 0 0 1 6 1c0 2.5-2 4.5-6 7.5z", {
+        fill: "#e5533d",
+      }),
+    ]),
+  // id «bike» kept for the server: an inflatable pool flamingo behind the cat
   bike: () =>
     group(
       [
-        circle(48, 172, 36, { stroke: "#2a2230", width: 5 }),
-        circle(252, 172, 36, { stroke: "#2a2230", width: 5 }),
-        circle(48, 172, 4, { fill: "#9b4a2a" }),
-        circle(252, 172, 4, { fill: "#9b4a2a" }),
-        path("M48 172L120 120L230 120L252 172M120 120L150 176L230 120M150 176L48 172", {
-          stroke: "#9b4a2a",
+        ellipse(150, 196, 128, 22, { fill: "#f7a1c4" }),
+        ellipse(150, 192, 92, 12, { fill: "#e47fa9" }),
+        path("M244 188q22-40 6-78q-10-24 4-36q16-12 30 2q8 10 0 20", {
+          fill: null,
+          stroke: "#f7a1c4",
+          width: 18,
+          cap: "round",
+          join: "round",
         }),
-        path("M230 120L236 92L258 86M236 92L218 88", { stroke: "#5a5866" }),
+        circle(270, 72, 14, { fill: "#f7a1c4" }),
+        circle(274, 68, 3, { fill: "#2a2230" }),
+        path("M282 74q14 2 14 12q-8-2-14-4z", { fill: "#2a2230" }),
+        path("M280 72q10 0 12 6l-10 0z", { fill: WHITE }),
+        path("M70 186q80 14 160 0", { stroke: WHITE, width: 3, alpha: 0.55, cap: "round" }),
       ],
-      { style: { stroke: "#6b2f1e", width: 3.5, cap: "round", join: "round" } },
+      { style: { stroke: "#c9628f", width: 2.5 } },
     ),
 };
 
@@ -275,6 +285,25 @@ export const GNOME_HAT = group([
 ]);
 
 export const CLOTHES: Partial<Record<ItemId, () => ArtNode[]>> = {
+  // id «puffer» kept for the server: an ugly Christmas sweater
+  puffer: () => [
+    rect(40, 126, 220, 96, { fill: "#c0392b" }),
+    rect(40, 150, 220, 16, { fill: WHITE }),
+    path(
+      "M40 166l10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12 10-12 10 12",
+      { fill: "#2f7d5b" },
+    ),
+    rect(40, 196, 220, 8, { fill: "#2f7d5b" }),
+    ...[78, 120, 180, 222].map((x) =>
+      path(`M${x} 180v14M${x - 7} 187h14M${x - 5} 182l10 10M${x + 5} 182l-10 10`, {
+        stroke: WHITE,
+        width: 2,
+        cap: "round",
+      }),
+    ),
+    circle(150, 186, 6, { fill: "#f2c94c" }),
+    path("M112 128q38 16 76 0", { stroke: "#2f7d5b", width: 7, cap: "round" }),
+  ],
   stripes: () => [
     rect(40, 132, 220, 90, { fill: WHITE }),
     ...[140, 154, 168, 182, 196, 210].map((y) => rect(40, y, 220, 7, { fill: "#2b4a8a" })),
@@ -329,21 +358,6 @@ export const CLOTHES: Partial<Record<ItemId, () => ArtNode[]>> = {
   ],
 };
 
-/** The puffer jacket puffs out past the cat, so it is not clipped */
-export const PUFFER = group(
-  [
-    path("M52 140Q50 214 150 214Q250 214 248 140Q246 124 230 128L70 128Q54 124 52 140Z", {
-      fill: "#e5533d",
-    }),
-    path("M54 160Q150 172 246 160M56 182Q150 196 244 182"),
-    path("M150 130V212", { stroke: "#7a2a1e" }),
-    path("M102 124Q150 140 198 124Q200 112 186 112Q150 122 114 112Q100 112 102 124Z", {
-      fill: "#f06a52",
-    }),
-  ],
-  { style: { stroke: "#a33a2a", width: 2.5 }, transform: translate(0, 7) },
-);
-
 /** Where the paw holds an item in the right paw */
 export const HOLD: Partial<Record<ItemId, [number, number]>> = {
   seeds: [214, 182],
@@ -371,14 +385,14 @@ export const ITEM_VIEWBOX: Record<ItemId, string> = {
   tablet: "190 118 58 74",
   mouse: "20 178 64 32",
   truck: "0 40 300 166",
-  skate: "64 198 172 26",
-  bike: "6 80 290 132",
+  skate: "48 138 204 80",
+  bike: "16 54 284 168",
   stripes: "50 110 200 110",
   tracksuit: "50 110 200 110",
   hawaii: "50 110 200 110",
   suit: "50 110 200 110",
-  puffer: "46 106 208 112",
+  puffer: "50 110 200 110",
   kitten: "20 160 80 60",
 };
 
-export const isClothes = (id: ItemId) => id === "puffer" || id in CLOTHES;
+export const isClothes = (id: ItemId) => id in CLOTHES;

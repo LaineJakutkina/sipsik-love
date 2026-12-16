@@ -5,7 +5,7 @@ import { ellipse, group, path, translate, type GroupShape } from "../art/shapes"
 import { catBodyArt, feetArt, pawPaint } from "./body";
 import { faceArt, lidsArt, noseArt, sleepFaceArt, whiskersArt } from "./face";
 import { FUR, GROUND, silhouetteOf } from "./geometry";
-import { CLOTHES, GNOME_HAT, HOLD, ITEM_ART, ITEM_VIEWBOX, PUFFER } from "./items";
+import { CLOTHES, GNOME_HAT, HOLD, ITEM_ART, ITEM_VIEWBOX } from "./items";
 import { PALETTES } from "./palettes";
 
 /** Labels of nodes the scene animates */
@@ -40,7 +40,6 @@ const aroundGround = () => ({
 });
 
 function clothesArt(id: ItemId, clipShape: string) {
-  if (id === "puffer") return PUFFER;
   const parts = CLOTHES[id];
   return parts ? group(parts(), { clip: clipShape }) : null;
 }
@@ -86,15 +85,13 @@ export function composeCharacter({
     group(
       [
         ellipse(150, 209, 96, 6, { fill: "#1f1d38", alpha: 0.1 }),
-        ride === "skate" && ITEM_ART.skate?.(),
         group(
           [
             group(
               [
                 catBodyArt(p, coatId),
-                body && body !== "puffer" && clothesArt(body, shape),
+                body && clothesArt(body, shape),
                 feetArt(p),
-                body === "puffer" && PUFFER,
                 festive ? GNOME_HAT : head && ITEM_ART[head]?.(),
                 sleeping ? sleepFaceArt(p) : faceArt(mood, p),
                 noseArt(p),
@@ -112,6 +109,7 @@ export function composeCharacter({
           ],
           { label: PART.breath, transform: aroundGround() },
         ),
+        ride === "skate" && ITEM_ART.skate?.(),
       ],
       { transform: { ...aroundGround(), scaleX: CAT_SCALE, scaleY: CAT_SCALE } },
     ),
@@ -145,7 +143,7 @@ export function faceThumb(mood: MoodId, coat: CoatId | string | undefined): ArtF
 export function itemThumb(id: ItemId, coat: CoatId | string | undefined): ArtFrame {
   const viewBox = ITEM_VIEWBOX[id];
   if (id === "kitten") return { art: group([kittenArt(coatOrDefault(coat))]), viewBox };
-  if (id === "puffer" || CLOTHES[id]) {
+  if (CLOTHES[id]) {
     return {
       art: group([path(FUR, { fill: "#e9e6f0" }), clothesArt(id, FUR)]),
       viewBox,
