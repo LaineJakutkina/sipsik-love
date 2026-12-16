@@ -74,7 +74,7 @@ onBeforeUnmount(() => ui.finish());
 
 <template>
   <div>
-    <h1>{{ t("games.title") }}</h1>
+    <h1 class="sr-only">{{ t("games.title") }}</h1>
     <div class="relative">
       <PetStage
       ref="stage"
@@ -91,7 +91,7 @@ onBeforeUnmount(() => ui.finish());
       />
       <span
         v-if="pet.growth"
-        class="bg-primary text-primary-foreground pointer-events-none absolute top-2.5 left-2.5 rounded-full px-2.5 py-1 text-xs font-extrabold"
+        class="bg-primary text-primary-foreground pointer-events-none absolute bottom-2.5 left-2.5 rounded-full px-2.5 py-1 text-xs font-extrabold"
       >
         ⭐ {{ t("games.growth.levelShort", { n: pet.level }) }}
       </span>

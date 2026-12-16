@@ -17,7 +17,7 @@ const ICON: Record<PetNeed, string> = { food: "🐟", fun: "🧶", energy: "🌙
       :key="need"
       :variant="ui.mode === MODE_FOR[need] ? 'default' : 'outline'"
       size="none"
-      class="flex-col gap-0.5 rounded-2xl px-1 py-2 text-[11px] leading-tight"
+      class="min-w-0 flex-col gap-1 rounded-2xl px-0.5 py-2 text-[10px] leading-tight tracking-tight"
       :disabled="!wantsCare(levels[need]) && ui.mode !== MODE_FOR[need]"
       :aria-pressed="ui.mode === MODE_FOR[need]"
       @click="ui.start(need)"
