@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CharacterThumb from "@/game/vue/CharacterThumb.vue";
 import { computed } from "vue";
 import { isWithinLastWeek } from "@/domain/dates";
 import { t } from "@/domain/i18n";
@@ -35,6 +36,10 @@ const split = computed(() => {
   <template v-else-if="!session.app.partner">
     <InviteCard />
     <EmptyState>
+      <template #art>
+        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      
       {{ t("us.thanksSection.waitPartner", { other: session.other.nom }) }}
     </EmptyState>
   </template>
@@ -48,6 +53,10 @@ const split = computed(() => {
     <WeekSplit :stats="split" />
     <ThanksFeed v-if="list.length" />
     <EmptyState v-else>
+      <template #art>
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      
       {{ t("us.thanksSection.empty") }}
     </EmptyState>
   </template>

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CharacterThumb from "@/game/vue/CharacterThumb.vue";
 import { computed } from "vue";
 import { formatNumber, t } from "@/domain/i18n";
 import {
@@ -48,7 +49,11 @@ const anyBought = computed(() => shop.value.some((x) => x.done));
         </template>
       </ListRow>
     </AnimatedList>
-    <EmptyState v-else>{{ t("home.shop.empty") }}</EmptyState>
+    <EmptyState v-else>
+      <template #art>
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      {{ t("home.shop.empty") }}</EmptyState>
     <Button
       v-if="anyBought"
       variant="link"

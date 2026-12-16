@@ -4,7 +4,7 @@ import { PLAN_SECTIONS } from "@/stores/plans";
 import { installNavMotion } from "./navMotion";
 import RouteView from "./RouteView.vue";
 
-export const TABS = ["us", "plans", "home", "games", "shop"] as const;
+export const TABS = ["us", "plans", "home", "games"] as const;
 export type TabId = (typeof TABS)[number];
 
 declare module "vue-router" {
@@ -88,7 +88,8 @@ const routes: RouteRecordRaw[] = [
   {
     path: "/shop",
     name: "shop",
-    meta: { tab: "shop" },
+    /** Sipsik's looks live under «Игры» now: no own nav item */
+    meta: { tab: "games" },
     components: {
       band: lazy(() => import("@/features/coats/ShopBand.vue")),
       default: lazy(() => import("@/features/coats/ShopPage.vue")),
@@ -102,7 +103,7 @@ const routes: RouteRecordRaw[] = [
 /** Even older links used `#cal`; the hash router expects `#/cal` */
 function migrateLegacyHash() {
   const h = location.hash.slice(1);
-  const known: readonly string[] = [...TABS, ...PLAN_SECTIONS];
+  const known: readonly string[] = [...TABS, "shop", ...PLAN_SECTIONS];
   if (known.includes(h)) history.replaceState(null, "", `#/${h}`);
 }
 

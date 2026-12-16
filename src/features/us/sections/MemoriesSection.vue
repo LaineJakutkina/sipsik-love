@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CharacterThumb from "@/game/vue/CharacterThumb.vue";
 import { computed } from "vue";
 import { sameMonthDay, today } from "@/domain/dates";
 import { t, tn } from "@/domain/i18n";
@@ -56,6 +57,10 @@ const feed = computed(() => {
     <MemoryCard v-for="m in feed" :key="m.id" :memory="m" />
   </AnimatedList>
   <EmptyState v-else-if="!onThis.length">
+      <template #art>
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      
     {{ t("us.memories.empty") }}
   </EmptyState>
 </template>

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import CharacterThumb from "@/game/vue/CharacterThumb.vue";
 import { LockIcon } from "@lucide/vue";
 import { computed, onBeforeUnmount, ref } from "vue";
 import { t, tg } from "@/domain/i18n";
@@ -58,6 +59,10 @@ onBeforeUnmount(() => wishUi.closeForm());
   <template v-if="!mine && !session.app.partner">
     <InviteCard />
     <EmptyState>
+      <template #art>
+        <CharacterThumb kind="face" mood="neutral" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      
       {{ t("wishlist.page.noPartner", { other: session.other.nom }) }}
     </EmptyState>
   </template>
@@ -90,6 +95,10 @@ onBeforeUnmount(() => wishUi.closeForm());
         @remove="remove(w.id)"
       />
     </AnimatedList>
-    <EmptyState v-else>{{ empty }}</EmptyState>
+    <EmptyState v-else>
+      <template #art>
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+      </template>
+      {{ empty }}</EmptyState>
   </template>
 </template>

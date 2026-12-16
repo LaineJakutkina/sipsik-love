@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { CalendarIcon, CatIcon, Gamepad2Icon, HouseIcon, StoreIcon } from "@lucide/vue";
+import { CalendarIcon, CatIcon, Gamepad2Icon, HouseIcon } from "@lucide/vue";
 import { computed, type Component } from "vue";
 import { RouterLink, useRoute } from "vue-router";
 import { t } from "@/domain/i18n";
@@ -12,20 +12,18 @@ const NAV: { id: TabId; icon: Component }[] = [
   { id: "plans", icon: CalendarIcon },
   { id: "home", icon: HouseIcon },
   { id: "games", icon: Gamepad2Icon },
-  { id: "shop", icon: StoreIcon },
 ];
 
 /**
  * The peach pill is a layer of dark icons clipped to a 40px window centred on the
- * active column (a column is 20%). Only the window moves, so an icon is dark exactly
+ * active column (a column is 25%). Only the window moves, so an icon is dark exactly
  * where the pill covers it — no colour change racing the slide.
  */
 const PILL_AT: Record<TabId, string> = {
-  us: "[clip-path:inset(0_calc(90%_-_20px)_0_calc(10%_-_20px)_round_9999px)]",
-  plans: "[clip-path:inset(0_calc(70%_-_20px)_0_calc(30%_-_20px)_round_9999px)]",
-  home: "[clip-path:inset(0_calc(50%_-_20px)_0_calc(50%_-_20px)_round_9999px)]",
-  games: "[clip-path:inset(0_calc(30%_-_20px)_0_calc(70%_-_20px)_round_9999px)]",
-  shop: "[clip-path:inset(0_calc(10%_-_20px)_0_calc(90%_-_20px)_round_9999px)]",
+  us: "[clip-path:inset(0_calc(87.5%_-_20px)_0_calc(12.5%_-_20px)_round_9999px)]",
+  plans: "[clip-path:inset(0_calc(62.5%_-_20px)_0_calc(37.5%_-_20px)_round_9999px)]",
+  home: "[clip-path:inset(0_calc(37.5%_-_20px)_0_calc(62.5%_-_20px)_round_9999px)]",
+  games: "[clip-path:inset(0_calc(12.5%_-_20px)_0_calc(87.5%_-_20px)_round_9999px)]",
 };
 
 const route = useRoute();
@@ -45,7 +43,7 @@ const target = (id: TabId) => ({ name: id === "plans" ? plans.last : id });
     :aria-label="t('app.nav.label')"
     class="bottom-nav bg-primary/92 ring-primary-foreground/10 shadow-navy/30 fixed inset-x-3 z-20 mx-auto max-w-[496px] rounded-[28px] p-1.5 shadow-xl ring-1 backdrop-blur-md"
   >
-    <div class="relative grid grid-cols-5">
+    <div class="relative grid grid-cols-4">
       <RouterLink
         v-for="n in NAV"
         :key="n.id"
@@ -75,7 +73,7 @@ const target = (id: TabId) => ({ name: id === "plans" ? plans.last : id });
       <div
         :class="
           cn(
-            'bg-secondary text-secondary-foreground ease-out-soft pointer-events-none absolute inset-x-0 top-0.5 grid h-8 transform-gpu grid-cols-5 transition-[clip-path,opacity] duration-300',
+            'bg-secondary text-secondary-foreground ease-out-soft pointer-events-none absolute inset-x-0 top-0.5 grid h-8 transform-gpu grid-cols-4 transition-[clip-path,opacity] duration-300',
             active ? PILL_AT[active] : `${PILL_AT.us} opacity-0`,
           )
         "
