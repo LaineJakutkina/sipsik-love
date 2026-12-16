@@ -2,7 +2,9 @@
 import { SlidersHorizontalIcon } from "@lucide/vue";
 import { computed, useTemplateRef } from "vue";
 import { formatNumber, t, tn } from "@/domain/i18n";
+import { today } from "@/domain/dates";
 import { itemProgress } from "@/domain/items";
+import { newYearCountdown } from "@/domain/season";
 import CatStage from "@/game/vue/CatStage.vue";
 import { telegram } from "@/services/telegram";
 import { SegmentedPills, type PillOption } from "@/shared/components";
@@ -41,6 +43,7 @@ const look = computed(() => ({
   clicks: couple.value.clicks,
 }));
 const progress = computed(() => itemProgress(couple.value.clicks));
+const countdownOn = !!newYearCountdown(today());
 const segment = computed({
   get: () => ui.segment,
   set: (v: UsSegment | "") => v && ui.show(v),
@@ -93,15 +96,16 @@ function pet() {
     </b>
     <span class="text-[13px]">{{ tn("common.units.taps", couple.clicks) }}</span>
   </div>
+  <!-- One line under the cat: waiting for the partner, else the New Year countdown, else the next item -->
   <div v-if="progress.next" class="flex w-full max-w-[260px] flex-col gap-1.5 self-center">
     <Progress :model-value="progress.percent" class="bg-navy-2 h-1.5 border-0" />
-    <p class="text-center text-xs font-semibold opacity-80">
-      {{ t("us.band.nextItem", { n: formatNumber(progress.left), name: progress.next.name }) }}
-    </p>
   </div>
   <p v-if="streak?.note" class="self-center text-center text-[13px] font-bold opacity-95">
     {{ streak.note }}
   </p>
-  <NewYearCountdown />
+  <NewYearCountdown v-else-if="countdownOn" />
+  <p v-else-if="progress.next" class="self-center text-center text-xs font-semibold opacity-80">
+    {{ t("us.band.nextItem", { n: formatNumber(progress.left), name: progress.next.name }) }}
+  </p>
   <SegmentedPills v-model="segment" :options="segments" track :label="t('us.band.segmentsLabel')" />
 </template>

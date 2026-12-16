@@ -1184,6 +1184,31 @@
       "add": "+ Add a memory · {n} of {limit}",
       "onThisDay": "On this day",
       "empty": "Your moments will live here: a photo and a few words about the day. In a year, Sipsik will show them to you again."
+    },
+    "tiles": {
+      "mood": "Mood",
+      "moodPick": "How are you?",
+      "tasks": "Tasks",
+      "tasksDone": "{done} of {total}",
+      "question": "Question",
+      "questionWaits": "Waiting for your answer",
+      "questionMine": "You answered",
+      "questionBoth": "Answers are open",
+      "note": "Note",
+      "noteSolo": "Note to self",
+      "noteWrite": "A surprise at a random moment",
+      "noteOnTheWay": "{n} on the way | {n} on the way",
+      "thanks": "Thanks",
+      "thanksSay": "Say thanks for today",
+      "thanksSaid": "Said today",
+      "care": "Support",
+      "careAsk": "Ask or say it gently",
+      "careSent": "Signal sent",
+      "soon": "Don’t forget",
+      "items": "Cat’s items",
+      "itemsLeft": "{n} to the next one",
+      "stats": "Together",
+      "statsSolo": "With the cat"
     }
   },
   "server": {

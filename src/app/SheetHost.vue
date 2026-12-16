@@ -32,6 +32,7 @@ const SHEETS: Record<ContentKind, ReturnType<typeof lazy>> = {
   petAchievements: lazy(() => import("@/features/games/AchievementsSheet.vue")),
   petRoom: lazy(() => import("@/features/games/RoomSheet.vue")),
   recap: lazy(() => import("@/features/recap/RecapSheet.vue")),
+  usTile: lazy(() => import("@/features/us/TileSheet.vue")),
 };
 
 /**
