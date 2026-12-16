@@ -1490,5 +1490,70 @@
         }
       }
     }
+  },
+  "recap": {
+    "card": {
+      "titlePair": "Our {year} in Sipsik Love",
+      "titleSolo": "My {year} in Sipsik Love",
+      "text": "Your year in numbers: cuddles, thank-yous and warm moments ✨",
+      "open": "Look"
+    },
+    "introPair": "Let’s look back at what it was like for the two of you ✨",
+    "introSolo": "Let’s look back at what it was like ✨",
+    "stats": {
+      "taps": {
+        "value": "{n} cuddle | {n} cuddles",
+        "about": "That’s how often {pet} purred from petting"
+      },
+      "days": {
+        "value": "{n} day | {n} days",
+        "about": "with the cat in Sipsik Love"
+      },
+      "together": {
+        "value": "{n} day | {n} days",
+        "about": "you both dropped by on the same day 💞"
+      },
+      "tasks": {
+        "value": "{n} task | {n} tasks",
+        "about": "of the day done"
+      },
+      "answers": {
+        "value": "{n} answer | {n} answers",
+        "about": "to questions of the day"
+      },
+      "thanks": {
+        "value": "{n} thank-you | {n} thank-yous",
+        "about": "in the gratitude journal"
+      },
+      "memories": {
+        "value": "{n} memory | {n} memories",
+        "about": "saved to remember"
+      },
+      "notes": {
+        "value": "{n} note | {n} notes",
+        "about": "sent as a surprise in Telegram"
+      },
+      "wishes": {
+        "value": "{n} wish | {n} wishes",
+        "about": "came true from the wishlist"
+      },
+      "chores": {
+        "value": "{n} chore | {n} chores",
+        "about": "done around the house"
+      },
+      "care": {
+        "value": "{n} time | {n} times",
+        "about": "{pet} got care in the tamagotchi"
+      }
+    },
+    "moodAbout": "The mood picked most often",
+    "outroTitle": "Thank you for this year",
+    "outroPair": "{pet} is already waiting for you next year — with new games, items and warm moments.",
+    "outroSolo": "{pet} is already waiting for you next year — with new games, items and warm moments.",
+    "share": "Share the recap",
+    "sharePair": "Our {year} in Sipsik Love: {list} 💜",
+    "shareSolo": "My {year} in Sipsik Love: {list} 💜",
+    "next": "Next",
+    "retry": "Try again"
   }
 }

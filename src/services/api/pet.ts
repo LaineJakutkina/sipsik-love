@@ -1,11 +1,9 @@
-import { t } from "@/domain/i18n";
 import { ymd } from "@/domain/dates";
 import { afterCare, canCare, levelsAt, type PetSnapshot } from "@/domain/petCare";
 import { EMPTY_STATS, grow, type GrowthDays } from "@/domain/petGrowth";
 import { config } from "@/shared/config";
 import { storage } from "../storage";
-import { telegram } from "../telegram";
-import { ApiError } from "./client";
+import { postSigned } from "./client";
 import type { PetRequest } from "./contract";
 
 const DEMO_KEY = "sipsik-demo-pet2";
@@ -51,21 +49,8 @@ const fresh = (now: number): PetSnapshot => ({
   growth: { xp: 40, stats: { ...EMPTY_STATS }, achievements: [], room: [] },
 });
 
-/** Call the tamagotchi function. Signed with Telegram init data like the main API. */
+/** Call the tamagotchi function */
 export async function petCall(req: PetRequest): Promise<PetSnapshot> {
   if (config.demo) return demoPet(req);
-  const res = await fetch(config.petUrl, {
-    method: "POST",
-    headers: { "content-type": "application/json", "x-init-data": telegram.initData },
-    body: JSON.stringify(req),
-  });
-  let data: (PetSnapshot & { error?: string }) | null = null;
-  try {
-    data = await res.json();
-  } catch {
-    // handled below
-  }
-  if (!data) throw new ApiError(t("services.api.noResponse"));
-  if (!res.ok || data.error) throw new ApiError(data.error || t("services.api.serverError"));
-  return data;
+  return postSigned<PetSnapshot>(config.petUrl, req);
 }

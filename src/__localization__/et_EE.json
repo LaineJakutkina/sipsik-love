@@ -1490,5 +1490,70 @@
         }
       }
     }
+  },
+  "recap": {
+    "card": {
+      "titlePair": "Meie {year} Sipsik Love’is",
+      "titleSolo": "Minu {year} Sipsik Love’is",
+      "text": "Aasta kokkuvõte: kui palju oli paisid, tänusid ja soojasid hetki ✨",
+      "open": "Vaata"
+    },
+    "introPair": "Meenutame, milline see teile kahele oli ✨",
+    "introSolo": "Meenutame, milline see oli ✨",
+    "stats": {
+      "taps": {
+        "value": "{n} pai | {n} paid",
+        "about": "Nii mitu korda {pet} nurrus hellitusest"
+      },
+      "days": {
+        "value": "{n} päev | {n} päeva",
+        "about": "kiisuga Sipsik Love’is"
+      },
+      "together": {
+        "value": "{n} päev | {n} päeva",
+        "about": "astusite mõlemad samal päeval läbi 💞"
+      },
+      "tasks": {
+        "value": "{n} ülesanne | {n} ülesannet",
+        "about": "päeva ülesandeid tehtud"
+      },
+      "answers": {
+        "value": "{n} vastus | {n} vastust",
+        "about": "päeva küsimustele"
+      },
+      "thanks": {
+        "value": "{n} aitäh | {n} aitäh",
+        "about": "tänupäevikus"
+      },
+      "memories": {
+        "value": "{n} mälestus | {n} mälestust",
+        "about": "talletatud"
+      },
+      "notes": {
+        "value": "{n} kiri | {n} kirja",
+        "about": "üllatusena Telegramis"
+      },
+      "wishes": {
+        "value": "{n} soov | {n} soovi",
+        "about": "täitus soovinimekirjast"
+      },
+      "chores": {
+        "value": "{n} kodutöö | {n} kodutööd",
+        "about": "tehtud"
+      },
+      "care": {
+        "value": "{n} kord | {n} korda",
+        "about": "{pet} sai tamagotšis hoolt"
+      }
+    },
+    "moodAbout": "Kõige sagedamini valitud tuju",
+    "outroTitle": "Aitäh selle aasta eest",
+    "outroPair": "{pet} ootab teid juba järgmisel aastal — uute mängude, asjade ja soojade hetkedega.",
+    "outroSolo": "{pet} ootab sind juba järgmisel aastal — uute mängude, asjade ja soojade hetkedega.",
+    "share": "Jaga kokkuvõtet",
+    "sharePair": "Meie {year} Sipsik Love’is: {list} 💜",
+    "shareSolo": "Minu {year} Sipsik Love’is: {list} 💜",
+    "next": "Edasi",
+    "retry": "Proovi uuesti"
   }
 }

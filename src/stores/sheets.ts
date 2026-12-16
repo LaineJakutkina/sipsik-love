@@ -12,6 +12,7 @@ export interface SheetProps {
   coat: { id: string };
   petAchievements: undefined;
   petRoom: undefined;
+  recap: undefined;
   photo: { url: string };
 }
 export type SheetKind = keyof SheetProps;

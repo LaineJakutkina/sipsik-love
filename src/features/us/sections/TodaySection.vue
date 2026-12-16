@@ -4,6 +4,7 @@ import DailyTasks from "../components/DailyTasks.vue";
 import GenderCard from "../components/GenderCard.vue";
 import CareCards from "../components/CareCards.vue";
 import InviteCard from "@/features/settings/InviteCard.vue";
+import RecapCard from "@/features/recap/RecapCard.vue";
 import ItemsCard from "../components/ItemsCard.vue";
 import MissedCard from "../components/MissedCard.vue";
 import MoodPicker from "../components/MoodPicker.vue";
@@ -19,6 +20,7 @@ import UsStats from "../components/UsStats.vue";
 
 <template>
   <MissedCard />
+  <RecapCard />
   <InviteCard />
   <GenderCard />
   <TipsCard />

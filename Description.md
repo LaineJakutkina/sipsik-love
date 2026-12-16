@@ -231,6 +231,18 @@ Function). Сервер, бот и база данных в этот репоз�
 `config.petUrl`, данные — таблица `pet_care` (шкалы, `xp`, `stats`, `achievements`, `room`). Пока вкладка открыта, `usePetSync` обновляет питомца раз в минуту.
 В демо питомец живёт в localStorage.
 
+### 3.8.2. Итоги года (`features/recap`)
+
+С 15 декабря по 14 января на вкладке «Мы» сверху карточка «Наш {год} в Сипсик Love» (`RecapCard`). Она открывает
+шторку-историю (`RecapSheet`): вступление, по карточке на каждое ненулевое число года (поглаживания, дни,
+дни вдвоём, задания, ответы, «спасибо», воспоминания, записки, сбывшиеся желания, дела, забота в тамагочи),
+настроение года и финал с кнопкой «Поделиться итогами» (`t.me/share` с текстом и ссылкой на бота). Правила и
+карточки — `domain/recap.ts` (в январе показываются итоги прошлого года), числа — функция `recap` на сервере
+(функция базы `couple_recap`), запрос — `recapCall` (`services/api/recap.ts`).
+
+Маленькие функции (`lang`, `pet`, `recap`) вызываются через общий `postSigned` из `services/api/client.ts`.
+Код сервера — в приватном репозитории `sipsik-love-server`, пуш в `main` сам выкладывает функции.
+
 ### 3.9. Связь с Telegram
 
 Вибро-отклик (haptics), цвета шапки Telegram под бренд, открытие ссылок, «Поделиться» приглашением, оплата Stars,
@@ -737,6 +749,7 @@ pnpm preview      # посмотреть собранную версию
 VITE_API_URL=https://…/functions/v1/api
 VITE_LANG_URL=https://…/functions/v1/lang
 VITE_PET_URL=https://…/functions/v1/pet
+VITE_RECAP_URL=https://…/functions/v1/recap
 VITE_BOT_USERNAME=MyTestBot
 ```
 

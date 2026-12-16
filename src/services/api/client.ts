@@ -42,13 +42,29 @@ export async function call<A extends Action>(
 export const errorMessage = (e: unknown) =>
   e instanceof Error ? e.message : t("services.api.unknown");
 
+/**
+ * POST to one of the small Supabase functions (lang, pet, recap), signed with Telegram init
+ * data like the main API. Errors carry the server message.
+ */
+export async function postSigned<T>(url: string, body: object): Promise<T> {
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-init-data": telegram.initData },
+    body: JSON.stringify(body),
+  });
+  let data: (T & { error?: string }) | null = null;
+  try {
+    data = await res.json();
+  } catch {
+    // handled below
+  }
+  if (!data) throw new ApiError(t("services.api.noResponse"));
+  if (!res.ok || data.error) throw new ApiError(data.error || t("services.api.serverError"));
+  return data;
+}
+
 /** Tell the server which language the bot should write Telegram messages in */
 export async function setMessageLanguage(to: MessageLanguage): Promise<void> {
   if (config.demo) return;
-  const res = await fetch(config.langUrl, {
-    method: "POST",
-    headers: { "content-type": "application/json", "x-init-data": telegram.initData },
-    body: JSON.stringify({ to }),
-  });
-  if (!res.ok) throw new ApiError(t("services.api.serverError"));
+  await postSigned<{ ok: boolean }>(config.langUrl, { to });
 }
