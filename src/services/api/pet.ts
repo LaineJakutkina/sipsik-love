@@ -1,6 +1,6 @@
 import { ymd } from "@/domain/dates";
 import { afterCare, canCare, levelsAt, type PetSnapshot } from "@/domain/petCare";
-import { EMPTY_STATS, grow, type GrowthDays } from "@/domain/petGrowth";
+import { EMPTY_STATS, grow, STARTER_ROOM, type GrowthDays } from "@/domain/petGrowth";
 import { config } from "@/shared/config";
 import { storage } from "../storage";
 import { postSigned } from "./client";
@@ -46,7 +46,7 @@ const fresh = (now: number): PetSnapshot => ({
   needs: { food: 60, fun: 45, energy: 70, clean: 30 },
   at: new Date(now).toISOString(),
   last: null,
-  growth: { xp: 40, stats: { ...EMPTY_STATS }, achievements: [], room: [] },
+  growth: { xp: 40, stats: { ...EMPTY_STATS }, achievements: [], room: [...STARTER_ROOM] },
 });
 
 /** Call the tamagotchi function */

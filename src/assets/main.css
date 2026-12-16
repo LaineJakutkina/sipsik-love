@@ -17,6 +17,8 @@
   --paper: #ffffff;
   --mist: #f2f1f7;
   --grey: #8b89a1;
+  /* Readable grey for small secondary text on white (WCAG AA) */
+  --grey-ink: #646279;
   --peach: #f8a878;
   --peach-soft: #fde5d4;
   --peach-ink: #7a3a12;
@@ -35,7 +37,7 @@
   --secondary: var(--peach);
   --secondary-foreground: var(--navy);
   --muted: var(--mist);
-  --muted-foreground: var(--grey);
+  --muted-foreground: var(--grey-ink);
   --accent: var(--peach-soft);
   --accent-foreground: var(--navy);
   --destructive: var(--peach-ink);

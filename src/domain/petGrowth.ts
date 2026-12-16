@@ -102,7 +102,7 @@ export const ACHIEVEMENT_EMOJI: Record<Achievement, string> = {
 
 export type Unlock = { level: number } | { achievement: Achievement };
 export const FURNITURE_UNLOCK: Record<Furniture, Unlock> = {
-  rug: { level: 2 },
+  rug: { level: 1 },
   cushion: { level: 3 },
   scratcher: { level: 4 },
   picture: { achievement: "streak7" },
@@ -242,6 +242,24 @@ export interface NextUnlock {
 }
 
 /** What the next level with anything new opens */
+/** Furniture every new room starts with */
+export const STARTER_ROOM: readonly Furniture[] = ["rug"];
+
+/** The achievement closest to done, to cheer on */
+export function closestAchievement(g: PetGrowth): Achievement | null {
+  let best: Achievement | null = null;
+  let bestK = -1;
+  for (const a of ACHIEVEMENTS) {
+    if (g.achievements.includes(a)) continue;
+    const k = achievementValue(a, g.stats, g.xp) / ACHIEVEMENT_GOAL[a].target;
+    if (k > bestK) {
+      bestK = k;
+      best = a;
+    }
+  }
+  return best;
+}
+
 export function nextUnlock(level: number): NextUnlock | null {
   const levels = [
     ...Object.values(FOOD_LEVEL),
