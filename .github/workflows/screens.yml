@@ -26,11 +26,12 @@ jobs:
         env:
           VITE_DEMO: "1"
       - run: sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-color-emoji
-      - run: npx -y playwright@1.49.1 install --with-deps chromium
+      - run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.49.1
+          npx playwright install --with-deps chromium
       - run: |
           (cd dist && python3 -m http.server 8080 >/dev/null 2>&1 &)
           sleep 2
-          npm i --no-save --prefix /tmp/pw playwright@1.49.1
           NODE_PATH=/tmp/pw/node_modules node scripts/screens.mjs
       - name: Publish
         run: |
