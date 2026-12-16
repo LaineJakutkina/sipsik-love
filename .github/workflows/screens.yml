@@ -32,10 +32,10 @@ jobs:
       - run: |
           (cd dist && python3 -m http.server 8080 >/dev/null 2>&1 &)
           sleep 2
-          NODE_PATH=/tmp/pw/node_modules node scripts/screens.mjs
+          cp scripts/screens.mjs /tmp/pw/ && cd /tmp/pw && node screens.mjs
       - name: Publish
         run: |
-          cd shots
+          cd /tmp/pw/shots
           git init -q -b screens-out
           git config user.name "screens-bot"
           git config user.email "screens-bot@users.noreply.github.com"
