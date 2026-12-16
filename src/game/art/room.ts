@@ -9,14 +9,14 @@ import { circle, ellipse, group, path, rect, type ArtNode, type GroupShape } fro
 const PIECES: Record<Furniture, () => ArtNode> = {
   rug: () =>
     group([
-      ellipse(150, 207, 128, 13, { fill: ROOM.rug }),
-      ellipse(150, 207, 104, 9, { stroke: ROOM.rugStripe, width: 2.5, fill: null }),
-      ellipse(150, 207, 78, 6, { stroke: ROOM.rugStripe, width: 2, fill: null, alpha: 0.7 }),
+      ellipse(150, 206, 104, 11, { fill: ROOM.rug }),
+      ellipse(150, 206, 84, 8, { stroke: ROOM.rugStripe, width: 2.5, fill: null }),
+      ellipse(150, 206, 62, 5, { stroke: ROOM.rugStripe, width: 2, fill: null, alpha: 0.7 }),
     ]),
   cushion: () =>
     group([
-      ellipse(150, 203, 100, 15, { fill: ROOM.cushion, stroke: ROOM.cushionEdge, width: 2.5 }),
-      path("M70 200q80 -14 160 0", { stroke: ROOM.cushionEdge, width: 1.5, fill: null, alpha: 0.6 }),
+      ellipse(150, 203, 72, 12, { fill: ROOM.cushion, stroke: ROOM.cushionEdge, width: 2.5 }),
+      path("M92 200q58 -11 116 0", { stroke: ROOM.cushionEdge, width: 1.5, fill: null, alpha: 0.6 }),
     ]),
   scratcher: () =>
     group([
@@ -59,10 +59,10 @@ const PIECES: Record<Furniture, () => ArtNode> = {
   },
   lamp: () =>
     group([
-      circle(250, 46, 26, { fill: ROOM.light, alpha: 0.45 }),
-      path("M250 0v26", { stroke: ROOM.cord, width: 1.6, fill: null }),
-      path("M238 40l6-14h12l6 14z", { fill: ROOM.shade, stroke: ROOM.cord, width: 1.2 }),
-      circle(250, 42, 3.5, { fill: ROOM.light }),
+      circle(124, 46, 24, { fill: ROOM.light, alpha: 0.45 }),
+      path("M124 0v26", { stroke: ROOM.cord, width: 1.6, fill: null }),
+      path("M112 40l6-14h12l6 14z", { fill: ROOM.shade, stroke: ROOM.cord, width: 1.2 }),
+      circle(124, 42, 3.5, { fill: ROOM.light }),
     ]),
   fishbowl: () =>
     group([
@@ -85,6 +85,40 @@ const ORDER: readonly Furniture[] = [
   "rug",
   "cushion",
 ];
+
+/** The room itself, always there: wall, window (snowy in the New Year season), floor */
+export function roomBase(festive: boolean): GroupShape {
+  const stripes: ArtNode[] = [];
+  for (let x = 12; x < 300; x += 24) stripes.push(rect(x, 0, 10, 176, { fill: ROOM.wallStripe }));
+  const planks: ArtNode[] = [];
+  for (let y = 186; y < 215; y += 10) planks.push(path(`M0 ${y}h300`, { stroke: ROOM.floorLine, width: 1, fill: null }));
+  const flakes: ArtNode[] = festive
+    ? [
+        [204, 44, 2],
+        [222, 38, 1.6],
+        [236, 54, 2.2],
+        [212, 66, 1.5],
+        [230, 76, 2],
+        [244, 40, 1.4],
+      ].map(([x = 0, y = 0, r = 1]) => circle(x, y, r, { fill: ROOM.snow }))
+    : [];
+  return group([
+    rect(0, 0, 300, 176, { fill: ROOM.wall }),
+    ...stripes,
+    rect(190, 28, 62, 62, { fill: ROOM.windowFrame, r: 3 }),
+    rect(195, 33, 52, 52, { fill: ROOM.sky }),
+    rect(195, 62, 52, 23, { fill: ROOM.skyLow }),
+    festive && path("M195 85q26-12 52 0z", { fill: ROOM.snow }),
+    ...flakes,
+    path("M221 33v52M195 59h52", { stroke: ROOM.windowFrame, width: 3, fill: null }),
+    path("M186 24q8 36 2 72h10q-4-36 2-72z", { fill: ROOM.curtain, stroke: ROOM.curtainShade, width: 1 }),
+    path("M256 24q-8 36-2 72h-10q4-36-2-72z", { fill: ROOM.curtain, stroke: ROOM.curtainShade, width: 1 }),
+    path("M182 24h78", { stroke: ROOM.cord, width: 2.5, fill: null, cap: "round" }),
+    rect(0, 176, 300, 39, { fill: ROOM.floor }),
+    ...planks,
+    rect(0, 172, 300, 6, { fill: ROOM.baseboard }),
+  ]);
+}
 
 export function roomArt(items: readonly Furniture[]): GroupShape {
   return group(ORDER.filter((f) => items.includes(f)).map((f) => PIECES[f]()));

@@ -24,14 +24,13 @@ import {
 } from "@/domain/petCare";
 import type { Furniture } from "@/domain/petGrowth";
 import { buildArt } from "../art/buildArt";
-import { roomArt } from "../art/room";
-import { winterBackdrop } from "../art/winter";
+import { roomArt, roomBase } from "../art/room";
 import { CharacterView } from "../character/CharacterView";
 import { CAT_SCALE, type CharacterLook } from "../character/compose";
 import { DESIGN_HEIGHT, DESIGN_WIDTH, GROUND } from "../character/geometry";
 import { Ease } from "../engine/easing";
 import { Scene, type Viewport } from "../engine/Scene";
-import { BRAND, FONT_FAMILY, PET } from "../theme";
+import { FONT_FAMILY, PET } from "../theme";
 import { floatText } from "../ui/floatText";
 import { SpeechBubble } from "../ui/SpeechBubble";
 
@@ -54,8 +53,21 @@ const onCat = (x: number, y: number): Point => ({
   x: GROUND[0] + (x - GROUND[0]) * CAT_SCALE,
   y: GROUND[1] + (y - GROUND[1]) * CAT_SCALE,
 });
-const MOUTH = onCat(150, 118);
-const BODY = { ...onCat(150, 130), rx: 80 * CAT_SCALE, ry: 78 * CAT_SCALE };
+/** On the Games tab the cat is smaller, standing on the floor of its room */
+const CAT_IN_ROOM = 0.68;
+/** A point inside the cat box as seen on the stage */
+const onStage = (p: Point): Point => ({
+  x: GROUND[0] + (p.x - GROUND[0]) * CAT_IN_ROOM,
+  y: GROUND[1] + (p.y - GROUND[1]) * CAT_IN_ROOM,
+});
+/** The mouth inside the cat box (for drawing) and on the stage (for aiming) */
+const MOUTH_AT = onCat(150, 118);
+const MOUTH = onStage(MOUTH_AT);
+const BODY = {
+  ...onStage(onCat(150, 130)),
+  rx: 80 * CAT_SCALE * CAT_IN_ROOM,
+  ry: 78 * CAT_SCALE * CAT_IN_ROOM,
+};
 const dist = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y);
 const inBody = (p: Point) => ((p.x - BODY.x) / BODY.rx) ** 2 + ((p.y - BODY.y) / BODY.ry) ** 2 <= 1;
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
@@ -64,13 +76,12 @@ const between = (a: number, b: number) => a + Math.random() * (b - a);
 const follow = (k: number, dt: number) => 1 - (1 - k) ** (dt / 16.7);
 
 const BUBBLE_TOP = 10;
-const GLOW_RINGS = 5;
 const EMOJI_RESOLUTION = 4;
 
 const BOWL = { x: 40, y: 196 };
 const FOOD_SPAWN = { x: 262, y: 186 };
 /** Drop a treat this close to the mouth and the cat eats it */
-const EAT_RADIUS = 42;
+const EAT_RADIUS = 34;
 const CHEW_MS = 1000;
 
 /** Dirt spots on the fur, in the cat's design coordinates: [x, y, radius] */
@@ -133,15 +144,17 @@ function emoji(char: string, size: number): Text {
  */
 export class PetScene extends Scene {
   private readonly events: PetSceneEvents;
-  private readonly backdrop = buildArt(winterBackdrop());
-  private readonly glow = new Graphics();
+  private readonly base = new Container();
+  private festive: boolean | null = null;
   /** Design-space layers: behind the night (`rig`) and above it (`front`) */
   private readonly rig = new Container();
   private readonly front = new Container();
   private readonly room = new Container();
   private roomKey = "";
   private readonly bowl = new Graphics();
-  /** Everything that moves with the cat when it jumps */
+  /** Scales the cat down around its feet */
+  private readonly catScale = new Container();
+  /** Everything that moves with the cat when it jumps (offsets in cat-box units) */
   private readonly catBox = new Container();
   private readonly character: CharacterView;
   private readonly dirt = new Graphics();
@@ -193,9 +206,12 @@ export class PetScene extends Scene {
     this.events = events;
     this.character = new CharacterView(this.tweens);
     this.catBox.addChild(this.character, this.dirt, this.mouth);
-    this.rig.addChild(this.room, this.bowl, this.catBox);
-    this.addChild(this.backdrop, this.glow, this.rig, this.night, this.front, this.overlay);
-    this.glow.alpha = 0.3;
+    this.catScale.addChild(this.catBox);
+    this.catScale.pivot.set(GROUND[0], GROUND[1]);
+    this.catScale.position.set(GROUND[0], GROUND[1]);
+    this.catScale.scale.set(CAT_IN_ROOM);
+    this.rig.addChild(this.base, this.room, this.bowl, this.catScale);
+    this.addChild(this.rig, this.night, this.front, this.overlay);
 
     this.eventMode = "static";
     this.on("pointerdown", (e) => this.onDown(e));
@@ -209,7 +225,11 @@ export class PetScene extends Scene {
 
   setLook(look: CharacterLook) {
     this.look = look;
-    this.backdrop.visible = !!look.festive;
+    if (this.festive !== !!look.festive) {
+      this.festive = !!look.festive;
+      this.base.removeChildren().forEach((c) => c.destroy({ children: true }));
+      this.base.addChild(buildArt(roomBase(this.festive)));
+    }
     this.applyLook();
   }
 
@@ -446,7 +466,7 @@ export class PetScene extends Scene {
     this.character.boop();
     this.events.hit("light");
     this.report(this.lull / LULL_TAPS);
-    this.addFloat(this.lull % 2 ? "💜" : "z", MOUTH.x + between(30, 60), MOUTH.y - 50, 16);
+    this.addFloat(this.lull % 2 ? "💜" : "z", MOUTH.x + between(22, 42), MOUTH.y - 36, 16);
     if (this.lull >= LULL_TAPS) void this.fallAsleep();
   }
 
@@ -530,7 +550,10 @@ export class PetScene extends Scene {
       duration: JUMP_MS,
       easing: Ease.easeOut,
       update: (k, raw) => {
-        this.catBox.position.set(dx * k, dy * k - JUMP_HEIGHT * Math.sin(raw * Math.PI));
+        this.catBox.position.set(
+          (dx * k) / CAT_IN_ROOM,
+          (dy * k - JUMP_HEIGHT * Math.sin(raw * Math.PI)) / CAT_IN_ROOM,
+        );
       },
     });
     if (!this.toy || this.mode !== "play") return;
@@ -577,7 +600,7 @@ export class PetScene extends Scene {
     }
     this.nightTarget = this.time < this.sleepUntil ? NIGHT_ALPHA : napping ? NAP_NIGHT_ALPHA : 0;
     if (this.asleep) {
-      if (Math.random() < 0.012) this.addFloat("z", MOUTH.x + between(35, 60), MOUTH.y - 45, between(12, 18));
+      if (Math.random() < 0.012) this.addFloat("z", MOUTH.x + between(24, 42), MOUTH.y - 32, between(12, 18));
       return;
     }
     if (this.time < this.nextIdle || this.busy) return;
@@ -610,7 +633,7 @@ export class PetScene extends Scene {
   }
 
   private async sigh() {
-    this.addFloat("💭", MOUTH.x + 45, MOUTH.y - 55, 18);
+    this.addFloat("💭", MOUTH.x + 32, MOUTH.y - 40, 18);
     this.setFace("tired", 1500);
     await this.tweens.run({
       duration: 1200,
@@ -666,9 +689,9 @@ export class PetScene extends Scene {
 
   private async purr() {
     this.setFace("happy", 1600);
-    this.addFloat("💜", MOUTH.x - 40, MOUTH.y - 40, 16);
+    this.addFloat("💜", MOUTH.x - 28, MOUTH.y - 30, 16);
     await this.wait(250);
-    this.addFloat("💜", MOUTH.x + 40, MOUTH.y - 50, 14);
+    this.addFloat("💜", MOUTH.x + 28, MOUTH.y - 36, 14);
     await this.tweens.run({
       duration: 1200,
       update: (_, raw) => (this.catBox.rotation = Math.sin(raw * Math.PI * 2) * 0.025),
@@ -788,10 +811,10 @@ export class PetScene extends Scene {
       this.wakeUntil = this.time + WAKE_MS;
       this.sleepUntil = 0;
       this.setFace("angry", 1400);
-      this.addFloat("😾", MOUTH.x + 50, MOUTH.y - 50, 18);
+      this.addFloat("😾", MOUTH.x + 34, MOUTH.y - 36, 18);
       return;
     }
-    this.addFloat(Math.random() < 0.5 ? "💜" : "🧡", MOUTH.x + between(-50, 50), MOUTH.y - 50, 16);
+    this.addFloat(Math.random() < 0.5 ? "💜" : "🧡", MOUTH.x + between(-36, 36), MOUTH.y - 36, 16);
   }
 
   /* ---------- drawing ---------- */
@@ -856,18 +879,8 @@ export class PetScene extends Scene {
     const g = this.mouth.clear();
     if (this.mouthOpen <= 0.02) return;
     const k = this.mouthOpen;
-    g.ellipse(MOUTH.x, MOUTH.y + 3, 6 + 2 * k, 9 * k).fill(PET.mouth);
-    g.ellipse(MOUTH.x, MOUTH.y + 3 + 5 * k, 4 * k, 3 * k).fill(PET.tongue);
-  }
-
-  private drawGlow(width: number, height: number) {
-    const radius = Math.min(width, height) * 0.62;
-    this.glow.clear();
-    for (let i = 0; i < GLOW_RINGS; i++) {
-      this.glow
-        .circle(width / 2, height * 0.56, radius * (1 - i / (GLOW_RINGS + 1)))
-        .fill({ color: BRAND.peach, alpha: 0.1 });
-    }
+    g.ellipse(MOUTH_AT.x, MOUTH_AT.y + 3, 6 + 2 * k, 9 * k).fill(PET.mouth);
+    g.ellipse(MOUTH_AT.x, MOUTH_AT.y + 3 + 5 * k, 4 * k, 3 * k).fill(PET.tongue);
   }
 
   private drawNight() {
@@ -899,7 +912,7 @@ export class PetScene extends Scene {
         break;
       case "sleep":
         if (this.asleep && Math.random() < 0.02) {
-          this.addFloat("z", MOUTH.x + between(35, 60), MOUTH.y - 45, between(12, 18));
+          this.addFloat("z", MOUTH.x + between(24, 42), MOUTH.y - 32, between(12, 18));
         }
         break;
       case "wash":
@@ -922,14 +935,7 @@ export class PetScene extends Scene {
       layer.scale.set(scale);
       layer.position.set((width - DESIGN_WIDTH * scale) / 2, (height - DESIGN_HEIGHT * scale) / 2);
     }
-    const cover = Math.max(width / DESIGN_WIDTH, height / DESIGN_HEIGHT);
-    this.backdrop.scale.set(cover);
-    this.backdrop.position.set(
-      (width - DESIGN_WIDTH * cover) / 2,
-      (height - DESIGN_HEIGHT * cover) / 2,
-    );
     this.hitArea = new Rectangle(0, 0, width, height);
-    this.drawGlow(width, height);
     this.drawNight();
     this.layoutBubble();
   }

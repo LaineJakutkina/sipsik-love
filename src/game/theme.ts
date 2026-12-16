@@ -39,6 +39,17 @@ export const PET = {
 
 /** Furniture in Sipsik's room */
 export const ROOM = {
+  wall: "#fdf1e6",
+  wallStripe: "#f8e2cf",
+  floor: "#e2b98d",
+  floorLine: "#c99a6c",
+  baseboard: "#fff9f2",
+  windowFrame: "#ffffff",
+  sky: "#cfe7f7",
+  skyLow: "#eaf5fc",
+  curtain: "#f8a878",
+  curtainShade: "#e88f5f",
+  snow: "#ffffff",
   rug: "#fde3d0",
   rugStripe: "#f8a878",
   cushion: "#c9b8ef",
