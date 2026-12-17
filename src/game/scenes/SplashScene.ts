@@ -98,7 +98,7 @@ export class SplashScene extends Scene {
     this.groundY = height * 0.86;
     this.rig.scale.set(this.unit);
     this.rig.pivot.set(0, GROUND[1]);
-    for (const m of this.mice) m.scale.set(this.unit * 1.15);
+    for (const m of this.mice) m.scale.set(this.unit * (this.festive ? 1.7 : 1.15));
     if (this.festive) this.makeSnow({ width, height });
   }
 
@@ -145,7 +145,7 @@ export class SplashScene extends Scene {
       this.ropes
         .moveTo(hookX, hookY)
         .lineTo(m.x - 18 * this.unit, m.y - 14 * this.unit)
-        .stroke({ color: WINTER.rope, width: 2 * this.unit });
+        .stroke({ color: WINTER.rope, width: 2.5 * this.unit });
     });
   }
 
@@ -164,7 +164,11 @@ export class SplashScene extends Scene {
   /** Dashed road that scrolls the other way, so the truck feels fast; in winter, a snowy track */
   private drawRoad(width: number) {
     if (this.festive) {
-      this.road.clear().rect(0, this.groundY + 2, width, this.viewport.height).fill({ color: WINTER.snow, alpha: 0.9 });
+      // A soft snowdrift: a white band with round humps on top
+      this.road.clear().rect(0, this.groundY + 8, width, this.viewport.height).fill(WINTER.snow);
+      for (let hx = 0; hx < width + 40; hx += 46) {
+        this.road.ellipse(hx, this.groundY + 9, 30, 9).fill(WINTER.snow);
+      }
       return;
     }
     const y = this.groundY + 4;
@@ -178,7 +182,9 @@ export class SplashScene extends Scene {
   private updateDust(backX: number) {
     if (this.time - this.lastPuff > DUST_EVERY_MS) {
       this.lastPuff = this.time;
-      const g = new Graphics().circle(0, 0, 7 * this.unit).fill({ color: BRAND.paper, alpha: 0.5 });
+      const g = new Graphics()
+        .circle(0, 0, 7 * this.unit)
+        .fill({ color: this.festive ? WINTER.snow : BRAND.paper, alpha: this.festive ? 0.85 : 0.5 });
       g.position.set(backX, this.groundY - 6 * this.unit);
       this.dust.addChild(g);
       this.puffs.push({ g, born: this.time });
