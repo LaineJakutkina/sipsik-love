@@ -30,7 +30,11 @@ const tap = async (text) => {
 };
 
 await page.goto(BASE);
-await wait(5000);
+await page.waitForTimeout(900);
+await page.screenshot({ path: "shots/00-splash-a.png" });
+await page.waitForTimeout(700);
+await page.screenshot({ path: "shots/00-splash-b.png" });
+await wait(3500);
 await tap("Пропустить");
 await shot("00-start", false);
 
