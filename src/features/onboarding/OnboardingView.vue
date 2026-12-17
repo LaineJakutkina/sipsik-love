@@ -5,6 +5,7 @@ import AppShell from "@/app/AppShell.vue";
 import { today } from "@/domain/dates";
 import { t, type MessageKey } from "@/domain/i18n";
 import { GENDER_OPTIONS, type Gender, type MoodId } from "@/domain/moods";
+import { isNewYearSeason } from "@/domain/season";
 import CatStage from "@/game/vue/CatStage.vue";
 import { notify } from "@/services/notify";
 import { telegram } from "@/services/telegram";
@@ -28,6 +29,11 @@ const session = useSessionStore();
 const router = useRouter();
 
 const step = ref<Step>("start");
+/** In the New Year season the first screen greets you for the holiday */
+const festive = isNewYearSeason(today());
+const title = computed<MessageKey>(() =>
+  festive && step.value === "start" ? "onboarding.title.startNy" : STEPS[step.value].title,
+);
 const name = ref(session.meName);
 const gender = ref<Gender | "">("");
 const start = ref("");
@@ -87,11 +93,11 @@ async function join() {
   <AppShell>
     <template #band>
       <CatStage :look="{ mood: STEPS[step].mood, worn: {} }" />
-      <h1>{{ t(STEPS[step].title, { name: session.meName }) }}</h1>
+      <h1>{{ t(title, { name: session.meName }) }}</h1>
     </template>
 
     <Card v-if="step === 'start'" class="gap-3.5">
-      <p>{{ t("onboarding.intro") }}</p>
+      <p>{{ t(festive ? "onboarding.introNy" : "onboarding.intro") }}</p>
       <Button @click="step = 'create'">{{ t("onboarding.choose.pair") }}</Button>
       <Button @click="step = 'friends'">{{ t("onboarding.choose.friends") }}</Button>
       <Button variant="outline" @click="step = 'solo'">{{ t("onboarding.choose.solo") }}</Button>

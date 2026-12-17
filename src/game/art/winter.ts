@@ -54,3 +54,29 @@ export function winterBackdrop(): GroupShape {
     }),
   ]);
 }
+
+/**
+ * New Year sleigh for the intro, in the cat's 300×215 design space: the cat sits inside,
+ * so the sleigh is drawn over its lower body. Runners curl up at the front (right).
+ */
+export function sleighArt(): GroupShape {
+  return group([
+    path("M34 206h214q26 0 30-22q2-10-8-12", {
+      stroke: WINTER.runner,
+      width: 6,
+      cap: "round",
+      join: "round",
+      fill: null,
+    }),
+    path("M78 196v10M150 196v10M222 196v10", { stroke: WINTER.runner, width: 5, cap: "round", fill: null }),
+    path("M44 150h196q22 0 22 22v8q0 16-16 16H70q-26 0-26-26z", {
+      fill: WINTER.sleigh,
+      stroke: WINTER.sleighDark,
+      width: 3,
+      join: "round",
+    }),
+    path("M56 166h176", { stroke: WINTER.gold, width: 3, cap: "round", fill: null }),
+    path("M92 178l6-6 6 6-6 6zM146 178l6-6 6 6-6 6zM200 178l6-6 6 6-6 6z", { fill: WINTER.gold }),
+    path("M262 176h22", { stroke: WINTER.sleighDark, width: 3, cap: "round", fill: null }),
+  ]);
+}

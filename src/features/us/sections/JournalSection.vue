@@ -36,7 +36,7 @@ const split = computed(() => {
   <ThanksFeed v-if="list.length" journal />
   <EmptyState v-else>
       <template #art>
-        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       
     {{ t("us.journal.empty") }}

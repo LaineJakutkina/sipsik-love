@@ -51,7 +51,7 @@ const anyBought = computed(() => shop.value.some((x) => x.done));
     </AnimatedList>
     <EmptyState v-else>
       <template #art>
-        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="64" />
+        <CharacterThumb kind="face" mood="happy" :coat="session.app.couple.coat" :width="128" class="size-16" />
       </template>
       {{ t("home.shop.empty") }}</EmptyState>
     <Button

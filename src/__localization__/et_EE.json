@@ -416,7 +416,8 @@
     },
     "photo": "Foto",
     "sheetLoading": "Laadime…",
-    "splashSkip": "Jäta vahele"
+    "splashSkip": "Jäta vahele",
+    "newYearGreeting": "Häid pühi! 🎄"
   },
   "shared": {
     "photoPicker": {
@@ -561,7 +562,8 @@
       "create": "Uus paar",
       "friends": "Oleme sõbrad",
       "solo": "Sina ja Sipsik",
-      "join": "Kutsega"
+      "join": "Kutsega",
+      "startNy": "Häid pühi, {name}! Mina olen Sipsik 🎄"
     },
     "submit": {
       "create": "Loo paar",
@@ -593,7 +595,8 @@
       "startHint": "Sellest päevast loeb Sipsik, mitu päeva olete koos. Hiljem saab seadetes muuta",
       "petName": "Kiisu nimi",
       "defaultPet": "Sipsik"
-    }
+    },
+    "introNy": "Panin juba mütsi pähe ja ootan pühi. Siin saab kiisule pai teha, asju koguda, kingituste soovinimekirja pidada, pühi planeerida ja üksteisele üllatuskirju saata. Kuidas sa seda kasutad?"
   },
   "status": {
     "loading": "Laadime sinu kassi…",
