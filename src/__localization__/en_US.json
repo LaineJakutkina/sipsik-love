@@ -416,7 +416,8 @@
     },
     "photo": "Photo",
     "sheetLoading": "Loading…",
-    "splashSkip": "Skip intro"
+    "splashSkip": "Skip intro",
+    "newYearGreeting": "Happy holidays! 🎄"
   },
   "shared": {
     "photoPicker": {
@@ -561,7 +562,8 @@
       "create": "New couple",
       "friends": "We’re friends",
       "solo": "You and Sipsik",
-      "join": "With an invite"
+      "join": "With an invite",
+      "startNy": "Happy holidays, {name}! I’m Sipsik 🎄"
     },
     "submit": {
       "create": "Create a couple",
@@ -593,7 +595,8 @@
       "startHint": "Sipsik counts your days together from this date. You can change it later in settings",
       "petName": "Cat’s name",
       "defaultPet": "Sipsik"
-    }
+    },
+    "introNy": "I’ve put on my hat and can’t wait for the holidays. Here you can pet the cat, collect items, keep a gift wishlist, plan the celebrations and send each other surprise notes. How will you use it?"
   },
   "status": {
     "loading": "Loading your cat…",

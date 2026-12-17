@@ -19,6 +19,10 @@ export const WINTER = {
   green: "#2f9e6a",
   hat: "#d23b3b",
   hatBand: "#a8282c",
+  sleigh: "#c8323a",
+  sleighDark: "#8f1f2a",
+  runner: "#f2c94c",
+  rope: "#f6e7c8",
 } as const;
 
 /** Tamagotchi stage: the bowl, dirt, soap bubbles, night and the open mouth */
